@@ -1,83 +1,85 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T16:10:00+09:00",
+  "updatedAt": "2026-12-09T17:10:00+09:00",
+  "template": true,
   "owner": {
     "name": "밍지"
   },
   "assistant": {
     "name": "마스터",
-    "role": "밍지님의 비서",
+    "role": "밍지님의 비서 · 크림 토끼",
     "lines": [
       "한 번에 하나씩 하면 오늘도 충분히 잘 흘러가요.",
-      "보고서는 초안만 있으면 반은 끝난 거예요.",
-      "잠깐 창밖 보고 오세요, 3분이면 충분해요.",
-      "오늘 챙길 건 다섯 개, 제가 세고 있을게요."
+      "체험단 마감일은 제가 세고 있을게요. 밍지님은 글만 쓰세요!",
+      "키워드 하나 골라서 오늘 한 편, 어떠세요?",
+      "고양시 방문 체험단은 오후 8시 이후 방문 가능한 곳으로만 골라 두었어요.",
+      "사진 정리만 해 두면 후기는 금방 써져요. 제가 옆에서 도울게요."
     ]
   },
   "greeting": "좋은 오후예요, 밍지님!",
-  "bubble": "오늘은 일정 3개, 할 일 5개예요. 제가 옆에서 하나씩 짚어드릴게요 🌤️",
+  "bubble": "마감 임박 체험단 1개와 오늘의 황금 키워드를 한곳에 모아 두었어요 🌷",
   "system": {
     "label": "모두 정상",
     "detail": "비서실 가동 중"
   },
   "schedules": [
     {
-      "id": "s-0930",
-      "time": "09:30",
-      "title": "팀 주간 미팅",
-      "location": "3층 회의실",
+      "id": "s-1000",
+      "time": "10:00",
+      "title": "블로그 글 한 편 쓰기",
+      "location": "집 작업실",
       "tag": "업무",
       "done": true
     },
     {
-      "id": "s-1300",
-      "time": "13:00",
-      "title": "점심 약속",
-      "location": "성수동 카페",
-      "tag": "개인",
+      "id": "s-1530",
+      "time": "15:30",
+      "title": "아이 하원 & 간식",
+      "location": "어린이집",
+      "tag": "육아",
       "done": false
     },
     {
-      "id": "s-1900",
-      "time": "19:00",
-      "title": "필라테스",
-      "location": "강남 센터",
-      "tag": "건강",
+      "id": "s-2030",
+      "time": "20:30",
+      "title": "일산 카페 체험단 방문",
+      "location": "일산동구",
+      "tag": "체험단",
       "done": false
     }
   ],
   "tasks": [
     {
-      "id": "t-report",
-      "title": "주간 보고서 초안 마무리",
+      "id": "t-photo",
+      "title": "체험단 후기 사진 정리하기",
+      "tag": "체험단",
+      "priority": "high",
+      "done": false
+    },
+    {
+      "id": "t-post",
+      "title": "오늘 키워드로 글 1편 발행",
       "tag": "업무",
       "priority": "high",
       "done": false
     },
     {
-      "id": "t-review",
-      "title": "리뷰용 자료 한 장으로 정리",
-      "tag": "업무",
+      "id": "t-snack",
+      "title": "아이 간식 장보기",
+      "tag": "육아",
       "priority": "normal",
       "done": false
     },
     {
-      "id": "t-groceries",
-      "title": "장보기 목록 정리",
-      "tag": "생활",
+      "id": "t-reply",
+      "title": "블로그 댓글 답글 달기",
+      "tag": "업무",
       "priority": "low",
       "done": false
     },
     {
-      "id": "t-pilates",
-      "title": "필라테스 복장 챙기기",
-      "tag": "건강",
-      "priority": "normal",
-      "done": false
-    },
-    {
-      "id": "t-bank",
-      "title": "자동이체 확인",
+      "id": "t-laundry",
+      "title": "이불 빨래 돌리기",
       "tag": "생활",
       "priority": "normal",
       "done": true
@@ -87,20 +89,179 @@
     {
       "id": "n-today",
       "title": "오늘의 메모",
-      "body": "오후 3시까지 보고서 초안, 4시 리뷰. 저녁에는 30분 산책하기.",
+      "body": "마감 임박 체험단 후기 먼저 쓰고, 저녁 방문 사진은 내일 정리하기.",
       "color": "lavender"
     },
     {
       "id": "n-idea",
-      "title": "아이디어",
-      "body": "다음 주 워크숍은 세션 3개로 짧게 나누면 좋겠다.",
+      "title": "키워드 아이디어",
+      "body": "고양시 데이트 맛집 → 아이랑 갈 만한 곳으로 이어서 쓰면 좋겠다.",
       "color": "mint"
     },
     {
       "id": "n-shopping",
       "title": "장바구니",
-      "body": "요거트, 방울토마토, 커피 원두",
+      "body": "요거트, 방울토마토, 아이 간식, 커피 원두",
       "color": "peach"
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "c-sample-1",
+      "title": "고양 일산 브런치 카페 방문 체험단",
+      "platform": "레뷰",
+      "category": "방문",
+      "visitDate": "2026-12-11",
+      "deadline": "2026-12-12",
+      "status": "방문예정",
+      "note": "방문 후 3일 안에 포스팅 · 사진 10장",
+      "url": "https://www.revu.net"
+    },
+    {
+      "id": "c-sample-2",
+      "title": "아기 이유식 밀키트 배송형 체험단",
+      "platform": "디너의여왕",
+      "category": "배송",
+      "visitDate": "",
+      "deadline": "2026-12-15",
+      "status": "작성대기",
+      "note": "제품 수령 완료 · 사진 8장 + 1,000자",
+      "url": "https://www.dinnerqueen.net"
+    },
+    {
+      "id": "c-sample-3",
+      "title": "공기청정기 리뷰 체험단",
+      "platform": "리뷰노트",
+      "category": "배송",
+      "visitDate": "",
+      "deadline": "2026-12-22",
+      "status": "완료",
+      "note": "포스팅 완료 · 링크 제출함",
+      "url": "https://www.reviewnote.co.kr"
+    }
+  ],
+  "recommendedCampaigns": [
+    {
+      "id": "r-sample-1",
+      "title": "고양시 일산동구 베이커리 카페 방문 체험단",
+      "category": "고양시 방문",
+      "visitHours": "~21:00",
+      "deadline": "2026-12-12",
+      "platform": "레뷰",
+      "url": "https://www.revu.net",
+      "note": "주말 방문 가능"
+    },
+    {
+      "id": "r-sample-2",
+      "title": "고양시 덕양구 가족 한식당 방문 체험단",
+      "category": "고양시 방문",
+      "visitHours": "~20:00",
+      "deadline": "2026-12-16",
+      "platform": "강남맛집",
+      "url": "https://www.gangnamfood.kr",
+      "note": "2인 방문"
+    },
+    {
+      "id": "r-sample-3",
+      "title": "아기 수면등 배송형 체험단",
+      "category": "육아·가전·리빙",
+      "visitHours": "배송",
+      "deadline": "2026-12-14",
+      "platform": "디너의여왕",
+      "url": "https://www.dinnerqueen.net",
+      "note": "제품 제공"
+    }
+  ],
+  "keywords": [
+    {
+      "id": "k-y1",
+      "keyword": "아기 이유식 시작 시기",
+      "topic": "육아",
+      "searchVolume": 1900,
+      "docCount": 720,
+      "competition": 0.38,
+      "source": "템플릿(예시)",
+      "checkedAt": ""
+    },
+    {
+      "id": "k-y2",
+      "keyword": "돌아기 간식 추천",
+      "topic": "육아",
+      "searchVolume": 1300,
+      "docCount": 540,
+      "competition": 0.42,
+      "source": "템플릿(예시)",
+      "checkedAt": ""
+    },
+    {
+      "id": "k-y3",
+      "keyword": "아기 코막힘 완화",
+      "topic": "육아",
+      "searchVolume": 2400,
+      "docCount": 980,
+      "competition": 0.41,
+      "source": "템플릿(예시)",
+      "checkedAt": ""
+    },
+    {
+      "id": "k-l1",
+      "keyword": "원룸 수납장 추천",
+      "topic": "리빙",
+      "searchVolume": 1600,
+      "docCount": 610,
+      "competition": 0.38,
+      "source": "템플릿(예시)",
+      "checkedAt": ""
+    },
+    {
+      "id": "k-l2",
+      "keyword": "욕실 곰팡이 제거",
+      "topic": "리빙",
+      "searchVolume": 2900,
+      "docCount": 1100,
+      "competition": 0.38,
+      "source": "템플릿(예시)",
+      "checkedAt": ""
+    },
+    {
+      "id": "k-l3",
+      "keyword": "이불 빨래 건조",
+      "topic": "리빙",
+      "searchVolume": 1100,
+      "docCount": 430,
+      "competition": 0.39,
+      "source": "템플릿(예시)",
+      "checkedAt": ""
+    },
+    {
+      "id": "k-f1",
+      "keyword": "고양시 데이트 맛집",
+      "topic": "맛집",
+      "searchVolume": 1400,
+      "docCount": 520,
+      "competition": 0.37,
+      "source": "템플릿(예시)",
+      "checkedAt": ""
+    },
+    {
+      "id": "k-f2",
+      "keyword": "일산 가성비 맛집",
+      "topic": "맛집",
+      "searchVolume": 1800,
+      "docCount": 760,
+      "competition": 0.42,
+      "source": "템플릿(예시)",
+      "checkedAt": ""
+    },
+    {
+      "id": "k-f3",
+      "keyword": "고양 아기랑 갈만한 식당",
+      "topic": "맛집",
+      "searchVolume": 900,
+      "docCount": 310,
+      "competition": 0.34,
+      "source": "템플릿(예시)",
+      "checkedAt": ""
     }
   ],
   "focusMinutes": 25

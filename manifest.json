@@ -1,13 +1,13 @@
 {
   "name": "마스터 비서실",
   "short_name": "비서실",
-  "description": "밍지님의 하루를 정리해 두는 작은 비서실",
+  "description": "체험단 마감일과 블로그 황금 키워드까지 챙기는 밍지님의 아기자기한 작은 비서실",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#FDF9F2",
-  "theme_color": "#FDF9F2",
+  "background_color": "#FFF7EF",
+  "theme_color": "#FFF7EF",
   "lang": "ko",
   "dir": "ltr",
   "icons": [

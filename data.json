@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "updatedAt": "2026-12-09T21:50:00+09:00",
+ "updatedAt": "2026-12-09T22:15:10+09:00",
  "template": false,
  "owner": {
   "name": "밍지"
@@ -23,69 +23,8 @@
   "label": "모두 정상",
   "detail": "비서실 가동 중"
  },
- "schedules": [
-  {
-   "id": "s-1000",
-   "time": "10:00",
-   "title": "블로그 글 한 편 쓰기",
-   "location": "집 작업실",
-   "tag": "업무",
-   "done": true
-  },
-  {
-   "id": "s-1530",
-   "time": "15:30",
-   "title": "아이 하원 & 간식",
-   "location": "어린이집",
-   "tag": "육아",
-   "done": false
-  },
-  {
-   "id": "s-2030",
-   "time": "20:30",
-   "title": "체험단 신청 마감 확인",
-   "location": "리뷰플레이스 · 디너의여왕",
-   "tag": "체험단",
-   "done": false
-  }
- ],
- "tasks": [
-  {
-   "id": "t-apply",
-   "title": "고양 방문 블로그 체험단 8곳 중 1곳 신청 (12.15 마감)",
-   "tag": "체험단",
-   "priority": "high",
-   "done": false
-  },
-  {
-   "id": "t-goyang",
-   "title": "코웨이 가습필터 신청 (12.14 마감 · 신청 0명)",
-   "tag": "체험단",
-   "priority": "high",
-   "done": false
-  },
-  {
-   "id": "t-post",
-   "title": "오늘 키워드로 글 1편 발행",
-   "tag": "업무",
-   "priority": "normal",
-   "done": false
-  },
-  {
-   "id": "t-snack",
-   "title": "아이 간식 장보기",
-   "tag": "육아",
-   "priority": "normal",
-   "done": false
-  },
-  {
-   "id": "t-laundry",
-   "title": "이불 빨래 돌리기",
-   "tag": "생활",
-   "priority": "normal",
-   "done": true
-  }
- ],
+ "schedules": [],
+ "tasks": [],
  "notes": [
   {
    "id": "n-today",

@@ -1851,6 +1851,90 @@ a{color:inherit}
 }
 :focus-visible{outline:2px solid var(--rose);outline-offset:2px;border-radius:8px}
 
+/* ── 할 일 · 일정 직접 추가/수정/삭제 ───────── */
+.tag.t-육아{background:var(--mint);color:var(--mint-deep)}
+.tag.time{padding:2px 7px 2px 5px;display:inline-flex;align-items:center;gap:3px;background:var(--lav);color:var(--lav-deep);font-variant-numeric:tabular-nums}
+.tag.time svg{width:9px;height:9px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+
+.mini-edit{
+  flex:0 0 auto;
+  align-self:center;
+  width:26px;height:26px;
+  display:grid;place-items:center;
+  border:0;border-radius:50%;
+  background:transparent;
+  color:#C28E9B;
+  cursor:pointer;
+}
+.mini-edit svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.mini-edit:active{background:#FFF1F4}
+
+.task.is-editing{
+  flex-direction:column;
+  align-items:stretch;
+  gap:8px;
+  border-color:var(--rose-line);
+  background:linear-gradient(180deg,#FFFFFF 0%,#FFF9F9 100%);
+  box-shadow:0 4px 0 rgba(251,201,211,.55), 0 6px 18px rgba(203,160,124,.12);
+}
+.task.is-editing .camp-form{padding:0;gap:8px}
+.task.is-editing .camp-edit-actions{margin-top:0}
+.tl-card .camp-form{padding:0;gap:8px}
+.tl-card .camp-edit-head{margin-bottom:8px}
+.tl-item.is-editing .tl-card{
+  border-color:var(--rose-line);
+  background:linear-gradient(180deg,#FFFFFF 0%,#FFF9F9 100%);
+  box-shadow:0 4px 0 rgba(251,201,211,.55), 0 6px 18px rgba(203,160,124,.12);
+}
+
+.allday{
+  flex:none;
+  display:inline-flex;align-items:center;gap:4px;
+  padding:8px 9px;
+  border-radius:11px;
+  border:1.5px solid var(--line);
+  background:#fff;
+  font-size:9.5px;font-weight:900;
+  color:var(--muted);
+  cursor:pointer;
+}
+.allday input{
+  width:13px;height:13px;
+  margin:0;padding:0;
+  border:1.5px solid #E3D2BE;
+  border-radius:4px;
+  background:#fff;
+  -webkit-appearance:none;
+  appearance:none;
+  cursor:pointer;
+}
+.allday input:checked{background:#E9728C;border-color:#E9728C;box-shadow:inset 0 0 0 2px #fff}
+
+.tl-memo{
+  margin:7px 0 0;
+  font-size:9.5px;
+  font-weight:700;
+  line-height:1.5;
+  color:#A2927F;
+  letter-spacing:-.2px;
+}
+.tl-item.is-done .tl-memo{color:#BFB2A3}
+
+.sched-others{margin-top:4px}
+.sched-group{margin-top:16px}
+.sched-group-head{
+  display:flex;align-items:center;gap:6px;
+  margin:0 2px 7px;
+}
+.sched-group-head b{font-size:12px;font-weight:900;letter-spacing:-.3px;color:var(--ink)}
+.sched-group-head .cnt{font-size:9.5px;font-weight:800;color:var(--muted)}
+
+.field-row > .field{min-width:0}
+.date-field{min-width:0}
+.date-field input[type="time"],
+.date-field ~ input[type="time"]{min-width:0}
+.field input[type="time"]{min-width:0}
+
 </style>
 </head>
 <body>
@@ -2199,8 +2283,53 @@ a{color:inherit}
         </div>
         <span class="count-chip" id="schedCountChip">0 / 0</span>
       </div>
-      <div class="timeline" id="scheduleList"></div>
-      <p class="hint">일정은 <b>data.json</b>의 <b>schedules</b>에 시간순으로 적으면 그대로 보여요.</p>
+      <div id="scheduleList"></div>
+
+      <details class="add-box" id="schedAdd">
+        <summary><span class="plus">+</span> 일정 추가하기</summary>
+        <form class="camp-form" id="schedAddForm" autocomplete="off">
+          <label class="field">
+            <span>일정 이름</span>
+            <input type="text" name="title" placeholder="예) 아이 하원 &amp; 간식" maxlength="70" required>
+          </label>
+          <label class="field">
+            <span>날짜</span>
+            <input type="date" name="date" required>
+          </label>
+          <label class="field">
+            <span>시간 (선택)</span>
+            <span class="date-field">
+              <input type="time" name="time">
+              <label class="allday"><input type="checkbox" name="allday">종일</label>
+            </span>
+          </label>
+          <div class="field-row">
+            <label class="field">
+              <span>장소 (선택)</span>
+              <input type="text" name="location" placeholder="예) 어린이집" maxlength="40">
+            </label>
+            <label class="field">
+              <span>태그 (선택)</span>
+              <select name="tag">
+                <option value="">태그 없음</option>
+                <option value="업무">업무</option>
+                <option value="육아">육아</option>
+                <option value="체험단">체험단</option>
+                <option value="생활">생활</option>
+                <option value="개인">개인</option>
+                <option value="건강">건강</option>
+              </select>
+            </label>
+          </div>
+          <label class="field">
+            <span>메모 (선택)</span>
+            <input type="text" name="memo" placeholder="예) 간식 챙기기" maxlength="120">
+          </label>
+          <button class="submit-btn" type="submit">일정 추가</button>
+        </form>
+      </details>
+
+      <p class="hint">오늘 일정은 <b>data.json</b>의 <b>schedules</b>에, 여기서 추가한 일정은 이 기기에 저장돼요. 파일로 옮기려면 <b>캐릭터 → data.json 내려받기</b>를 눌러 주세요.</p>
     </section>
 
     <!-- ═════════════ 집중 ═════════════ -->
@@ -2268,13 +2397,43 @@ a{color:inherit}
 
       <div class="list" id="taskList"></div>
 
-      <form class="add-form" id="taskForm" autocomplete="off">
-        <input type="text" name="title" placeholder="할 일을 적어 주세요" maxlength="60" required aria-label="새 할 일">
-        <button type="submit" aria-label="할 일 추가">
-          <svg viewBox="0 0 24 24"><path d="M12 5.5v13M5.5 12h13"/></svg>
-        </button>
-      </form>
-      <p class="hint">여기서 추가한 할 일은 이 기기에만 저장돼요. 함께 쓰려면 <b>data.json</b>에 적어 주세요.</p>
+      <details class="add-box" id="taskAdd">
+        <summary><span class="plus">+</span> 할 일 추가하기</summary>
+        <form class="camp-form" id="taskAddForm" autocomplete="off">
+          <label class="field">
+            <span>할 일</span>
+            <input type="text" name="title" placeholder="예) 아이 간식 장보기" maxlength="70" required>
+          </label>
+          <div class="field-row">
+            <label class="field">
+              <span>태그 (선택)</span>
+              <select name="tag">
+                <option value="">태그 없음</option>
+                <option value="업무">업무</option>
+                <option value="육아">육아</option>
+                <option value="체험단">체험단</option>
+                <option value="생활">생활</option>
+                <option value="개인">개인</option>
+                <option value="건강">건강</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>시간 (선택)</span>
+              <input type="time" name="time">
+            </label>
+          </div>
+          <label class="field">
+            <span>중요도</span>
+            <select name="priority">
+              <option value="normal">보통</option>
+              <option value="high">중요</option>
+              <option value="low">가볍게</option>
+            </select>
+          </label>
+          <button class="submit-btn" type="submit">할 일 추가</button>
+        </form>
+      </details>
+      <p class="hint">여기서 추가하거나 고친 할 일은 이 기기에 저장돼요. 파일로 옮기려면 <b>캐릭터 → data.json 내려받기</b>를 눌러 주세요.</p>
     </section>
 
   </main>
@@ -2365,6 +2524,8 @@ a{color:inherit}
   const CLOCK_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7.5"/><path d="M12 8.5V12l2.4 1.6"/></svg>';
   const STATUSES = ['방문예정', '작성대기', '완료'];
   const TOPICS = ['육아', '리빙', '맛집'];
+  const TASK_TAGS = ['업무', '육아', '체험단', '생활', '개인', '건강'];
+  const PRIORITIES = [['normal', '보통'], ['high', '중요'], ['low', '가볍게']];
 
   const state = {
     data: null,
@@ -2377,6 +2538,10 @@ a{color:inherit}
     kwFilter: '전체',
     editingCamp: null,
     confirmDelete: null,
+    editingTask: null,
+    taskConfirm: null,
+    editingSched: null,
+    schedConfirm: null,
     timer: { total: 1500, remaining: 1500, running: false, endAt: 0 },
     store: loadStore(),
     campStore: loadCampStore()
@@ -2471,12 +2636,17 @@ a{color:inherit}
     if (!state.store.dates) state.store.dates = {};
     const key = dateKey();
     let b = state.store.dates[key];
-    if (!b) { b = { tasks: {}, schedules: {}, local: { tasks: [], notes: [] }, sessions: 0 }; state.store.dates[key] = b; }
+    if (!b) { b = { tasks: {}, schedules: {}, local: { tasks: [], notes: [], schedules: [] }, sessions: 0 }; state.store.dates[key] = b; }
     if (!b.tasks) b.tasks = {};
     if (!b.schedules) b.schedules = {};
-    if (!b.local) b.local = { tasks: [], notes: [] };
+    if (!b.local) b.local = { tasks: [], notes: [], schedules: [] };
     if (!b.local.tasks) b.local.tasks = [];
     if (!b.local.notes) b.local.notes = [];
+    if (!b.local.schedules) b.local.schedules = [];
+    if (!b.taskEdits || typeof b.taskEdits !== 'object') b.taskEdits = {};
+    if (!b.schedEdits || typeof b.schedEdits !== 'object') b.schedEdits = {};
+    if (!Array.isArray(b.taskDeleted)) b.taskDeleted = [];
+    if (!Array.isArray(b.schedDeleted)) b.schedDeleted = [];
     if (typeof b.sessions !== 'number') b.sessions = 0;
     return b;
   }
@@ -2514,10 +2684,12 @@ a{color:inherit}
 
     d.schedules = (Array.isArray(d.schedules) ? d.schedules : []).map((s, i) => ({
       id: String(s.id || ('s' + i)),
+      date: /^\d{4}-\d{2}-\d{2}$/.test(s.date || '') ? s.date : '',
       time: s.time || '',
       title: s.title || '',
       location: s.location || '',
       tag: s.tag || '',
+      memo: s.memo || '',
       done: !!s.done
     })).sort((a, b) => toMinutes(a.time) - toMinutes(b.time));
 
@@ -2525,6 +2697,7 @@ a{color:inherit}
       id: String(t.id || ('t' + i)),
       title: t.title || '',
       tag: t.tag || '',
+      time: t.time || '',
       priority: (t.priority === 'high' || t.priority === 'low') ? t.priority : 'normal',
       done: !!t.done
     }));
@@ -2577,27 +2750,82 @@ a{color:inherit}
   }
 
   /* ── derived lists ───────────────────────── */
+  const hasOwn = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
+
   function dataTasks() {
     const b = bucket();
-    return state.data.tasks.map(t => {
-      const done = Object.prototype.hasOwnProperty.call(b.tasks, t.id) ? !!b.tasks[t.id] : t.done;
-      return Object.assign({}, t, { done, local: false });
+    const del = b.taskDeleted || [];
+    return state.data.tasks.filter(t => del.indexOf(t.id) < 0).map(t => {
+      const e = b.taskEdits[t.id] || {};
+      const merged = Object.assign({}, t, e, { id: t.id, local: false });
+      merged.done = hasOwn(b.tasks, t.id) ? !!b.tasks[t.id] : (hasOwn(e, 'done') ? !!e.done : t.done);
+      merged.time = merged.time || '';
+      merged.tag = merged.tag || '';
+      return merged;
     });
   }
   function localTasks() {
     return bucket().local.tasks.map(t => ({
-      id: t.id, title: t.title, tag: t.tag || '내가 추가',
+      id: t.id, title: t.title, tag: t.tag || '', time: t.time || '',
       priority: t.priority || 'normal', done: !!t.done, local: true
     }));
   }
-  function allTasks() { return dataTasks().concat(localTasks()); }
+  function sortTasks(list) {
+    return list.map((t, i) => ({ t: t, i: i })).sort((a, b) => {
+      const at = toMinutes(a.t.time);
+      const bt = toMinutes(b.t.time);
+      if (at >= 0 && bt >= 0 && at !== bt) return at - bt;
+      if (at >= 0 && bt < 0) return -1;
+      if (bt >= 0 && at < 0) return 1;
+      return a.i - b.i;
+    }).map(x => x.t);
+  }
+  function allTasks() { return sortTasks(dataTasks().concat(localTasks())); }
+
   function dataSchedules() {
     const b = bucket();
-    return state.data.schedules.map(s => {
-      const done = Object.prototype.hasOwnProperty.call(b.schedules, s.id) ? !!b.schedules[s.id] : s.done;
-      return Object.assign({}, s, { done });
+    const del = b.schedDeleted || [];
+    const today = state.data.date;
+    return state.data.schedules.filter(s => del.indexOf(s.id) < 0).map(s => {
+      const e = b.schedEdits[s.id] || {};
+      const merged = Object.assign({}, s, e, { id: s.id, local: false });
+      merged.date = merged.date || today;
+      merged.done = hasOwn(b.schedules, s.id) ? !!b.schedules[s.id] : (hasOwn(e, 'done') ? !!e.done : s.done);
+      merged.time = merged.time || '';
+      merged.location = merged.location || '';
+      merged.tag = merged.tag || '';
+      merged.memo = merged.memo || '';
+      return merged;
     });
   }
+  function localSchedules() {
+    return bucket().local.schedules.map(s => ({
+      id: s.id, date: s.date || state.data.date, time: s.time || '', title: s.title || '',
+      location: s.location || '', tag: s.tag || '', memo: s.memo || '', done: !!s.done, local: true
+    }));
+  }
+  function sortSchedules(list) {
+    return list.map((s, i) => ({ s: s, i: i })).sort((a, b) => {
+      if (a.s.date !== b.s.date) return a.s.date < b.s.date ? -1 : 1;
+      const at = toMinutes(a.s.time);
+      const bt = toMinutes(b.s.time);
+      if (at !== bt) return at - bt;
+      return a.i - b.i;
+    }).map(x => x.s);
+  }
+  function allSchedules() { return sortSchedules(dataSchedules().concat(localSchedules())); }
+  function dayLabel(iso) {
+    const dt = parseYMD(iso);
+    if (!dt) return '날짜 미정';
+    return (dt.getMonth() + 1) + '월 ' + dt.getDate() + '일 ' + WEEKDAYS[dt.getDay()] + '요일';
+  }
+  function schedDateTime(s) {
+    const dt = parseYMD(s.date || state.data.date);
+    if (!dt) return null;
+    const mins = toMinutes(s.time);
+    return new Date(dt.getFullYear(), dt.getMonth(), dt.getDate(), 0, mins >= 0 ? mins : 0, 0, 0);
+  }
+
   function allNotes() {
     return bucket().local.notes.map(n => ({
       id: n.id, title: n.title, body: n.body, color: n.color || 'butter', local: true
@@ -2744,6 +2972,8 @@ a{color:inherit}
   function switchView(name) {
     if (!name) return;
     if (name !== 'campaigns') { state.editingCamp = null; state.confirmDelete = null; }
+    if (name !== 'tasks') { state.editingTask = null; state.taskConfirm = null; }
+    if (name !== 'schedule') { state.editingSched = null; state.schedConfirm = null; }
     state.view = name;
     renderViews();
     try { window.scrollTo({ top: 0, behavior: 'auto' }); } catch (e) { window.scrollTo(0, 0); }
@@ -2752,7 +2982,7 @@ a{color:inherit}
   function renderHome() {
     const d = state.data;
     const tasks = allTasks();
-    const sched = dataSchedules();
+    const sched = allSchedules();
     const notes = allNotes();
 
     const bits = [];
@@ -2817,16 +3047,27 @@ a{color:inherit}
     $('#homeTaskChip').textContent = doneCount + '/' + tasks.length;
 
     /* 일정 */
-    let next = null;
     const now = nowMinutes();
-    for (let i = 0; i < sched.length; i++) {
-      if (!sched[i].done && toMinutes(sched[i].time) >= now) { next = sched[i]; break; }
-    }
-    if (!next) next = openSched[0] || null;
+    const today = d.date;
+    let next = null;
+    let nextAt = null;
+    let allDay = null;
+    sched.forEach(s => {
+      if (s.done) return;
+      const at = schedDateTime(s);
+      if (!at) return;
+      if (!s.time && s.date === today) { if (!allDay) allDay = s; return; }
+      if (at.getTime() < Date.now() - 60000) return;
+      if (!nextAt || at < nextAt) { next = s; nextAt = at; }
+    });
+    if (!next) next = allDay || openSched[0] || null;
     let nextHtml;
     if (next) {
-      const soon = toMinutes(next.time) >= now && (toMinutes(next.time) - now) <= 90;
-      nextHtml = '<div class="next-time">' + esc(next.time || '--:--') +
+      const sameDay = next.date === today;
+      const mins = toMinutes(next.time);
+      const soon = sameDay && mins >= 0 && mins >= now && (mins - now) <= 90;
+      const label = sameDay ? (next.time || '종일') : shortDate(next.date) + ' ' + (next.time || '종일');
+      nextHtml = '<div class="next-time">' + esc(label) +
         (soon ? '<span class="live">곧 시작</span>' : '') + '</div>' +
         '<p class="next-title">' + esc(next.title) + '</p>' +
         '<p class="next-meta">' + esc([next.location, next.tag].filter(Boolean).join(' · ')) + '</p>';
@@ -3003,6 +3244,45 @@ a{color:inherit}
     $('#keywordList').innerHTML = html;
   }
 
+  function tagOptionsHtml(selected) {
+    const sel = String(selected || '');
+    const list = TASK_TAGS.slice();
+    if (sel && list.indexOf(sel) < 0) list.push(sel);
+    return '<option value=""' + (!sel ? ' selected' : '') + '>태그 없음</option>' +
+      list.map(v => '<option value="' + esc(v) + '"' + (v === sel ? ' selected' : '') + '>' + esc(v) + '</option>').join('');
+  }
+  function priorityOptionsHtml(selected) {
+    const sel = String(selected || 'normal');
+    return PRIORITIES.map(p => '<option value="' + p[0] + '"' + (p[0] === sel ? ' selected' : '') + '>' + p[1] + '</option>').join('');
+  }
+  function delConfirmHtml(kind, id, text) {
+    return '<div class="del-confirm"><p>' + esc(text) + '</p>' +
+      '<div class="row"><button type="button" class="btn-danger" data-action="confirm-del-' + kind + '" data-id="' + esc(id) + '">삭제</button>' +
+      '<button type="button" class="ghost-btn small" data-action="cancel-del-' + kind + '" data-id="' + esc(id) + '">취소</button></div></div>';
+  }
+
+  function taskEditHtml(t) {
+    const id = esc(t.id);
+    return '<article class="task is-editing">' +
+      '<div class="camp-edit-head"><span class="em">✏️</span><b>할 일 수정</b></div>' +
+      '<form class="camp-form task-edit-form" data-id="' + id + '" autocomplete="off" novalidate>' +
+      '<label class="field"><span>할 일</span>' +
+      '<input type="text" name="title" maxlength="70" value="' + esc(t.title) + '" required></label>' +
+      '<div class="field-row">' +
+      '<label class="field"><span>태그 (선택)</span><select name="tag">' + tagOptionsHtml(t.tag) + '</select></label>' +
+      '<label class="field"><span>시간 (선택)</span><input type="time" name="time" value="' + esc(t.time) + '"></label>' +
+      '</div>' +
+      '<label class="field"><span>중요도</span><select name="priority">' + priorityOptionsHtml(t.priority) + '</select></label>' +
+      (state.taskConfirm === t.id
+        ? delConfirmHtml('task', t.id, '이 할 일을 삭제할까요? 되돌릴 수 없어요.')
+        : '<div class="camp-edit-actions">' +
+          '<button type="submit" class="submit-btn">저장</button>' +
+          '<button type="button" class="ghost-btn small" data-action="cancel-edit-task" data-id="' + id + '">취소</button>' +
+          '<button type="button" class="del-btn" data-action="ask-del-task" data-id="' + id + '">' + TRASH_SVG + '삭제</button>' +
+          '</div>') +
+      '</form></article>';
+  }
+
   function renderTasks() {
     const tasks = allTasks();
     const done = tasks.filter(t => t.done).length;
@@ -3012,52 +3292,130 @@ a{color:inherit}
     $('#tasksDate').textContent = dateLabel(state.data.date) + (total ? ' · ' + (total - done) + '개 남음' : '');
 
     if (!total) {
-      $('#taskList').innerHTML = '<div class="list-empty"><span class="em">🌿</span>오늘 할 일이 없어요.<br>아래에 하나 적어 볼까요?</div>';
+      $('#taskList').innerHTML = '<div class="list-empty"><span class="em">🌿</span>오늘 할 일이 없어요.<br>아래에서 하나 추가해 볼까요?</div>';
       return;
     }
     const priLabel = { high: '중요', normal: '', low: '가볍게' };
     $('#taskList').innerHTML = tasks.map(t => {
+      if (state.editingTask === t.id) return taskEditHtml(t);
       const meta = [];
+      if (t.time) meta.push('<span class="tag time">' + CLOCK_SVG + esc(t.time) + '</span>');
       if (t.tag) meta.push('<span class="tag t-' + esc(t.tag) + '">' + esc(t.tag) + '</span>');
       if (priLabel[t.priority]) meta.push('<span class="pri p-' + esc(t.priority) + '">' + priLabel[t.priority] + '</span>');
       return '<div class="task' + (t.done ? ' is-done' : '') + '">' +
         '<button class="check" type="button" role="checkbox" aria-checked="' + (t.done ? 'true' : 'false') + '" data-action="toggle-task" data-id="' + esc(t.id) + '" aria-label="' + esc(t.title) + ' 완료 표시">' + CHECK_SVG + '</button>' +
         '<div class="task-body"><div class="task-title">' + esc(t.title) + '</div>' +
         (meta.length ? '<div class="task-meta">' + meta.join('') + '</div>' : '') + '</div>' +
-        (t.local ? '<button class="mini-del" type="button" data-action="del-task" data-id="' + esc(t.id) + '" aria-label="삭제">' + TRASH_SVG + '</button>' : '') +
+        '<button class="mini-edit" type="button" data-action="edit-task" data-id="' + esc(t.id) + '" aria-label="' + esc(t.title) + ' 수정">' + EDIT_SVG + '</button>' +
         '</div>';
     }).join('');
   }
 
-  function renderSchedule() {
-    const sched = dataSchedules();
-    const done = sched.filter(s => s.done).length;
-    $('#schedCountChip').textContent = done + ' / ' + sched.length;
-    $('#scheduleDate').textContent = dateLabel(state.data.date);
+  function schedCardHtml(s, isNext, nowMs) {
+    const sameDay = s.date === state.data.date;
+    const mins = toMinutes(s.time);
+    const isNow = isNext && sameDay && mins >= 0 && mins >= nowMs - 30 && mins <= nowMs + 45;
+    const cls = 'tl-item' + (s.done ? ' is-done' : '') + (isNow ? ' is-now' : '') + (state.editingSched === s.id ? ' is-editing' : '');
+    if (state.editingSched === s.id) return schedEditHtml(s, cls);
+    return '<div class="' + cls + '">' +
+      '<span class="tl-time">' + esc(s.time || '종일') + '</span>' +
+      '<span class="tl-dot"></span>' +
+      '<div class="tl-card"><div class="tl-top">' +
+      '<div class="tl-title">' + esc(s.title) + '</div>' +
+      '<button class="mini-edit" type="button" data-action="edit-sched" data-id="' + esc(s.id) + '" aria-label="' + esc(s.title) + ' 수정">' + EDIT_SVG + '</button>' +
+      '<button class="check" type="button" role="checkbox" aria-checked="' + (s.done ? 'true' : 'false') + '" data-action="toggle-sched" data-id="' + esc(s.id) + '" aria-label="' + esc(s.title) + ' 완료 표시">' + CHECK_SVG + '</button>' +
+      '</div><div class="tl-meta">' +
+      (isNext ? '<span class="tl-now-badge">' + (isNow ? '지금' : '다음') + '</span>' : '') +
+      (s.tag ? '<span class="tag t-' + esc(s.tag) + '">' + esc(s.tag) + '</span>' : '') +
+      (s.location ? '<span class="tl-place"><svg viewBox="0 0 24 24"><path d="M12 21s6.5-5.6 6.5-10.4A6.5 6.5 0 005.5 10.6C5.5 15.4 12 21 12 21z"/><circle cx="12" cy="10.3" r="2.3"/></svg>' + esc(s.location) + '</span>' : '') +
+      '</div>' + (s.memo ? '<p class="tl-memo">' + esc(s.memo) + '</p>' : '') + '</div></div>';
+  }
 
-    if (!sched.length) {
+  function schedEditHtml(s, cls) {
+    const id = esc(s.id);
+    return '<div class="' + (cls || 'tl-item is-editing') + '">' +
+      '<span class="tl-time">' + esc(s.time || '종일') + '</span>' +
+      '<span class="tl-dot"></span>' +
+      '<div class="tl-card"><div class="camp-edit-head"><span class="em">✏️</span><b>일정 수정</b></div>' +
+      '<form class="camp-form sched-edit-form" data-id="' + id + '" autocomplete="off" novalidate>' +
+      '<label class="field"><span>일정 이름</span>' +
+      '<input type="text" name="title" maxlength="70" value="' + esc(s.title) + '" required></label>' +
+      '<label class="field"><span>날짜</span><input type="date" name="date" value="' + esc(s.date) + '" required></label>' +
+      '<label class="field"><span>시간</span><span class="date-field">' +
+      '<input type="time" name="time" value="' + esc(s.time) + '">' +
+      '<label class="allday"><input type="checkbox" name="allday"' + (s.time ? '' : ' checked') + '>종일</label>' +
+      '</span></label>' +
+      '<div class="field-row">' +
+      '<label class="field"><span>장소 (선택)</span><input type="text" name="location" maxlength="40" value="' + esc(s.location) + '" placeholder="예) 어린이집"></label>' +
+      '<label class="field"><span>태그 (선택)</span><select name="tag">' + tagOptionsHtml(s.tag) + '</select></label>' +
+      '</div>' +
+      '<label class="field"><span>메모 (선택)</span><input type="text" name="memo" maxlength="120" value="' + esc(s.memo) + '" placeholder="예) 간식 챙기기"></label>' +
+      (state.schedConfirm === s.id
+        ? delConfirmHtml('sched', s.id, '이 일정을 삭제할까요? 되돌릴 수 없어요.')
+        : '<div class="camp-edit-actions">' +
+          '<button type="submit" class="submit-btn">저장</button>' +
+          '<button type="button" class="ghost-btn small" data-action="cancel-edit-sched" data-id="' + id + '">취소</button>' +
+          '<button type="button" class="del-btn" data-action="ask-del-sched" data-id="' + id + '">' + TRASH_SVG + '삭제</button>' +
+          '</div>') +
+      '</form></div></div>';
+  }
+
+  function timelineHtml(items, allowNext) {
+    const nowMs = nowMinutes();
+    let nextItem = null;
+    let allDay = null;
+    items.forEach(s => {
+      if (s.done) return;
+      const mins = toMinutes(s.time);
+      const sameDay = s.date === state.data.date;
+      if (sameDay && mins < 0) { if (!allDay) allDay = s; return; }
+      if (nextItem) return;
+      if (!sameDay || mins >= nowMs - 30) nextItem = s;
+    });
+    if (!nextItem) nextItem = allDay;
+    if (!allowNext) nextItem = null;
+    return items.map(s => schedCardHtml(s, !!(nextItem && nextItem.id === s.id), nowMs)).join('');
+  }
+
+  function renderSchedule() {
+    const all = allSchedules();
+    const today = state.data.date;
+    const done = all.filter(s => s.done).length;
+    const others = all.filter(s => s.date !== today);
+    const todayItems = all.filter(s => s.date === today);
+
+    $('#schedCountChip').textContent = done + ' / ' + all.length;
+    $('#scheduleDate').textContent = dateLabel(today) + (others.length ? ' · 다른 날 ' + others.length + '개' : '');
+
+    if (!all.length) {
       $('#scheduleList').innerHTML = '<div class="list-empty"><span class="em">☁️</span>오늘은 일정이 없어요.<br>여유로운 하루를 보내세요.</div>';
       return;
     }
-    const now = nowMinutes();
-    let nextItem = null;
-    sched.forEach(s => { if (!s.done && !nextItem && toMinutes(s.time) >= now - 30) nextItem = s; });
-    $('#scheduleList').innerHTML = sched.map(s => {
-      const mins = toMinutes(s.time);
-      const isNext = !!(nextItem && s.id === nextItem.id);
-      const badge = (isNext && Math.abs(mins - now) <= 45) ? '지금' : '다음';
-      const cls = 'tl-item' + (s.done ? ' is-done' : '') + (isNext ? ' is-now' : '');
-      return '<div class="' + cls + '">' +
-        '<span class="tl-time">' + esc(s.time || '--:--') + '</span>' +
-        '<span class="tl-dot"></span>' +
-        '<div class="tl-card"><div class="tl-top">' +
-        '<div class="tl-title">' + esc(s.title) + '</div>' +
-        '<button class="check" type="button" role="checkbox" aria-checked="' + (s.done ? 'true' : 'false') + '" data-action="toggle-sched" data-id="' + esc(s.id) + '" aria-label="' + esc(s.title) + ' 완료 표시">' + CHECK_SVG + '</button>' +
-        '</div><div class="tl-meta"><span class="tl-now-badge">' + badge + '</span>' +
-        (s.tag ? '<span class="tag t-' + esc(s.tag) + '">' + esc(s.tag) + '</span>' : '') +
-        (s.location ? '<span class="tl-place"><svg viewBox="0 0 24 24"><path d="M12 21s6.5-5.6 6.5-10.4A6.5 6.5 0 005.5 10.6C5.5 15.4 12 21 12 21z"/><circle cx="12" cy="10.3" r="2.3"/></svg>' + esc(s.location) + '</span>' : '') +
-        '</div></div></div>';
-    }).join('');
+
+    let html = todayItems.length
+      ? '<div class="timeline">' + timelineHtml(todayItems) + '</div>'
+      : '<div class="list-empty"><span class="em">☁️</span>오늘은 일정이 없어요.<br>여유로운 하루를 보내세요.</div>';
+
+    if (others.length) {
+      const order = [];
+      const map = {};
+      others.forEach(s => {
+        if (!map[s.date]) { map[s.date] = []; order.push(s.date); }
+        map[s.date].push(s);
+      });
+      order.sort((a, b) => {
+        const ap = a < today ? 1 : 0;
+        const bp = b < today ? 1 : 0;
+        if (ap !== bp) return ap - bp;
+        return ap ? (a < b ? 1 : -1) : (a < b ? -1 : 1);
+      });
+      html += '<div class="sched-others">' + order.map(d =>
+        '<div class="sched-group"><div class="sched-group-head"><b>' + esc(dayLabel(d)) + '</b>' +
+        '<span class="cnt">' + map[d].length + '개</span></div>' +
+        '<div class="timeline">' + timelineHtml(map[d], false) + '</div></div>'
+      ).join('') + '</div>';
+    }
+    $('#scheduleList').innerHTML = html;
   }
 
   function renderNotes() {
@@ -3087,7 +3445,7 @@ a{color:inherit}
     $('#charLine').textContent = lines[state.lineIndex];
 
     $('#statCamp').textContent = String(allCampaigns().filter(c => c.status !== '완료').length);
-    $('#statSched').textContent = String(dataSchedules().length);
+    $('#statSched').textContent = String(allSchedules().filter(s => !s.done).length);
     $('#statTasks').textContent = String(allTasks().filter(t => !t.done).length);
     $('#statFocus').textContent = String(bucket().sessions || 0);
   }
@@ -3241,34 +3599,209 @@ a{color:inherit}
     renderCharacter();
     toast(task.done ? '다시 할 일로 되돌렸어요.' : '하나 끝냈어요! 👏');
   }
+  function startEditTask(id) {
+    if (!findTask(id)) return;
+    state.editingTask = id;
+    state.taskConfirm = null;
+    renderTasks();
+    setTimeout(() => {
+      const card = $('.task.is-editing');
+      if (!card) return;
+      try { card.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (e) {}
+      const first = card.querySelector('input[name="title"]');
+      if (first) { try { first.focus({ preventScroll: true }); } catch (e) {} }
+    }, 60);
+  }
+  function cancelEditTask() {
+    state.editingTask = null;
+    state.taskConfirm = null;
+    renderTasks();
+  }
+  function saveTaskEdit(form) {
+    const id = form.getAttribute('data-id');
+    const task = findTask(id);
+    if (!task) { cancelEditTask(); return; }
+    const fd = new FormData(form);
+    const title = String(fd.get('title') || '').trim();
+    if (!title) { toast('할 일을 적어 주세요.'); const f = form.querySelector('input[name="title"]'); if (f) f.focus(); return; }
+    const patch = {
+      title: title,
+      tag: String(fd.get('tag') || '').trim(),
+      time: String(fd.get('time') || '').trim(),
+      priority: ['high', 'normal', 'low'].indexOf(String(fd.get('priority'))) >= 0 ? String(fd.get('priority')) : 'normal'
+    };
+    const b = bucket();
+    if (task.local) {
+      const item = b.local.tasks.filter(t => t.id === id)[0];
+      if (item) Object.assign(item, patch);
+      if (b.taskEdits) delete b.taskEdits[id];
+    } else {
+      b.taskEdits[id] = Object.assign({}, b.taskEdits[id], patch);
+    }
+    state.editingTask = null;
+    state.taskConfirm = null;
+    vibrate(8);
+    saveStore();
+    renderHome();
+    renderTasks();
+    renderCharacter();
+    toast('할 일을 수정했어요.');
+  }
+  function deleteTask(id) {
+    const task = findTask(id);
+    if (!task) return;
+    const b = bucket();
+    if (task.local) {
+      b.local.tasks = b.local.tasks.filter(t => t.id !== id);
+    } else {
+      if (b.taskDeleted.indexOf(id) < 0) b.taskDeleted.push(id);
+      delete b.tasks[id];
+      if (b.taskEdits) delete b.taskEdits[id];
+    }
+    state.editingTask = null;
+    state.taskConfirm = null;
+    saveStore();
+    renderHome();
+    renderTasks();
+    renderCharacter();
+    toast('할 일을 삭제했어요.');
+  }
+  function addTask(fields) {
+    const text = String(fields.title || '').trim();
+    if (!text) { toast('할 일을 적어 주세요.'); return false; }
+    bucket().local.tasks.push({
+      id: 'local-t-' + Date.now(),
+      title: text,
+      tag: String(fields.tag || '').trim(),
+      time: String(fields.time || '').trim(),
+      priority: ['high', 'normal', 'low'].indexOf(fields.priority) >= 0 ? fields.priority : 'normal',
+      done: false
+    });
+    saveStore();
+    vibrate(8);
+    renderHome();
+    renderTasks();
+    renderCharacter();
+    toast('할 일을 추가했어요.');
+    return true;
+  }
+
+  function findSched(id) { return allSchedules().filter(s => s.id === id)[0]; }
+
   function toggleSched(id) {
     const b = bucket();
-    const s = dataSchedules().filter(x => x.id === id)[0];
+    const s = findSched(id);
     if (!s) return;
-    b.schedules[id] = !s.done;
+    if (s.local) {
+      b.local.schedules.forEach(x => { if (x.id === id) x.done = !x.done; });
+    } else {
+      b.schedules[id] = !s.done;
+    }
     saveStore();
     vibrate(8);
     renderHome();
     renderSchedule();
     renderCharacter();
+    toast(s.done ? '다시 남은 일정으로 되돌렸어요.' : '일정 하나 마쳤어요! 🌿');
   }
-  function addTask(title) {
-    const text = String(title || '').trim();
-    if (!text) return;
-    bucket().local.tasks.push({
-      id: 'local-t-' + Date.now(), title: text, tag: '내가 추가', priority: 'normal', done: false
+  function startEditSched(id) {
+    if (!findSched(id)) return;
+    state.editingSched = id;
+    state.schedConfirm = null;
+    renderSchedule();
+    setTimeout(() => {
+      const card = $('.tl-item.is-editing');
+      if (!card) return;
+      try { card.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (e) {}
+      const first = card.querySelector('input[name="title"]');
+      if (first) { try { first.focus({ preventScroll: true }); } catch (e) {} }
+    }, 60);
+  }
+  function cancelEditSched() {
+    state.editingSched = null;
+    state.schedConfirm = null;
+    renderSchedule();
+  }
+  function schedPatchFrom(fd) {
+    const allDay = fd.get('allday') != null;
+    return {
+      title: String(fd.get('title') || '').trim(),
+      date: String(fd.get('date') || '').trim(),
+      time: allDay ? '' : String(fd.get('time') || '').trim(),
+      location: String(fd.get('location') || '').trim(),
+      tag: String(fd.get('tag') || '').trim(),
+      memo: String(fd.get('memo') || '').trim()
+    };
+  }
+  function saveSchedEdit(form) {
+    const id = form.getAttribute('data-id');
+    const s = findSched(id);
+    if (!s) { cancelEditSched(); return; }
+    const fd = new FormData(form);
+    const patch = schedPatchFrom(fd);
+    if (!patch.title) { toast('일정 이름을 적어 주세요.'); const f = form.querySelector('input[name="title"]'); if (f) f.focus(); return; }
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(patch.date)) { toast('날짜를 골라 주세요.'); const f = form.querySelector('input[name="date"]'); if (f) f.focus(); return; }
+    const b = bucket();
+    if (s.local) {
+      const item = b.local.schedules.filter(x => x.id === id)[0];
+      if (item) Object.assign(item, patch);
+      if (b.schedEdits) delete b.schedEdits[id];
+    } else {
+      b.schedEdits[id] = Object.assign({}, b.schedEdits[id], patch);
+    }
+    state.editingSched = null;
+    state.schedConfirm = null;
+    vibrate(8);
+    saveStore();
+    renderHome();
+    renderSchedule();
+    renderCharacter();
+    toast('일정을 수정했어요.' + (patch.date === state.data.date ? '' : ' ' + shortDate(patch.date) + '로 옮겼어요'));
+  }
+  function deleteSched(id) {
+    const s = findSched(id);
+    if (!s) return;
+    const b = bucket();
+    if (s.local) {
+      b.local.schedules = b.local.schedules.filter(x => x.id !== id);
+    } else {
+      if (b.schedDeleted.indexOf(id) < 0) b.schedDeleted.push(id);
+      delete b.schedules[id];
+      if (b.schedEdits) delete b.schedEdits[id];
+    }
+    state.editingSched = null;
+    state.schedConfirm = null;
+    saveStore();
+    renderHome();
+    renderSchedule();
+    renderCharacter();
+    toast('일정을 삭제했어요.');
+  }
+  function addSchedule(fields) {
+    const title = String(fields.title || '').trim();
+    const date = String(fields.date || '').trim() || state.data.date;
+    if (!title) { toast('일정 이름을 적어 주세요.'); return false; }
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) { toast('날짜를 골라 주세요.'); return false; }
+    const allDay = !!fields.allDay;
+    bucket().local.schedules.push({
+      id: 'local-s-' + Date.now(),
+      date: date,
+      time: allDay ? '' : String(fields.time || '').trim(),
+      title: title,
+      location: String(fields.location || '').trim(),
+      tag: String(fields.tag || '').trim(),
+      memo: String(fields.memo || '').trim(),
+      done: false
     });
     saveStore();
-    renderHome(); renderTasks(); renderCharacter();
-    toast('할 일을 추가했어요.');
+    vibrate(8);
+    renderHome();
+    renderSchedule();
+    renderCharacter();
+    toast('일정을 추가했어요.');
+    return true;
   }
-  function delTask(id) {
-    const b = bucket();
-    b.local.tasks = b.local.tasks.filter(t => t.id !== id);
-    saveStore();
-    renderHome(); renderTasks(); renderCharacter();
-    toast('삭제했어요.');
-  }
+
   function addNote(title, body) {
     const text = String(body || '').trim();
     if (!text) { toast('내용을 적어 주세요.'); return; }
@@ -3456,8 +3989,8 @@ a{color:inherit}
       greeting: d.greeting,
       bubble: d.bubble,
       system: d.system,
-      schedules: dataSchedules().map(s => ({ id: s.id, time: s.time, title: s.title, location: s.location, tag: s.tag, done: s.done })),
-      tasks: allTasks().map(t => ({ id: t.id, title: t.title, tag: t.tag, priority: t.priority, done: t.done })),
+      schedules: allSchedules().map(s => ({ id: s.id, date: s.date, time: s.time, title: s.title, location: s.location, tag: s.tag, memo: s.memo, done: s.done })),
+      tasks: allTasks().map(t => ({ id: t.id, title: t.title, tag: t.tag, time: t.time, priority: t.priority, done: t.done })),
       notes: allNotes().map(n => ({ id: n.id, title: n.title, body: n.body, color: n.color })),
       campaigns: allCampaigns().map(c => ({
         id: c.id, title: c.title, platform: c.platform, category: c.category,
@@ -3545,7 +4078,30 @@ a{color:inherit}
         break;
       case 'toggle-task': toggleTask(id); break;
       case 'toggle-sched': toggleSched(id); break;
-      case 'del-task': delTask(id); break;
+      case 'edit-task': startEditTask(id); break;
+      case 'cancel-edit-task': cancelEditTask(); break;
+      case 'ask-del-task':
+        state.editingTask = id;
+        state.taskConfirm = id;
+        renderTasks();
+        break;
+      case 'confirm-del-task': deleteTask(id); break;
+      case 'cancel-del-task':
+        state.taskConfirm = null;
+        renderTasks();
+        break;
+      case 'edit-sched': startEditSched(id); break;
+      case 'cancel-edit-sched': cancelEditSched(); break;
+      case 'ask-del-sched':
+        state.editingSched = id;
+        state.schedConfirm = id;
+        renderSchedule();
+        break;
+      case 'confirm-del-sched': deleteSched(id); break;
+      case 'cancel-del-sched':
+        state.schedConfirm = null;
+        renderSchedule();
+        break;
       case 'copy-note': copyNote(id); break;
       case 'del-note': delNote(id); break;
       case 'timer-toggle': toggleTimer(); break;
@@ -3592,12 +4148,51 @@ a{color:inherit}
     }
   });
 
-  document.getElementById('taskForm').addEventListener('submit', function (e) {
-    e.preventDefault();
-    const input = this.querySelector('input[name="title"]');
-    addTask(input.value);
-    input.value = '';
-    input.blur();
+  const taskAddForm = document.getElementById('taskAddForm');
+  if (taskAddForm) {
+    taskAddForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      const fd = new FormData(this);
+      if (addTask({ title: fd.get('title'), tag: fd.get('tag'), time: fd.get('time'), priority: fd.get('priority') })) {
+        this.reset();
+        const box = document.getElementById('taskAdd');
+        if (box) box.open = false;
+      }
+    });
+  }
+
+  const schedAdd = document.getElementById('schedAdd');
+  if (schedAdd) {
+    schedAdd.addEventListener('toggle', function () {
+      if (!this.open) return;
+      const dateInput = this.querySelector('input[name="date"]');
+      if (dateInput && !dateInput.value) dateInput.value = state.data ? state.data.date : todayStr();
+    });
+    const schedAddForm = document.getElementById('schedAddForm');
+    if (schedAddForm) {
+      schedAddForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const fd = new FormData(this);
+        const patch = schedPatchFrom(fd);
+        if (addSchedule({ title: patch.title, date: patch.date, time: patch.time, allDay: fd.get('allday') != null, location: patch.location, tag: patch.tag, memo: patch.memo })) {
+          this.reset();
+          const dateInput = this.querySelector('input[name="date"]');
+          if (dateInput) dateInput.value = state.data ? state.data.date : todayStr();
+          const box = document.getElementById('schedAdd');
+          if (box) box.open = false;
+        }
+      });
+    }
+  }
+
+  document.addEventListener('change', function (e) {
+    const el = e.target;
+    if (!el || el.name !== 'allday' || el.type !== 'checkbox') return;
+    const form = el.closest('form');
+    const t = form && form.querySelector('input[name="time"]');
+    if (!t) return;
+    t.disabled = !!el.checked;
+    if (el.checked) t.value = '';
   });
 
   document.getElementById('noteForm').addEventListener('submit', function (e) {
@@ -3615,9 +4210,10 @@ a{color:inherit}
 
   document.addEventListener('submit', function (e) {
     const form = e.target;
-    if (!form || !form.classList || !form.classList.contains('camp-edit-form')) return;
-    e.preventDefault();
-    saveCampaignEdit(form);
+    if (!form || !form.classList) return;
+    if (form.classList.contains('camp-edit-form')) { e.preventDefault(); saveCampaignEdit(form); return; }
+    if (form.classList.contains('task-edit-form')) { e.preventDefault(); saveTaskEdit(form); return; }
+    if (form.classList.contains('sched-edit-form')) { e.preventDefault(); saveSchedEdit(form); return; }
   });
 
   window.addEventListener('scroll', () => {

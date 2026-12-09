@@ -990,6 +990,8 @@ a{color:inherit}
 .tag.plat{background:var(--lav);color:var(--lav-deep)}
 .tag.cat{background:var(--mint);color:var(--mint-deep)}
 .tag.done{background:#EEEBE6;color:#9A8F84}
+.tag.visit{background:#EAF4EE;color:var(--mint-deep)}
+.tag.visit.none{background:#F7F1E9;color:#A2937F}
 .camp-note{
   margin:8px 0 0;
   font-size:10.5px;
@@ -1039,6 +1041,75 @@ a{color:inherit}
 }
 .icon-link svg{width:10px;height:10px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 .icon-link.del{color:#C0AFA0;border-color:transparent;background:transparent;padding:6px 7px}
+.icon-link svg{flex:none}
+.icon-link.edit{color:var(--rose-deep);border-color:var(--rose-line);background:#FFF7F8;padding:6px 9px}
+.icon-link.edit svg{width:11px;height:11px}
+
+/* ── campaign edit panel ──────────────────── */
+.camp.is-editing{
+  border-color:var(--rose-line);
+  background:linear-gradient(180deg,#FFFFFF 0%,#FFF9F9 100%);
+  box-shadow:0 4px 0 rgba(251,201,211,.55), 0 6px 18px rgba(203,160,124,.12);
+}
+.camp-edit-head{display:flex;align-items:center;gap:6px;margin-bottom:10px}
+.camp-edit-head .em{font-size:13px;line-height:1}
+.camp-edit-head b{font-size:12px;font-weight:900;letter-spacing:-.3px;color:var(--rose-deep)}
+.camp-edit-form{padding:0;gap:8px}
+.camp-edit-form .field > span{font-size:9px}
+.camp-edit-form input,
+.camp-edit-form select{padding:8px 10px;font-size:11.5px}
+.date-field{display:flex;align-items:center;gap:5px}
+.date-field input{flex:1;min-width:0}
+.date-clear{
+  flex:none;
+  padding:8px 9px;
+  border-radius:11px;
+  border:1.5px solid var(--line);
+  background:#fff;
+  color:var(--muted);
+  font-family:inherit;
+  font-size:9.5px;
+  font-weight:900;
+  cursor:pointer;
+}
+.date-clear:active{transform:scale(.96)}
+.camp-edit-actions{display:flex;align-items:center;gap:6px;margin-top:4px}
+.camp-edit-actions .submit-btn{flex:1;margin-top:0;padding:10px}
+.camp-edit-actions .ghost-btn.small{padding:9px 12px}
+.del-btn{
+  display:inline-flex;align-items:center;gap:4px;
+  padding:9px 11px;
+  border-radius:999px;
+  border:1.5px solid var(--rose-line);
+  background:#FFF3F5;
+  color:var(--rose-deep);
+  font-family:inherit;
+  font-size:10px;font-weight:900;
+  cursor:pointer;
+}
+.del-btn svg{width:11px;height:11px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.del-confirm{
+  margin-top:2px;
+  padding:10px 11px;
+  border-radius:14px;
+  background:#FFF3F5;
+  border:1.5px dashed var(--rose-line);
+}
+.del-confirm p{margin:0 0 8px;font-size:10.5px;font-weight:800;color:var(--rose-deep);letter-spacing:-.2px}
+.del-confirm .row{display:flex;gap:6px}
+.del-confirm .btn-danger{
+  flex:1;
+  padding:8px;
+  border:0;
+  border-radius:999px;
+  background:linear-gradient(160deg,#F28A9E,#DE6480);
+  color:#fff;
+  font-family:inherit;
+  font-size:11px;
+  font-weight:900;
+  cursor:pointer;
+}
+.del-confirm .ghost-btn.small{flex:none;padding:8px 12px}
 .empty-box{
   padding:22px 16px;
   text-align:center;
@@ -2287,6 +2358,7 @@ a{color:inherit}
   const WEEKDAYS = ['일', '월', '화', '수', '목', '금', '토'];
   const CHECK_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l4.7 4.7L19.5 7"/></svg>';
   const TRASH_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M9.5 7V5.5h5V7M7 7l.8 12h8.4L17 7"/></svg>';
+  const EDIT_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.8 19.2l.9-3.7L15.6 5.6a2 2 0 012.8 0l.4.4a2 2 0 010 2.8L8.9 19.1l-4.1.1z"/><path d="M14.6 6.6l2.8 2.8"/></svg>';
   const COPY_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="12" rx="3"/><path d="M15.5 5.5H7A2.5 2.5 0 004.5 8v8"/></svg>';
   const ARROW_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6.5l5.5 5.5L13 17.5"/></svg>';
   const OUT_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4.5h5.5V10M19 5l-7.5 7.5M18 14v4.5a1.5 1.5 0 01-1.5 1.5H6a1.5 1.5 0 01-1.5-1.5v-11A1.5 1.5 0 016 6h4"/></svg>';
@@ -2303,6 +2375,8 @@ a{color:inherit}
     lineIndex: 0,
     campFilter: '전체',
     kwFilter: '전체',
+    editingCamp: null,
+    confirmDelete: null,
     timer: { total: 1500, remaining: 1500, running: false, endAt: 0 },
     store: loadStore(),
     campStore: loadCampStore()
@@ -2412,10 +2486,15 @@ a{color:inherit}
       const raw = localStorage.getItem(CAMP_KEY);
       const parsed = raw ? JSON.parse(raw) : null;
       if (parsed && typeof parsed === 'object') {
-        return { status: parsed.status || {}, added: Array.isArray(parsed.added) ? parsed.added : [] };
+        return {
+          status: parsed.status || {},
+          added: Array.isArray(parsed.added) ? parsed.added : [],
+          edits: (parsed.edits && typeof parsed.edits === 'object') ? parsed.edits : {},
+          deleted: Array.isArray(parsed.deleted) ? parsed.deleted.map(String) : []
+        };
       }
     } catch (e) {}
-    return { status: {}, added: [] };
+    return { status: {}, added: [], edits: {}, deleted: [] };
   }
   function saveCampStore() {
     try { localStorage.setItem(CAMP_KEY, JSON.stringify(state.campStore)); } catch (e) {}
@@ -2525,16 +2604,29 @@ a{color:inherit}
     })).concat(state.data.notes.map(n => Object.assign({}, n, { local: false })));
   }
 
-  function allCampaigns() {
+  function campaignWithEdits(c) {
     const status = state.campStore.status || {};
-    const fromFile = state.data.campaigns.map(c => Object.assign({}, c, {
-      status: STATUSES.indexOf(status[c.id]) >= 0 ? status[c.id] : c.status,
-      local: false
-    }));
-    const added = (state.campStore.added || []).map(c => Object.assign({}, c, {
-      status: STATUSES.indexOf(status[c.id]) >= 0 ? status[c.id] : (c.status || '방문예정'),
-      local: true
-    }));
+    const edits = state.campStore.edits || {};
+    const e = edits[c.id];
+    const merged = Object.assign({}, c, e || {});
+    const picked = STATUSES.indexOf(status[c.id]) >= 0
+      ? status[c.id]
+      : (STATUSES.indexOf(merged.status) >= 0 ? merged.status : '방문예정');
+    merged.status = picked;
+    merged.visitDate = merged.visitDate || '';
+    merged.note = merged.note || '';
+    merged.url = merged.url || '';
+    merged.platform = merged.platform || '';
+    return merged;
+  }
+  function allCampaigns() {
+    const deleted = state.campStore.deleted || [];
+    const fromFile = state.data.campaigns
+      .filter(c => deleted.indexOf(c.id) < 0)
+      .map(c => Object.assign(campaignWithEdits(c), { local: false }));
+    const added = (state.campStore.added || [])
+      .filter(c => deleted.indexOf(c.id) < 0)
+      .map(c => Object.assign(campaignWithEdits(c), { local: true }));
     const merged = fromFile.concat(added);
     merged.sort((a, b) => {
       const aDone = a.status === '완료' ? 1 : 0;
@@ -2651,6 +2743,7 @@ a{color:inherit}
 
   function switchView(name) {
     if (!name) return;
+    if (name !== 'campaigns') { state.editingCamp = null; state.confirmDelete = null; }
     state.view = name;
     renderViews();
     try { window.scrollTo({ top: 0, behavior: 'auto' }); } catch (e) { window.scrollTo(0, 0); }
@@ -2680,7 +2773,10 @@ a{color:inherit}
     let campHtml = show.map(c => {
       const info = ddayInfo(c);
       const cls = 'dd-item' + (info.cls === 'hot' ? ' urgent' : '');
-      const meta = [c.platform, c.category, (shortDate(c.deadline) || '마감일 미정') + ' 마감'].filter(Boolean);
+      const meta = [c.platform, c.category,
+        (shortDate(c.deadline) || '마감일 미정') + ' 마감',
+        c.visitDate ? '방문 ' + shortDate(c.visitDate) : (c.category === '방문' ? '방문일 미정' : '')
+      ].filter(Boolean);
       return '<button type="button" class="' + cls + '" data-action="tab" data-view="campaigns">' +
         stampHtml(c) +
         '<span class="dd-body"><span class="dd-title">' + esc(c.title) + '</span>' +
@@ -2804,13 +2900,15 @@ a{color:inherit}
   }
 
   function campaignCardHtml(c) {
+    if (state.editingCamp === c.id) return campaignEditHtml(c);
     const info = ddayInfo(c);
     const cls = 'camp' + (info.cls === 'hot' ? ' urgent' : '') + (c.status === '완료' ? ' is-done' : '');
     const tags = [];
     if (c.platform) tags.push('<span class="tag plat">' + esc(c.platform) + '</span>');
     tags.push('<span class="tag cat">' + esc(c.category) + '</span>');
     if (c.deadline) tags.push('<span class="tag">' + esc(shortDate(c.deadline)) + ' 마감</span>');
-    if (c.visitDate) tags.push('<span class="tag done">방문 ' + esc(shortDate(c.visitDate)) + '</span>');
+    if (c.visitDate) tags.push('<span class="tag visit">방문 ' + esc(shortDate(c.visitDate)) + '</span>');
+    else if (c.category === '방문') tags.push('<span class="tag visit none">방문일 미정</span>');
     return '<article class="' + cls + '">' +
       '<div class="camp-top">' + stampHtml(c) +
       '<div class="camp-body"><span class="camp-title">' + esc(c.title) + '</span>' +
@@ -2821,8 +2919,51 @@ a{color:inherit}
       '<i class="st-dot"></i>' + esc(c.status) + '</button>' +
       '<span class="spacer"></span>' +
       (c.url ? '<a class="icon-link" href="' + esc(c.url) + '" target="_blank" rel="noopener">링크 ' + OUT_SVG + '</a>' : '') +
-      (c.local ? '<button type="button" class="icon-link del" data-action="del-camp" data-id="' + esc(c.id) + '" aria-label="삭제">' + TRASH_SVG + '</button>' : '') +
+      '<button type="button" class="icon-link edit" data-action="edit-camp" data-id="' + esc(c.id) + '" aria-label="' + esc(c.title) + ' 수정">' + EDIT_SVG + '수정</button>' +
       '</div></article>';
+  }
+
+  function optionsHtml(list, selected) {
+    return list.map(v => '<option value="' + esc(v) + '"' + (v === selected ? ' selected' : '') + '>' + esc(v) + '</option>').join('');
+  }
+
+  function campaignEditHtml(c) {
+    const id = esc(c.id);
+    const confirming = state.confirmDelete === c.id;
+    return '<article class="camp is-editing">' +
+      '<div class="camp-edit-head"><span class="em">✏️</span><b>체험단 수정</b></div>' +
+      '<form class="camp-form camp-edit-form" data-id="' + id + '" autocomplete="off" novalidate>' +
+      '<label class="field"><span>체험단 이름</span>' +
+      '<input type="text" name="title" maxlength="70" value="' + esc(c.title) + '" placeholder="예) 고양 일산 카페 방문 체험단" required></label>' +
+      '<div class="field-row">' +
+      '<label class="field"><span>플랫폼</span>' +
+      '<input type="text" name="platform" maxlength="20" value="' + esc(c.platform) + '" placeholder="디너의여왕"></label>' +
+      '<label class="field"><span>종류</span>' +
+      '<select name="category">' + optionsHtml(['방문', '배송'], c.category) + '</select></label>' +
+      '</div>' +
+      '<div class="field-row">' +
+      '<label class="field"><span>리뷰 마감일</span>' +
+      '<input type="date" name="deadline" value="' + esc(c.deadline) + '" required></label>' +
+      '<label class="field"><span>방문 예정일 (선택)</span>' +
+      '<span class="date-field"><input type="date" name="visitDate" value="' + esc(c.visitDate) + '">' +
+      '<button type="button" class="date-clear" data-action="clear-visit">비우기</button></span></label>' +
+      '</div>' +
+      '<label class="field"><span>상태</span>' +
+      '<select name="status">' + optionsHtml(STATUSES, c.status) + '</select></label>' +
+      '<label class="field"><span>링크 (선택)</span>' +
+      '<input type="url" name="url" maxlength="300" value="' + esc(c.url) + '" placeholder="https://"></label>' +
+      '<label class="field"><span>메모 (선택)</span>' +
+      '<input type="text" name="note" maxlength="120" value="' + esc(c.note) + '" placeholder="예) 사진 10장 · 1,000자 이상"></label>' +
+      (confirming
+        ? '<div class="del-confirm"><p>이 체험단을 삭제할까요? 되돌릴 수 없어요.</p>' +
+          '<div class="row"><button type="button" class="btn-danger" data-action="confirm-del-camp" data-id="' + id + '">삭제</button>' +
+          '<button type="button" class="ghost-btn small" data-action="cancel-del-camp" data-id="' + id + '">취소</button></div></div>'
+        : '<div class="camp-edit-actions">' +
+          '<button type="submit" class="submit-btn">저장</button>' +
+          '<button type="button" class="ghost-btn small" data-action="cancel-edit-camp" data-id="' + id + '">취소</button>' +
+          '<button type="button" class="del-btn" data-action="ask-del-camp" data-id="' + id + '">' + TRASH_SVG + '삭제</button>' +
+          '</div>') +
+      '</form></article>';
   }
 
   function renderKeywords() {
@@ -3167,12 +3308,75 @@ a{color:inherit}
     toast(next === '완료' ? '체험단 완료! 정말 수고했어요 🎉' : '상태를 ' + next + '(으)로 바꿨어요.');
   }
   function deleteCampaign(id) {
-    const before = state.campStore.added.length;
-    state.campStore.added = state.campStore.added.filter(c => c.id !== id);
+    const camp = findCampaign(id);
+    if (!camp) return;
+    if (camp.local) {
+      state.campStore.added = state.campStore.added.filter(c => c.id !== id);
+    } else {
+      const deleted = state.campStore.deleted || [];
+      if (deleted.indexOf(id) < 0) deleted.push(id);
+      state.campStore.deleted = deleted;
+    }
     delete state.campStore.status[id];
+    if (state.campStore.edits) delete state.campStore.edits[id];
+    state.editingCamp = null;
+    state.confirmDelete = null;
     saveCampStore();
     renderAll();
-    toast(before === state.campStore.added.length ? 'data.json에 있는 항목은 파일에서 지워 주세요.' : '삭제했어요.');
+    toast('삭제했어요.');
+  }
+  function startEditCampaign(id) {
+    const c = findCampaign(id);
+    if (!c) return;
+    state.editingCamp = id;
+    state.confirmDelete = null;
+    renderCampaigns();
+    setTimeout(() => {
+      const card = $('.camp.is-editing');
+      if (!card) return;
+      try { card.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (e) {}
+      const first = card.querySelector('input[name="title"]');
+      if (first) { try { first.focus({ preventScroll: true }); } catch (e) {} }
+    }, 60);
+  }
+  function cancelEditCampaign() {
+    state.editingCamp = null;
+    state.confirmDelete = null;
+    renderCampaigns();
+  }
+  function saveCampaignEdit(form) {
+    const id = form.getAttribute('data-id');
+    const camp = findCampaign(id);
+    if (!camp) { cancelEditCampaign(); return; }
+    const fd = new FormData(form);
+    const title = String(fd.get('title') || '').trim();
+    const deadline = String(fd.get('deadline') || '').trim();
+    if (!title) { toast('체험단 이름을 적어 주세요.'); form.querySelector('input[name="title"]').focus(); return; }
+    if (!deadline) { toast('리뷰 마감일을 골라 주세요.'); form.querySelector('input[name="deadline"]').focus(); return; }
+    const patch = {
+      title: title,
+      platform: String(fd.get('platform') || '').trim(),
+      category: fd.get('category') === '배송' ? '배송' : '방문',
+      visitDate: String(fd.get('visitDate') || '').trim(),
+      deadline: deadline,
+      status: STATUSES.indexOf(String(fd.get('status'))) >= 0 ? String(fd.get('status')) : '방문예정',
+      note: String(fd.get('note') || '').trim(),
+      url: String(fd.get('url') || '').trim()
+    };
+    if (camp.local) {
+      const item = (state.campStore.added || []).filter(c => c.id === id)[0];
+      if (item) Object.assign(item, patch);
+      if (state.campStore.edits) delete state.campStore.edits[id];
+    } else {
+      state.campStore.edits[id] = Object.assign({}, state.campStore.edits[id], patch);
+    }
+    state.campStore.status[id] = patch.status;
+    state.editingCamp = null;
+    state.confirmDelete = null;
+    vibrate(8);
+    saveCampStore();
+    renderAll();
+    toast('수정했어요.' + (patch.visitDate ? ' 방문일 ' + shortDate(patch.visitDate) + '로 저장했어요 🌷' : ''));
   }
   function addCampaignFromForm(form) {
     const fd = new FormData(form);
@@ -3349,10 +3553,29 @@ a{color:inherit}
       case 'preset': setPreset(el.getAttribute('data-min')); break;
       case 'next-line': nextLine(); break;
       case 'cycle-camp': cycleCampaign(id); break;
-      case 'del-camp': deleteCampaign(id); break;
+      case 'edit-camp': startEditCampaign(id); break;
+      case 'cancel-edit-camp': cancelEditCampaign(); break;
+      case 'ask-del-camp':
+        state.editingCamp = id;
+        state.confirmDelete = id;
+        renderCampaigns();
+        break;
+      case 'confirm-del-camp': deleteCampaign(id); break;
+      case 'cancel-del-camp':
+        state.confirmDelete = null;
+        renderCampaigns();
+        break;
+      case 'clear-visit': {
+        const f = el.closest('form');
+        const input = f && f.querySelector('input[name="visitDate"]');
+        if (input) { input.value = ''; input.focus(); }
+        break;
+      }
       case 'save-rec': saveRecommended(id); break;
       case 'filter-camp':
         state.campFilter = el.getAttribute('data-filter') || '전체';
+        state.editingCamp = null;
+        state.confirmDelete = null;
         renderCampaigns();
         break;
       case 'filter-kw':
@@ -3390,6 +3613,13 @@ a{color:inherit}
     addCampaignFromForm(this);
   });
 
+  document.addEventListener('submit', function (e) {
+    const form = e.target;
+    if (!form || !form.classList || !form.classList.contains('camp-edit-form')) return;
+    e.preventDefault();
+    saveCampaignEdit(form);
+  });
+
   window.addEventListener('scroll', () => {
     const bar = $('#topbar');
     if (bar) bar.classList.toggle('is-stuck', window.scrollY > 4);
@@ -3398,7 +3628,7 @@ a{color:inherit}
   document.addEventListener('visibilitychange', () => {
     if (!document.hidden) {
       if (state.timer.running) renderTimer();
-      if (state.data) { renderHeader(); renderHome(); renderCampaigns(); }
+      if (state.data) { renderHeader(); renderHome(); if (!state.editingCamp) renderCampaigns(); }
     }
   });
 

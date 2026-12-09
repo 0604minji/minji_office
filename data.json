@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T17:10:00+09:00",
-  "template": true,
+  "updatedAt": "2026-12-09T17:21:00+09:00",
+  "template": false,
   "owner": {
     "name": "밍지"
   },
@@ -11,13 +11,14 @@
     "lines": [
       "한 번에 하나씩 하면 오늘도 충분히 잘 흘러가요.",
       "체험단 마감일은 제가 세고 있을게요. 밍지님은 글만 쓰세요!",
-      "키워드 하나 골라서 오늘 한 편, 어떠세요?",
+      "모스에어 가습기는 12.10 마감이라 오늘 신청하는 게 좋아요.",
       "고양시 방문 체험단은 오후 8시 이후 방문 가능한 곳으로만 골라 두었어요.",
-      "사진 정리만 해 두면 후기는 금방 써져요. 제가 옆에서 도울게요."
+      "고양 방문 5곳은 모두 [릴스]형이에요. 촬영·편집이 되는지 먼저 확인해 주세요!",
+      "키워드 하나 골라서 오늘 한 편, 어떠세요?"
     ]
   },
-  "greeting": "좋은 오후예요, 밍지님!",
-  "bubble": "마감 임박 체험단 1개와 오늘의 황금 키워드를 한곳에 모아 두었어요 🌷",
+  "greeting": "좋은 저녁이에요, 밍지님!",
+  "bubble": "신청할 만한 체험단 13곳과 실측 키워드 16개를 모아 뒀어요. 당첨되면 + 버튼으로 알려주세요 🌷",
   "system": {
     "label": "모두 정상",
     "detail": "비서실 가동 중"
@@ -42,16 +43,23 @@
     {
       "id": "s-2030",
       "time": "20:30",
-      "title": "일산 카페 체험단 방문",
-      "location": "일산동구",
+      "title": "체험단 신청 마감 확인",
+      "location": "리뷰플레이스 · 디너의여왕",
       "tag": "체험단",
       "done": false
     }
   ],
   "tasks": [
     {
-      "id": "t-photo",
-      "title": "체험단 후기 사진 정리하기",
+      "id": "t-apply",
+      "title": "모스에어 가습기 체험단 신청 (12.10 마감)",
+      "tag": "체험단",
+      "priority": "high",
+      "done": false
+    },
+    {
+      "id": "t-goyang",
+      "title": "고양 방문 5곳 중 1곳 골라 릴스 체험단 신청",
       "tag": "체험단",
       "priority": "high",
       "done": false
@@ -60,7 +68,7 @@
       "id": "t-post",
       "title": "오늘 키워드로 글 1편 발행",
       "tag": "업무",
-      "priority": "high",
+      "priority": "normal",
       "done": false
     },
     {
@@ -68,13 +76,6 @@
       "title": "아이 간식 장보기",
       "tag": "육아",
       "priority": "normal",
-      "done": false
-    },
-    {
-      "id": "t-reply",
-      "title": "블로그 댓글 답글 달기",
-      "tag": "업무",
-      "priority": "low",
       "done": false
     },
     {
@@ -89,13 +90,13 @@
     {
       "id": "n-today",
       "title": "오늘의 메모",
-      "body": "마감 임박 체험단 후기 먼저 쓰고, 저녁 방문 사진은 내일 정리하기.",
+      "body": "모스에어는 12.10 마감이라 오늘 신청. 고양 방문 5곳은 전부 [릴스]형이라 릴스 촬영·편집이 되는지 먼저 확인하기.",
       "color": "lavender"
     },
     {
       "id": "n-idea",
       "title": "키워드 아이디어",
-      "body": "고양시 데이트 맛집 → 아이랑 갈 만한 곳으로 이어서 쓰면 좋겠다.",
+      "body": "쿠우쿠우가격(경쟁도 2.08) → 12월 성수기라 지금 쓰기 좋아요. 고양스타필드맛집과 이어서 쓰면 좋겠다.",
       "color": "mint"
     },
     {
@@ -105,163 +106,299 @@
       "color": "peach"
     }
   ],
-  "campaigns": [
-    {
-      "id": "c-sample-1",
-      "title": "고양 일산 브런치 카페 방문 체험단",
-      "platform": "레뷰",
-      "category": "방문",
-      "visitDate": "2026-12-11",
-      "deadline": "2026-12-12",
-      "status": "방문예정",
-      "note": "방문 후 3일 안에 포스팅 · 사진 10장",
-      "url": "https://www.revu.net"
-    },
-    {
-      "id": "c-sample-2",
-      "title": "아기 이유식 밀키트 배송형 체험단",
-      "platform": "디너의여왕",
-      "category": "배송",
-      "visitDate": "",
-      "deadline": "2026-12-15",
-      "status": "작성대기",
-      "note": "제품 수령 완료 · 사진 8장 + 1,000자",
-      "url": "https://www.dinnerqueen.net"
-    },
-    {
-      "id": "c-sample-3",
-      "title": "공기청정기 리뷰 체험단",
-      "platform": "리뷰노트",
-      "category": "배송",
-      "visitDate": "",
-      "deadline": "2026-12-22",
-      "status": "완료",
-      "note": "포스팅 완료 · 링크 제출함",
-      "url": "https://www.reviewnote.co.kr"
-    }
-  ],
+  "campaigns": [],
   "recommendedCampaigns": [
     {
-      "id": "r-sample-1",
-      "title": "고양시 일산동구 베이커리 카페 방문 체험단",
-      "category": "고양시 방문",
-      "visitHours": "~21:00",
-      "deadline": "2026-12-12",
-      "platform": "레뷰",
-      "url": "https://www.revu.net",
-      "note": "주말 방문 가능"
+      "id": "r-b0",
+      "title": "[자사몰/피드] 모스에어 이끼 가습기 화이트 (13만원 상당)",
+      "category": "가전",
+      "visitHours": "배송",
+      "deadline": "2026-12-10",
+      "platform": "리뷰플레이스",
+      "url": "https://www.reviewplace.co.kr/pr/?id=324934",
+      "note": "⭐오늘 마감 · 0원 쿠폰 구매(당일구매) · 5명 모집/신청 90"
     },
     {
-      "id": "r-sample-2",
-      "title": "고양시 덕양구 가족 한식당 방문 체험단",
+      "id": "r-a1",
+      "title": "[고양 일산동구][릴스] 아지트 혼술바 25차",
       "category": "고양시 방문",
-      "visitHours": "~20:00",
+      "visitHours": "20:00~03:00 (금·토 ~04:00)",
+      "deadline": "2026-12-15",
+      "platform": "디너의여왕",
+      "url": "https://dinnerqueen.net/taste/1689104",
+      "note": "[릴스] 필수 · 3만원 체험권(2인, 추가금 본인) · 1명 모집 · 연중무휴"
+    },
+    {
+      "id": "r-a2",
+      "title": "[고양 일산동구][릴스] 밤을담다 일산식사점 25차",
+      "category": "고양시 방문",
+      "visitHours": "일~목 17:00~00:00",
+      "deadline": "2026-12-15",
+      "platform": "디너의여왕",
+      "url": "https://dinnerqueen.net/taste/1689112",
+      "note": "[릴스] 필수 · 10만원 식사권 · 사시미 1인 주문 필수 · 금·토·공휴일 전날 불가"
+    },
+    {
+      "id": "r-a3",
+      "title": "[고양 덕양구][릴스] 밤을담다 삼송원흥점 33차",
+      "category": "고양시 방문",
+      "visitHours": "16:00~00:30",
+      "deadline": "2026-12-15",
+      "platform": "디너의여왕",
+      "url": "https://dinnerqueen.net/taste/1690108",
+      "note": "[릴스] 필수 · 5만원 식사권 · 금·토·공휴일 전날 불가"
+    },
+    {
+      "id": "r-a4",
+      "title": "[고양 일산동구][릴스] 로바다야끼온담 5차",
+      "category": "고양시 방문",
+      "visitHours": "월~목 18:00~22:00",
+      "deadline": "2026-12-15",
+      "platform": "디너의여왕",
+      "url": "https://dinnerqueen.net/taste/1689945",
+      "note": "[릴스] 필수 · 4만원 식사권 · 금~일 체험 불가"
+    },
+    {
+      "id": "r-a5",
+      "title": "[고양 일산서구][릴스] 솥내음 일산킨텍스점 43차",
+      "category": "고양시 방문",
+      "visitHours": "매일 10:30~21:00",
+      "deadline": "2026-12-15",
+      "platform": "디너의여왕",
+      "url": "https://dinnerqueen.net/taste/1688877",
+      "note": "[릴스] 필수 · 5만원 식사권 · 브레이크 15~16시 · 수요일 격주 휴무"
+    },
+    {
+      "id": "r-b1",
+      "title": "[블로그] 모모브릭 스텝2 토들러 탑투토 로션 (12~36개월)",
+      "category": "육아",
+      "visitHours": "배송",
       "deadline": "2026-12-16",
-      "platform": "강남맛집",
-      "url": "https://www.gangnamfood.kr",
-      "note": "2인 방문"
+      "platform": "리뷰플레이스",
+      "url": "https://www.reviewplace.co.kr/pr/?id=325961",
+      "note": "로션 1개 · 20명 모집/신청 51"
     },
     {
-      "id": "r-sample-3",
-      "title": "아기 수면등 배송형 체험단",
-      "category": "육아·가전·리빙",
+      "id": "r-b2",
+      "title": "[블로그] 프띠아띠 PPSU 디노베이지 젖병",
+      "category": "육아",
+      "visitHours": "배송",
+      "deadline": "2026-12-15",
+      "platform": "리뷰플레이스",
+      "url": "https://www.reviewplace.co.kr/pr/?id=325833",
+      "note": "젖병 250+150ml+젖꼭지 · 10명 모집/신청 70"
+    },
+    {
+      "id": "r-b3",
+      "title": "[스스/블로그] 베이비스토리 업다운 수유쿠션",
+      "category": "육아",
+      "visitHours": "배송",
+      "deadline": "2026-12-16",
+      "platform": "리뷰플레이스",
+      "url": "https://www.reviewplace.co.kr/pr/?id=325935",
+      "note": "스스 페이백 59,800P · 5명 모집/신청 16"
+    },
+    {
+      "id": "r-b4",
+      "title": "[블로그] 메이저필터 코웨이 가습필터",
+      "category": "가전",
       "visitHours": "배송",
       "deadline": "2026-12-14",
-      "platform": "디너의여왕",
-      "url": "https://www.dinnerqueen.net",
-      "note": "제품 제공"
+      "platform": "리뷰플레이스",
+      "url": "https://www.reviewplace.co.kr/pr/?id=325951",
+      "note": "필터 1개 · 10명 모집/신청 2 (경쟁 최저)"
+    },
+    {
+      "id": "r-b5",
+      "title": "[블로그/스스] 이프림 올스텐304 확장형 식기건조대 2단",
+      "category": "리빙",
+      "visitHours": "배송",
+      "deadline": "2026-12-15",
+      "platform": "리뷰플레이스",
+      "url": "https://www.reviewplace.co.kr/pr/?id=325794",
+      "note": "스스 페이백 118,900P · 5명 모집/신청 225"
+    },
+    {
+      "id": "r-b6",
+      "title": "[블로그/스스] 이프림 올스텐 3단 빨래바구니 130L",
+      "category": "리빙",
+      "visitHours": "배송",
+      "deadline": "2026-12-15",
+      "platform": "리뷰플레이스",
+      "url": "https://www.reviewplace.co.kr/pr/?id=325798",
+      "note": "스스 페이백 153,900P · 5명 모집/신청 401"
+    },
+    {
+      "id": "r-b7",
+      "title": "[블로그] 티나인랩 보풀제거기 TN-3000",
+      "category": "리빙",
+      "visitHours": "배송",
+      "deadline": "2026-12-16",
+      "platform": "리뷰플레이스",
+      "url": "https://www.reviewplace.co.kr/pr/?id=326071",
+      "note": "보풀제거기 1개 · 10명 모집/신청 47"
     }
   ],
   "keywords": [
     {
       "id": "k-y1",
-      "keyword": "아기 이유식 시작 시기",
+      "keyword": "유치원 우선모집",
       "topic": "육아",
-      "searchVolume": 1900,
-      "docCount": 720,
-      "competition": 0.38,
-      "source": "템플릿(예시)",
-      "checkedAt": ""
-    },
-    {
-      "id": "k-y2",
-      "keyword": "돌아기 간식 추천",
-      "topic": "육아",
-      "searchVolume": 1300,
-      "docCount": 540,
-      "competition": 0.42,
-      "source": "템플릿(예시)",
-      "checkedAt": ""
-    },
-    {
-      "id": "k-y3",
-      "keyword": "아기 코막힘 완화",
-      "topic": "육아",
-      "searchVolume": 2400,
-      "docCount": 980,
-      "competition": 0.41,
-      "source": "템플릿(예시)",
-      "checkedAt": ""
+      "searchVolume": 26220,
+      "docCount": 49147,
+      "competition": 1.87,
+      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+      "checkedAt": "2026-12-09"
     },
     {
       "id": "k-l1",
-      "keyword": "원룸 수납장 추천",
+      "keyword": "과탄산소다",
       "topic": "리빙",
-      "searchVolume": 1600,
-      "docCount": 610,
-      "competition": 0.38,
-      "source": "템플릿(예시)",
-      "checkedAt": ""
-    },
-    {
-      "id": "k-l2",
-      "keyword": "욕실 곰팡이 제거",
-      "topic": "리빙",
-      "searchVolume": 2900,
-      "docCount": 1100,
-      "competition": 0.38,
-      "source": "템플릿(예시)",
-      "checkedAt": ""
-    },
-    {
-      "id": "k-l3",
-      "keyword": "이불 빨래 건조",
-      "topic": "리빙",
-      "searchVolume": 1100,
-      "docCount": 430,
-      "competition": 0.39,
-      "source": "템플릿(예시)",
-      "checkedAt": ""
+      "searchVolume": 26980,
+      "docCount": 219387,
+      "competition": 8.13,
+      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+      "checkedAt": "2026-12-09"
     },
     {
       "id": "k-f1",
-      "keyword": "고양시 데이트 맛집",
+      "keyword": "쿠우쿠우가격",
       "topic": "맛집",
-      "searchVolume": 1400,
-      "docCount": 520,
-      "competition": 0.37,
-      "source": "템플릿(예시)",
-      "checkedAt": ""
+      "searchVolume": 74200,
+      "docCount": 154662,
+      "competition": 2.08,
+      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "k-y2",
+      "keyword": "육아휴직 급여 신청",
+      "topic": "육아",
+      "searchVolume": 32500,
+      "docCount": 147955,
+      "competition": 4.55,
+      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "k-l2",
+      "keyword": "식기건조대 추천",
+      "topic": "리빙",
+      "searchVolume": 39700,
+      "docCount": 608059,
+      "competition": 15.32,
+      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+      "checkedAt": "2026-12-09"
     },
     {
       "id": "k-f2",
-      "keyword": "일산 가성비 맛집",
+      "keyword": "고양스타필드맛집",
       "topic": "맛집",
-      "searchVolume": 1800,
-      "docCount": 760,
-      "competition": 0.42,
-      "source": "템플릿(예시)",
-      "checkedAt": ""
+      "searchVolume": 17470,
+      "docCount": 136600,
+      "competition": 7.82,
+      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "k-y3",
+      "keyword": "베이비페어",
+      "topic": "육아",
+      "searchVolume": 68800,
+      "docCount": 454673,
+      "competition": 6.61,
+      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "k-l3",
+      "keyword": "정수기 렌탈",
+      "topic": "리빙",
+      "searchVolume": 39600,
+      "docCount": 657749,
+      "competition": 16.61,
+      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+      "checkedAt": "2026-12-09"
     },
     {
       "id": "k-f3",
-      "keyword": "고양 아기랑 갈만한 식당",
+      "keyword": "원흥역맛집",
       "topic": "맛집",
-      "searchVolume": 900,
-      "docCount": 310,
-      "competition": 0.34,
-      "source": "템플릿(예시)",
-      "checkedAt": ""
+      "searchVolume": 4280,
+      "docCount": 53054,
+      "competition": 12.4,
+      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "k-y4",
+      "keyword": "아이돌봄서비스",
+      "topic": "육아",
+      "searchVolume": 93100,
+      "docCount": 741702,
+      "competition": 7.97,
+      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "k-l4",
+      "keyword": "겨울 이불 추천",
+      "topic": "리빙",
+      "searchVolume": 8300,
+      "docCount": 850509,
+      "competition": 102.47,
+      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "k-f4",
+      "keyword": "킨텍스맛집",
+      "topic": "맛집",
+      "searchVolume": 11840,
+      "docCount": 177814,
+      "competition": 15.02,
+      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "k-y5",
+      "keyword": "배우자 출산휴가",
+      "topic": "육아",
+      "searchVolume": 8300,
+      "docCount": 77410,
+      "competition": 9.33,
+      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "k-l5",
+      "keyword": "가습기 청소",
+      "topic": "리빙",
+      "searchVolume": 3050,
+      "docCount": 411276,
+      "competition": 134.84,
+      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "k-f5",
+      "keyword": "일산 킨텍스 맛집",
+      "topic": "맛집",
+      "searchVolume": 7410,
+      "docCount": 140394,
+      "competition": 18.95,
+      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "k-y6",
+      "keyword": "첫만남이용권",
+      "topic": "육아",
+      "searchVolume": 27510,
+      "docCount": 325165,
+      "competition": 11.82,
+      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+      "checkedAt": "2026-12-09"
     }
   ],
   "focusMinutes": 25

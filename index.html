@@ -1180,6 +1180,14 @@ a{color:inherit}
   flex-wrap:wrap;
   font-variant-numeric:tabular-nums;
 }
+.kw-row .kw-stats em.g-mid{
+  color:var(--butter-deep);
+  background:var(--butter);
+}
+.kw-row .kw-stats em.g-hot{
+  color:var(--rose-deep);
+  background:var(--rose-soft);
+}
 .kw-row .kw-stats em{
   font-style:normal;
   color:var(--mint-deep);
@@ -2029,7 +2037,7 @@ a{color:inherit}
       <div class="view-head">
         <div>
           <h2>블로그 <em>황금 키워드</em></h2>
-          <p class="view-sub">경쟁도 1 미만 · 매일 쓰기 좋은 키워드</p>
+          <p class="view-sub">SOMOON 실측 2026-12-09 · 문서수÷검색량 낮은 순</p>
         </div>
         <span class="count-chip" id="kwChip">0</span>
       </div>
@@ -2048,7 +2056,7 @@ a{color:inherit}
 
       <div id="keywordList"></div>
 
-      <p class="hint">키워드를 누르면 바로 복사돼요. <b>경쟁도 = 월간 문서수 ÷ 월간 검색량</b>이라 1보다 작을수록 상위 노출이 쉬워요.</p>
+      <p class="hint">키워드를 누르면 바로 복사돼요. <b>경쟁도 = 블로그 문서수 ÷ 월간 검색량</b> — 1 미만 황금 · 5 미만 좋음 · 20 미만 보통 · 20 이상 치열해요.</p>
     </section>
 
     <!-- ═════════════ 캐릭터 ═════════════ -->
@@ -2563,6 +2571,13 @@ a{color:inherit}
       esc(info.main) + (info.sub ? '<small>' + esc(info.sub) + '</small>' : '') + '</span>';
   }
 
+  function gradeCls(c) {
+    if (!(c > 0)) return '';
+    if (c < 5) return 'g-good';
+    if (c < 20) return 'g-mid';
+    return 'g-hot';
+  }
+
   function keywordsByTopic() {
     const out = { 육아: [], 리빙: [], 맛집: [] };
     state.data.keywords.forEach(k => {
@@ -2834,7 +2849,7 @@ a{color:inherit}
         '<div class="kw-table">' + list.map(k =>
           '<div class="kw-row">' +
           '<div class="info"><span class="kw-name">' + esc(k.keyword) + '</span>' +
-          '<span class="kw-stats">월 ' + num(k.searchVolume) + ' 검색 · 문서 ' + num(k.docCount) + ' · <em>경쟁도 ' + k.competition.toFixed(2) + '</em></span></div>' +
+          '<span class="kw-stats">월 ' + num(k.searchVolume) + ' 검색 · 문서 ' + num(k.docCount) + ' · <em class="' + gradeCls(k.competition) + '">경쟁도 ' + k.competition.toFixed(2) + '</em></span></div>' +
           '<button type="button" class="copy-btn" data-action="copy-kw" data-text="' + esc(k.keyword) + '">' + COPY_SVG + '복사</button>' +
           '</div>'
         ).join('') + '</div></section>';

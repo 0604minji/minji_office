@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-09",
+  "updatedAt": "2026-12-09T16:10:00+09:00",
+  "owner": {
+    "name": "밍지"
+  },
+  "assistant": {
+    "name": "마스터",
+    "role": "밍지님의 비서",
+    "lines": [
+      "한 번에 하나씩 하면 오늘도 충분히 잘 흘러가요.",
+      "보고서는 초안만 있으면 반은 끝난 거예요.",
+      "잠깐 창밖 보고 오세요, 3분이면 충분해요.",
+      "오늘 챙길 건 다섯 개, 제가 세고 있을게요."
+    ]
+  },
+  "greeting": "좋은 오후예요, 밍지님!",
+  "bubble": "오늘은 일정 3개, 할 일 5개예요. 제가 옆에서 하나씩 짚어드릴게요 🌤️",
+  "system": {
+    "label": "모두 정상",
+    "detail": "비서실 가동 중"
+  },
+  "schedules": [
+    {
+      "id": "s-0930",
+      "time": "09:30",
+      "title": "팀 주간 미팅",
+      "location": "3층 회의실",
+      "tag": "업무",
+      "done": true
+    },
+    {
+      "id": "s-1300",
+      "time": "13:00",
+      "title": "점심 약속",
+      "location": "성수동 카페",
+      "tag": "개인",
+      "done": false
+    },
+    {
+      "id": "s-1900",
+      "time": "19:00",
+      "title": "필라테스",
+      "location": "강남 센터",
+      "tag": "건강",
+      "done": false
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t-report",
+      "title": "주간 보고서 초안 마무리",
+      "tag": "업무",
+      "priority": "high",
+      "done": false
+    },
+    {
+      "id": "t-review",
+      "title": "리뷰용 자료 한 장으로 정리",
+      "tag": "업무",
+      "priority": "normal",
+      "done": false
+    },
+    {
+      "id": "t-groceries",
+      "title": "장보기 목록 정리",
+      "tag": "생활",
+      "priority": "low",
+      "done": false
+    },
+    {
+      "id": "t-pilates",
+      "title": "필라테스 복장 챙기기",
+      "tag": "건강",
+      "priority": "normal",
+      "done": false
+    },
+    {
+      "id": "t-bank",
+      "title": "자동이체 확인",
+      "tag": "생활",
+      "priority": "normal",
+      "done": true
+    }
+  ],
+  "notes": [
+    {
+      "id": "n-today",
+      "title": "오늘의 메모",
+      "body": "오후 3시까지 보고서 초안, 4시 리뷰. 저녁에는 30분 산책하기.",
+      "color": "lavender"
+    },
+    {
+      "id": "n-idea",
+      "title": "아이디어",
+      "body": "다음 주 워크숍은 세션 3개로 짧게 나누면 좋겠다.",
+      "color": "mint"
+    },
+    {
+      "id": "n-shopping",
+      "title": "장바구니",
+      "body": "요거트, 방울토마토, 커피 원두",
+      "color": "peach"
+    }
+  ],
+  "focusMinutes": 25
+}

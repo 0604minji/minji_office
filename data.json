@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "updatedAt": "2026-12-10T12:18:37+09:00",
+ "updatedAt": "2026-12-10T20:20:00+09:00",
  "template": false,
  "owner": {
   "name": "밍지"
@@ -17,8 +17,8 @@
    "키워드 하나 골라서 오늘 한 편, 어떠세요?"
   ]
  },
- "greeting": "모아뷰에서 블로그형 체험단 40곳(고양 방문 17 + 배송 23)을 골랐어요. 오늘 12.10 마감은 뚱이네포차 3차예요 🍢",
- "bubble": "모아뷰에서 블로그형 체험단 27곳(고양 방문 14 + 배송 13)을 골랐어요. 오늘 12.10 마감은 맨 위 뚱이네포차 3차예요 🍢",
+ "greeting": "모아뷰에서 블로그형 체험단 57곳(고양 방문 17 + 배송 40)을 골랐어요. 오늘 12.10 마감은 뚱이네포차 3차예요 🍢",
+ "bubble": "모아뷰에서 블로그형 체험단 57곳(고양 방문 17 + 배송 40)을 골랐어요. 오늘 12.10 마감은 맨 위 뚱이네포차 3차예요 🍢",
  "system": {
   "label": "모두 정상",
   "detail": "비서실 가동 중"
@@ -76,6 +76,176 @@
    "platform": "디너의여왕",
    "url": "https://dinnerqueen.net/taste/1693948",
    "note": "블로그형 · 5만원 식사권(2인 기준 1팀, 추가금액 본인부담) · 모집 5명/신청 20 (4배) · 예약 필수·당일예약 불가 · 일산동구 장항동 856-2"
+  },
+  {
+   "id": "r-b25",
+   "title": "[블로그·배송] 유아 기질 테스트",
+   "category": "육아",
+   "visitHours": "배송(이메일 결과)",
+   "deadline": "2026-12-13",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262757",
+   "note": "무료 제공(30,000원 상당) · 모집 10명/신청 4 · 검사 신청·결과 수령 과정과 리포트 화면 촬영 필요"
+  },
+  {
+   "id": "r-b26",
+   "title": "[블로그·배송] 침대용 전기장판 싱글 100x200cm",
+   "category": "가전",
+   "visitHours": "배송",
+   "deadline": "2026-12-13",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262789",
+   "note": "무료 제공(175,000원 상당) · 모집 10명/신청 31 (3.1배)"
+  },
+  {
+   "id": "r-b27",
+   "title": "[블로그·배송] RFID 도어락 키링",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-13",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262792",
+   "note": "무료 제공(10,000원 상당, 색상 랜덤) · 모집 10명/신청 14 (1.4배)"
+  },
+  {
+   "id": "r-b28",
+   "title": "[블로그·배송] 생화 꽃다발",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-13",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262833",
+   "note": "무료 제공(18,900원 상당) · 모집 10명/신청 15 (1.5배)"
+  },
+  {
+   "id": "r-b29",
+   "title": "[블로그·배송] 별 비즈키링",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-13",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262740",
+   "note": "무료 제공(6,900원 상당) · 모집 10명/신청 14 (1.4배) · 어린이집·단체 선물 상황 언급 권장"
+  },
+  {
+   "id": "r-b30",
+   "title": "[블로그·배송] 디자인 수영모",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-13",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262812",
+   "note": "무료 제공(14,400원 상당) · 모집 10명/신청 8 · 경쟁률 0.8"
+  },
+  {
+   "id": "r-b31",
+   "title": "[블로그·배송] 로봇청소기 문턱 발판",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-14",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262689",
+   "note": "무료 제공(7,900원 상당, 그레이) · 모집 10명/신청 7 · 설치 후 로봇청소기 통과 장면 촬영"
+  },
+  {
+   "id": "r-b32",
+   "title": "[블로그·배송] 모모브릭 스텝1 인펀트 로션 (0~12개월)",
+   "category": "육아",
+   "visitHours": "배송",
+   "deadline": "2026-12-15",
+   "platform": "리뷰플레이스",
+   "url": "https://www.reviewplace.co.kr/pr/?id=326308",
+   "note": "무료 배송(로션 1개) · 모집 10명/신청 40 (4배) · 0~12개월 자녀를 둔 블로거만·아이 노출 필수"
+  },
+  {
+   "id": "r-b33",
+   "title": "[블로그·배송] 모모브릭 스텝3 프리스쿨 로션 (3~5세)",
+   "category": "육아",
+   "visitHours": "배송",
+   "deadline": "2026-12-15",
+   "platform": "리뷰플레이스",
+   "url": "https://www.reviewplace.co.kr/pr/?id=326314",
+   "note": "무료 배송(로션 1개) · 모집 10명/신청 33 (3.3배) · 3~5세 자녀를 둔 블로거만·아이 노출 필수"
+  },
+  {
+   "id": "r-b34",
+   "title": "[블로그·배송] 집게형 홈캠거치대",
+   "category": "육아",
+   "visitHours": "배송",
+   "deadline": "2026-12-15",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262691",
+   "note": "무료 제공(16,800원 상당) · 모집 5명/신청 12 (2.4배)"
+  },
+  {
+   "id": "r-b35",
+   "title": "[블로그·배송] 제트스킨 나노슬림 케이스 갤럭시",
+   "category": "가전",
+   "visitHours": "배송",
+   "deadline": "2026-12-15",
+   "platform": "리뷰플레이스",
+   "url": "https://www.reviewplace.co.kr/pr/?id=326371",
+   "note": "무료 배송(케이스 1개, 색상 택1) · 모집 10명/신청 15 (1.5배) · 갤럭시 S23~S26 시리즈만"
+  },
+  {
+   "id": "r-b36",
+   "title": "[블로그·배송] 갤럭시S26 맥세이프 투명 케이스",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-15",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262582",
+   "note": "무료 제공(11,000원 상당, 무통장 방식=실입금 없음) · 모집 5명/신청 6 · 갤럭시 S26 시리즈만"
+  },
+  {
+   "id": "r-b37",
+   "title": "[블로그·배송] 천연가죽 자석 책갈피",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-16",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262928",
+   "note": "무료 제공(27,000원 상당, 무통장 방식=실입금 없음) · 모집 5명/신청 8 · 책을 많이 읽는 분 우대"
+  },
+  {
+   "id": "r-b38",
+   "title": "[블로그·배송] 벤딕트 스노우 스프레이 체인 2개",
+   "category": "가전",
+   "visitHours": "배송",
+   "deadline": "2026-12-16",
+   "platform": "링블",
+   "url": "https://www.ringble.co.kr/detail.php?number=287749",
+   "note": "무료 제공(스프레이 체인 2개) · 모집 3명/신청 14 (4.7배) · 차량 보유자만·타이어 장면 촬영"
+  },
+  {
+   "id": "r-b39",
+   "title": "[블로그·배송] 여아 머리핀 선물 SET",
+   "category": "육아",
+   "visitHours": "배송",
+   "deadline": "2026-12-20",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262775",
+   "note": "무료 제공(13,800원 상당, 무통장 방식=실입금 없음) · 모집 1명/신청 2 · 아이 있는 분만·착용 컷 필수"
+  },
+  {
+   "id": "r-b40",
+   "title": "[블로그·배송] 아기 바디스펀지 SET (토끼·곰돌이·오리)",
+   "category": "육아",
+   "visitHours": "배송",
+   "deadline": "2026-12-20",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262704",
+   "note": "무료 제공(15,960원 상당 + 전용건조망 3개) · 모집 15명/신청 30 (2배)"
+  },
+  {
+   "id": "r-b41",
+   "title": "[블로그·배송] 라벤더코튼플라워향 건조기 시트 1박스",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-20",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262769",
+   "note": "무료 제공(16,500원 상당, 40매, 무통장 방식=실입금 없음) · 모집 5명/신청 10 (2배) · 주문 시 쿠폰 적용"
   },
   {
    "id": "r-b15",

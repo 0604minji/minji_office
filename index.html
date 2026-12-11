@@ -924,6 +924,133 @@ a{color:inherit}
 .fchip[data-filter="리빙"].is-on{background:#B3A3E3;border-color:#B3A3E3;box-shadow:0 3px 10px rgba(179,163,227,.34)}
 .fchip[data-filter="맛집"].is-on{background:#EFA98C;border-color:#EFA98C;box-shadow:0 3px 10px rgba(239,169,140,.34)}
 
+/* ── monthly support total ───────────────── */
+.month-sum{
+  position:relative;
+  margin-bottom:8px;
+  padding:10px 12px 11px;
+  border-radius:var(--r-md);
+  background:linear-gradient(135deg,#FFF1F5 0%,#FFF9EE 55%,#EEF9F2 100%);
+  border:1.5px solid var(--rose-line);
+  box-shadow:var(--pop);
+  overflow:hidden;
+}
+.month-sum::after{
+  content:'';
+  position:absolute;
+  right:-16px;top:-18px;
+  width:62px;height:62px;
+  border-radius:50%;
+  background:rgba(255,255,255,.55);
+  pointer-events:none;
+}
+.ms-top{
+  position:relative;
+  z-index:1;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+}
+.ms-label{
+  display:inline-flex;
+  align-items:center;
+  gap:3px;
+  font-size:9.5px;
+  font-weight:900;
+  letter-spacing:-.25px;
+  color:var(--rose-deep);
+  white-space:nowrap;
+}
+.ms-nav{display:flex;align-items:center;gap:3px;flex:0 0 auto}
+.ms-arrow{
+  width:26px;height:26px;
+  padding:0;
+  display:flex;align-items:center;justify-content:center;
+  border-radius:8px;
+  border:1.5px solid var(--line-2);
+  background:#fff;
+  color:var(--peach-deep);
+  font-size:7.5px;
+  line-height:1;
+  cursor:pointer;
+  transition:transform .14s ease, background .14s ease;
+}
+.ms-arrow:active{transform:scale(.9);background:var(--peach)}
+.ms-month{
+  min-width:74px;
+  padding:0 2px;
+  text-align:center;
+  font-size:10.5px;
+  font-weight:900;
+  letter-spacing:-.35px;
+  color:var(--ink);
+  font-variant-numeric:tabular-nums;
+  white-space:nowrap;
+}
+.ms-now{
+  display:inline-block;
+  margin-left:3px;
+  padding:1px 5px;
+  border-radius:999px;
+  background:#fff;
+  border:1px solid var(--rose-line);
+  font-size:7.5px;
+  font-weight:900;
+  letter-spacing:-.1px;
+  color:var(--rose-deep);
+  vertical-align:1px;
+}
+.ms-body{position:relative;z-index:1;margin-top:3px}
+.ms-total{display:flex;align-items:baseline;gap:6px;min-width:0}
+.ms-total b{
+  font-size:21px;
+  font-weight:900;
+  letter-spacing:-.9px;
+  line-height:1.15;
+  color:var(--peach-deep);
+  font-variant-numeric:tabular-nums;
+  word-break:break-all;
+}
+.ms-count{
+  flex:0 0 auto;
+  padding:1px 7px;
+  border-radius:999px;
+  background:rgba(255,255,255,.85);
+  border:1px solid var(--line);
+  font-size:8.5px;
+  font-weight:900;
+  color:var(--muted);
+  font-variant-numeric:tabular-nums;
+}
+.ms-break{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:3px 7px;
+  margin-top:4px;
+  font-size:9.5px;
+  font-weight:800;
+  letter-spacing:-.2px;
+  color:var(--muted);
+}
+.msb{display:inline-flex;align-items:center;gap:3px;white-space:nowrap}
+.msb b{font-weight:900;font-variant-numeric:tabular-nums;letter-spacing:-.2px}
+.msb i{width:5px;height:5px;border-radius:50%;background:var(--line-2);flex:0 0 auto}
+.msb.sup i{background:#EFA98C}
+.msb.pt i{background:#B3A3E3}
+.msb.sup b{color:var(--peach-deep)}
+.msb.pt b{color:var(--lav-deep)}
+.ms-empty{color:#B7A594;font-weight:800}
+.ms-done{
+  margin:4px 0 0;
+  font-size:9px;
+  font-weight:800;
+  letter-spacing:-.2px;
+  color:var(--mint-deep);
+  font-variant-numeric:tabular-nums;
+}
+
 /* ── campaign summary strip ───────────────── */
 .camp-sum{
   display:grid;
@@ -2149,6 +2276,22 @@ a{color:inherit}
         <span class="count-chip" id="campChip">0</span>
       </div>
 
+      <div class="month-sum" id="monthSum">
+        <div class="ms-top">
+          <span class="ms-label">💰 월 지원금액 합계</span>
+          <div class="ms-nav" role="group" aria-label="합계 볼 달 이동">
+            <button type="button" class="ms-arrow" data-action="month-prev" aria-label="이전 달 합계 보기">◀</button>
+            <b class="ms-month" id="msMonth">2026년 12월</b>
+            <button type="button" class="ms-arrow" data-action="month-next" aria-label="다음 달 합계 보기">▶</button>
+          </div>
+        </div>
+        <div class="ms-body" aria-live="polite">
+          <div class="ms-total"><b id="msTotal">0원</b><span class="ms-count" id="msCount">0건</span></div>
+          <div class="ms-break" id="msBreak"><span class="ms-empty">이 달에 담긴 체험단이 없어요</span></div>
+          <p class="ms-done" id="msDone" hidden></p>
+        </div>
+      </div>
+
       <div class="camp-sum">
         <div class="cs hot"><b id="csHot">0</b><span>마감임박</span></div>
         <div class="cs wait"><b id="csWait">0</b><span>작성대기</span></div>
@@ -2583,6 +2726,7 @@ a{color:inherit}
     timerInit: false,
     lineIndex: 0,
     campFilter: '전체',
+    campMonth: null,
     kwFilter: '전체',
     editingCamp: null,
     confirmDelete: null,
@@ -2937,6 +3081,61 @@ a{color:inherit}
     }).length;
   }
 
+  /* ── monthly support total ───────────────── */
+  function monthKeyOf(c) {
+    const src = String(c.visitDate || c.deadline || '');
+    return /^\d{4}-\d{2}/.test(src) ? src.slice(0, 7) : '';
+  }
+  function currentCampMonth() {
+    if (!state.campMonth) {
+      const now = new Date();
+      state.campMonth = { y: now.getFullYear(), m: now.getMonth() + 1 };
+    }
+    return state.campMonth;
+  }
+  function shiftCampMonth(delta) {
+    const cur = currentCampMonth();
+    const dt = new Date(cur.y, cur.m - 1 + delta, 1);
+    state.campMonth = { y: dt.getFullYear(), m: dt.getMonth() + 1 };
+  }
+  function monthCampaigns(y, m) {
+    const key = y + '-' + pad(m);
+    return allCampaigns().filter(c => monthKeyOf(c) === key);
+  }
+  function renderMonthSummary() {
+    if (!$('#monthSum')) return;
+    const cur = currentCampMonth();
+    const list = monthCampaigns(cur.y, cur.m);
+    const sumSupport = list.reduce((a, c) => a + c.support, 0);
+    const sumPoints = list.reduce((a, c) => a + c.points, 0);
+    const doneList = list.filter(c => c.status === '완료');
+    const doneMoney = doneList.reduce((a, c) => a + c.support + c.points, 0);
+    const now = new Date();
+    const isNow = now.getFullYear() === cur.y && now.getMonth() + 1 === cur.m;
+
+    $('#msMonth').innerHTML = esc(cur.y + '년 ' + cur.m + '월') +
+      (isNow ? '<span class="ms-now">이번 달</span>' : '');
+    $('#msTotal').textContent = amountText(sumSupport + sumPoints);
+    $('#msCount').textContent = list.length + '건';
+
+    if (!list.length) {
+      $('#msBreak').innerHTML = '<span class="ms-empty">이 달에 담긴 체험단이 없어요</span>';
+    } else {
+      $('#msBreak').innerHTML =
+        '<span class="msb sup"><i></i>지원 <b>' + esc(amountText(sumSupport)) + '</b></span>' +
+        '<span class="msb pt"><i></i>포인트 <b>' + esc(amountText(sumPoints)) + '</b></span>';
+    }
+    const doneEl = $('#msDone');
+    if (doneList.length) {
+      doneEl.hidden = false;
+      doneEl.textContent = '완료 ' + doneList.length + '건 · ' + amountText(doneMoney);
+    } else {
+      doneEl.hidden = true;
+    }
+    $('#monthSum').setAttribute('aria-label',
+      cur.y + '년 ' + cur.m + '월 총 지원금액 ' + amountText(sumSupport + sumPoints) + ', ' + list.length + '건');
+  }
+
   function ddayInfo(c) {
     if (c.status === '완료') return { cls: 'done', main: '완료', sub: '' };
     const d = daysUntil(c.deadline);
@@ -3179,6 +3378,7 @@ a{color:inherit}
     $('#csWait').textContent = String(wait);
     $('#csDone').textContent = String(done);
     $('#campChip').textContent = all.length + '개';
+    renderMonthSummary();
 
     $$('[data-action="filter-camp"]').forEach(chip => {
       chip.classList.toggle('is-on', chip.getAttribute('data-filter') === state.campFilter);
@@ -4222,6 +4422,8 @@ a{color:inherit}
       case 'timer-reset': resetTimer(); break;
       case 'preset': setPreset(el.getAttribute('data-min')); break;
       case 'next-line': nextLine(); break;
+      case 'month-prev': shiftCampMonth(-1); renderMonthSummary(); break;
+      case 'month-next': shiftCampMonth(1); renderMonthSummary(); break;
       case 'cycle-camp': cycleCampaign(id); break;
       case 'toggle-camp-done': toggleCampaignDone(id); break;
       case 'edit-camp': startEditCampaign(id); break;

@@ -1,984 +1,1124 @@
 {
-  "date": "2026-12-11",
-  "updatedAt": "2026-12-11T12:25:00+09:00",
-  "template": false,
-  "owner": {
-    "name": "밍지"
+ "date": "2026-12-11",
+ "updatedAt": "2026-12-11T20:40:00+09:00",
+ "template": false,
+ "owner": {
+  "name": "밍지"
+ },
+ "assistant": {
+  "name": "마스터",
+  "role": "밍지님의 비서 · 크림 토끼",
+  "lines": [
+   "한 번에 하나씩 하면 오늘도 충분히 잘 흘러가요.",
+   "체험단 마감일은 제가 세고 있을게요. 밍지님은 글만 쓰세요!",
+   "추천 체험단은 전부 블로그형만 골랐어요.",
+   "고양 방문 31곳은 전부 오후 8시 이후에도 방문할 수 있는 곳이에요.",
+   "코웨이 가습필터는 12.14 마감인데 신청이 0명이라 확률이 높아요.",
+   "키워드 하나 골라서 오늘 한 편, 어떠세요?"
+  ]
+ },
+ "greeting": "모아뷰에서 새로 찾은 체험단 14곳(방문 4·배송 10)을 맨 위에 올렸어요. 추천은 91곳(고양 방문 31 + 배송 60), 가장 가까운 마감은 12.13(13곳)이에요 🍢",
+ "bubble": "새로 찾은 고양 방문 4곳은 전부 저녁 8시 이후 방문이 가능해요. 배송 10곳은 모두 무료 제공이에요 🍢",
+ "system": {
+  "label": "모두 정상",
+  "detail": "비서실 가동 중"
+ },
+ "schedules": [],
+ "tasks": [],
+ "notes": [
+  {
+   "id": "n-today",
+   "title": "오늘의 메모",
+   "body": "모아뷰(moaview.co.kr) 기준 블로그형만. 고양 방문 31곳은 공고·매장 영업시간 기준 20시 이후 방문이 가능하고, 배송은 육아·가전·리빙 60곳이 모두 무료 제공(구매·페이백·착불 제외)이에요.",
+   "color": "lavender"
   },
-  "assistant": {
-    "name": "마스터",
-    "role": "밍지님의 비서 · 크림 토끼",
-    "lines": [
-      "한 번에 하나씩 하면 오늘도 충분히 잘 흘러가요.",
-      "체험단 마감일은 제가 세고 있을게요. 밍지님은 글만 쓰세요!",
-      "추천 체험단은 전부 블로그형만 골랐어요.",
-      "고양 방문 27곳은 전부 오후 8시 이후에도 방문할 수 있는 곳이에요.",
-      "코웨이 가습필터는 12.14 마감인데 신청이 0명이라 확률이 높아요.",
-      "키워드 하나 골라서 오늘 한 편, 어떠세요?"
-    ]
+  {
+   "id": "n-idea",
+   "title": "키워드 아이디어",
+   "body": "쿠우쿠우가격(경쟁도 2.08) → 12월 성수기라 지금 쓰기 좋아요. 고양스타필드맛집과 이어서 쓰면 좋겠다.",
+   "color": "mint"
   },
-  "greeting": "모아뷰에서 새로 찾은 블로그형 체험단 21곳을 맨 위에 올렸어요. 추천은 77곳(고양 방문 27 + 배송 50), 가장 가까운 마감은 12.13(13곳)이에요 🍢",
-  "bubble": "새로 찾은 고양 방문 11곳은 전부 저녁 8시 이후 방문이 가능해요. 12.13 마감분부터 챙겨볼까요? 🍢",
-  "system": {
-    "label": "모두 정상",
-    "detail": "비서실 가동 중"
+  {
+   "id": "n-shopping",
+   "title": "장바구니",
+   "body": "요거트, 방울토마토, 아이 간식, 커피 원두",
+   "color": "peach"
+  }
+ ],
+ "campaigns": [],
+ "recommendedCampaigns": [
+  {
+   "id": "r-g29",
+   "title": "[경기 고양] 보물섬손맛낚시터",
+   "category": "고양시 방문",
+   "visitHours": "이용시간 상시 개방(24시간) — 저녁 8시 이후 방문 가능",
+   "deadline": "2026-12-17",
+   "platform": "강남맛집",
+   "url": "https://xn--939au0g4vj8sq.net/cp/?id=2385500",
+   "note": "블로그 방문형 · 장비포함 낚시 체험권(2인 기준) · 모집 10명/신청 0 · 2~3일 전 예약 필수(당일 불가) · 덕양구 내곡동 303"
   },
-  "schedules": [],
-  "tasks": [],
-  "notes": [
-    {
-      "id": "n-today",
-      "title": "오늘의 메모",
-      "body": "모아뷰(moaview.co.kr) 기준 블로그형만. 고양 방문 27곳은 공고에 적힌 체험시간이 모두 20시 이후까지 열려 있고, 배송은 육아·가전·리빙 50곳이에요.",
-      "color": "lavender"
-    },
-    {
-      "id": "n-idea",
-      "title": "키워드 아이디어",
-      "body": "쿠우쿠우가격(경쟁도 2.08) → 12월 성수기라 지금 쓰기 좋아요. 고양스타필드맛집과 이어서 쓰면 좋겠다.",
-      "color": "mint"
-    },
-    {
-      "id": "n-shopping",
-      "title": "장바구니",
-      "body": "요거트, 방울토마토, 아이 간식, 커피 원두",
-      "color": "peach"
-    }
-  ],
-  "campaigns": [],
-  "recommendedCampaigns": [
-    {
-      "id": "r-g18",
-      "title": "[경기 고양] 심돈순대국",
-      "category": "고양시 방문",
-      "visitHours": "매장 08:00~21:00 (월 휴무) — 20시 이후 1시간 이내 방문",
-      "deadline": "2026-12-16",
-      "platform": "강남맛집",
-      "url": "https://xn--939au0g4vj8sq.net/cp/?id=2384713",
-      "note": "블로그 방문형 · 3만 원 체험권(신규 순수정식·수홍정식·홍어정식 중 1개 필수 주문) · 모집 10명/신청 5 · 2~3일 전 예약 필수(당일 불가) · 덕양구 원당동 432"
-    },
-    {
-      "id": "r-g19",
-      "title": "[경기 고양] 원당쇠고기국밥",
-      "category": "고양시 방문",
-      "visitHours": "매장 06:00~21:00 (월 휴무) — 20시 이후 1시간 이내 방문",
-      "deadline": "2026-12-16",
-      "platform": "강남맛집",
-      "url": "https://xn--939au0g4vj8sq.net/cp/?id=2384961",
-      "note": "블로그 방문형 · 3만원 체험권(2인 기준) · 모집 10명/신청 18 (1.8) · 2~3일 전 예약 필수 · 덕양구 성사동 274-2"
-    },
-    {
-      "id": "r-g20",
-      "title": "[경기 고양] 카페 이디엘",
-      "category": "고양시 방문",
-      "visitHours": "매일 10:00~22:00 (매달 첫째 목 휴무)",
-      "deadline": "2026-12-17",
-      "platform": "디너의여왕",
-      "url": "https://dinnerqueen.net/taste/1696232",
-      "note": "블로그형 · 3만원 식사권(수제 티라미수·바스크 치즈케이크 필수 주문, 2인 1팀) · 모집 3명/신청 5 · 예약 필수 · 일산서구 대화동 2300-4"
-    },
-    {
-      "id": "r-g21",
-      "title": "[경기 고양] 전통중화요리화궁",
-      "category": "고양시 방문",
-      "visitHours": "매일(화 제외) 10:30~21:00 · 라스트오더 20:30",
-      "deadline": "2026-12-17",
-      "platform": "디너의여왕",
-      "url": "https://dinnerqueen.net/taste/1695674",
-      "note": "블로그형 · 특선 코스요리+미니탕수육+짜장/짬뽕(2인 1팀) · 모집 5명/신청 12 (2.4) · 예약 필수 · 일산동구 정발산동 1155-4"
-    },
-    {
-      "id": "r-g22",
-      "title": "[경기 고양] 피트니스벨 화정점",
-      "category": "고양시 방문",
-      "visitHours": "평일 시간 제한 없음 (주말 불가 · 방문 1일 전 예약)",
-      "deadline": "2026-12-17",
-      "platform": "놀러와",
-      "url": "https://www.cometoplay.kr/item.php?it_id=1796950673",
-      "note": "블로그 방문형 · 무제한 헬스 이용권 2개월+체형분석 · 모집 10명/신청 0 · 여성전용 헬스장 · 덕양구 화신로272번길 48"
-    },
-    {
-      "id": "r-g23",
-      "title": "[경기 고양] 왓더버거 화정점",
-      "category": "고양시 방문",
-      "visitHours": "10:30~21:00 · 라스트오더 20:30 (연중무휴)",
-      "deadline": "2026-12-17",
-      "platform": "디너의여왕",
-      "url": "https://dinnerqueen.net/taste/1696162",
-      "note": "블로그형 · 2만원 자유체험권(2인 1팀) · 모집 5명/신청 8 (1.6) · 예약 필수 · 덕양구 화정동 1148-1"
-    },
-    {
-      "id": "r-g24",
-      "title": "[경기 고양] 경희스포츠메디랩 일산점",
-      "category": "고양시 방문",
-      "visitHours": "화·목 14:00~21:00 (월·수·금은 19시 슬롯까지 · 토 13:00~16:00 · 일 불가)",
-      "deadline": "2026-12-17",
-      "platform": "디너의여왕",
-      "url": "https://dinnerqueen.net/taste/1695670",
-      "note": "블로그형 · 재활·체형교정 1회 무료 체험 · 모집 2명/신청 1 · 예약 필수 · 일산동구 백석동 1308"
-    },
-    {
-      "id": "r-g25",
-      "title": "[경기 고양] 행복골프훈련소",
-      "category": "고양시 방문",
-      "visitHours": "평일 15:00~23:00 · 주말 09:00~17:00 (30분 단위)",
-      "deadline": "2026-12-17",
-      "platform": "강남맛집",
-      "url": "https://xn--939au0g4vj8sq.net/cp/?id=2386261",
-      "note": "블로그 방문형 · 레슨 1회+연습 1회(1인) · 모집 3명/신청 0 · 2~3일 전 예약 필수 · 일산서구 덕이동 309-88 2층"
-    },
-    {
-      "id": "r-g26",
-      "title": "[경기 고양] 카페 떼오",
-      "category": "고양시 방문",
-      "visitHours": "수·목 저녁시간대 (월요일은 19시 이전 방문)",
-      "deadline": "2026-12-18",
-      "platform": "포포몬",
-      "url": "https://popomon.com/next/campaign/361466",
-      "note": "블로그 방문형 · 4만원 상당 불멍+마시멜로우+오로라가루+고구마(2인) · 모집 2명/신청 1 · 예약 필수·1인 1음료 별도 · 일산동구 설문동 722-36"
-    },
-    {
-      "id": "r-g27",
-      "title": "[경기 고양] + 스윙온골프 5차",
-      "category": "고양시 방문",
-      "visitHours": "07:00~23:00 (월~토 15시 이후 방문 · 연중무휴)",
-      "deadline": "2026-12-23",
-      "platform": "어디야",
-      "url": "http://odiya.kr/detail.php?number=142501",
-      "note": "블로그 방문형 · 골프레슨 1시간 or 스윙분석 or 스크린골프 1시간(2인 가능) · 모집 10명/신청 0 · 일산서구 중앙로 1456"
-    },
-    {
-      "id": "r-g28",
-      "title": "[경기 고양] 탄현족발보쌈 8차",
-      "category": "고양시 방문",
-      "visitHours": "16:00~02:00 (월 휴무 · 예약 시 조율)",
-      "deadline": "2026-12-23",
-      "platform": "어디야",
-      "url": "http://odiya.kr/detail.php?number=142378",
-      "note": "블로그 방문형 · (포장) 족발 中 제공 · 모집 4명/신청 0 · 일산지역 활동자만 · 일산서구 탄현동 1573-7"
-    },
-    {
-      "id": "r-g15",
-      "title": "[경기 고양] 향동드루와점핑&온열다이어트",
-      "category": "고양시 방문",
-      "visitHours": "매장 09:30~21:00 (주말·공휴일 체험불가 · 토 셀프운영)",
-      "deadline": "2026-12-15",
-      "platform": "강남맛집",
-      "url": "https://xn--939au0g4vj8sq.net/cp/?id=2382869",
-      "note": "블로그 방문형 · 반신욕 20분+점핑 체험권 2인(3만원 상당) · 모집 10명/신청 0 · 2~3일 전 예약 필수 · 덕양구 향동동 524"
-    },
-    {
-      "id": "r-g16",
-      "title": "[고양 덕양구][블로그] 리플렛 솥밥 & 도시락",
-      "category": "고양시 방문",
-      "visitHours": "매장 11:00~24:00 (화~토 영업 · 월·일 휴무) — 공고에 체험시간 미기재, 매장 영업시간 기준",
-      "deadline": "2026-12-16",
-      "platform": "강남맛집",
-      "url": "https://xn--939au0g4vj8sq.net/cp/?id=2384307",
-      "note": "블로그 방문형 · 솥밥 2인분 or 한상 도시락 2인분(2인 기준) · 모집 3명/신청 5 (1.7) · 방문 2~3일 전 예약 필수 · 덕양구 도내동 1042-2"
-    },
-    {
-      "id": "r-g17",
-      "title": "[경기 고양] 수상한오징어 5차",
-      "category": "고양시 방문",
-      "visitHours": "월·화·수 15:00~23:00 (목·금·토·일 체험불가)",
-      "deadline": "2026-12-16",
-      "platform": "디너의여왕",
-      "url": "https://dinnerqueen.net/taste/1693948",
-      "note": "블로그형 · 5만원 식사권(2인 기준 1팀, 추가금액 본인부담) · 모집 5명/신청 20 (4배) · 예약 필수·당일예약 불가 · 일산동구 장항동 856-2"
-    },
-    {
-      "id": "r-g9",
-      "title": "[고양 일산동구][블로그] 스트릿763",
-      "category": "고양시 방문",
-      "visitHours": "17:00~04:00 (화 휴무 · 금·토 체험불가)",
-      "deadline": "2026-12-15",
-      "platform": "강남맛집",
-      "url": "https://xn--939au0g4vj8sq.net/cp/?id=2383991",
-      "note": "블로그형 · 5만원 금액권(안주1+주류1) · 모집 10명/신청 3 (0.3) · 라페스타 2층 칵테일바 · 예약 2~3일 전"
-    },
-    {
-      "id": "r-g10",
-      "title": "[고양 덕양구][블로그] 오가 무쇠철판삼겹 원흥점",
-      "category": "고양시 방문",
-      "visitHours": "매일 14:00~23:00 (예약 없이 영업시간 내 방문)",
-      "deadline": "2026-12-15",
-      "platform": "서울오빠",
-      "url": "https://www.seoulouba.co.kr/campaign/?c=439963",
-      "note": "블로그형 · 최대 3만원 상당 자유이용권 · 모집 10명/신청 0 (0) · 원흥역 근처"
-    },
-    {
-      "id": "r-g11",
-      "title": "[고양 덕양구][블로그] 에이펙스 화정점 (헬스·PT)",
-      "category": "고양시 방문",
-      "visitHours": "헬스장 운영시간 내 (예약 2~3일 전)",
-      "deadline": "2026-12-15",
-      "platform": "강남맛집",
-      "url": "https://xn--939au0g4vj8sq.net/cp/?id=2383298",
-      "note": "블로그형 · 1개월 무료체험권 + PT 2회 · 모집 5명/신청 0 (0) · 화정역 브릿지타워 10층"
-    },
-    {
-      "id": "r-g12",
-      "title": "[고양 일산동구][블로그] 볼링스테이션5",
-      "category": "고양시 방문",
-      "visitHours": "주중 방문(주말·공휴일 불가) · 20시 이후 이용 가능",
-      "deadline": "2026-12-15",
-      "platform": "강남맛집",
-      "url": "https://xn--939au0g4vj8sq.net/cp/?id=2383263",
-      "note": "블로그형 · 1인 볼링 2게임 + 신발 대여(2인) · 모집 5명/신청 2 (0.4) · 라페스타"
-    },
-    {
-      "id": "r-g13",
-      "title": "[고양 덕양구][블로그] 견애가",
-      "category": "고양시 방문",
-      "visitHours": "화~금 12:00~23:00 (주말 체험불가)",
-      "deadline": "2026-12-15",
-      "platform": "강남맛집",
-      "url": "https://xn--939au0g4vj8sq.net/cp/?id=2383220",
-      "note": "블로그형 · 돼지 모둠 한판 · 모집 15명/신청 2 (0.1) · 애견동반 필수"
-    },
-    {
-      "id": "r-g1",
-      "title": "[고양 덕양구][블로그] 우이락 일산장항점 9차",
-      "category": "고양시 방문",
-      "visitHours": "일~목 17:00~24:00 (금·토 체험불가)",
-      "deadline": "2026-12-15",
-      "platform": "디너의여왕",
-      "url": "https://dinnerqueen.net/taste/1689982",
-      "note": "블로그형 · 3만원 식사권 · 모집 1명/신청 0 (경쟁률 0) · 예약필수 · 공고에 체험시간 명시"
-    },
-    {
-      "id": "r-g2",
-      "title": "[고양 일산동구][블로그] 밤을담다 삼송원흥점 89차",
-      "category": "고양시 방문",
-      "visitHours": "16:00~00:30 (금·토·공휴일 전날 불가)",
-      "deadline": "2026-12-15",
-      "platform": "디너의여왕",
-      "url": "https://dinnerqueen.net/taste/1690110",
-      "note": "블로그형 · 5만원 식사권 · 모집 5명/신청 2 (0.4) · 예약필수 · 공고에 체험시간 명시"
-    },
-    {
-      "id": "r-g3",
-      "title": "[고양 일산동구][블로그] 밤을담다 일산식사점 25차",
-      "category": "고양시 방문",
-      "visitHours": "일~목 17:00~00:00 (금·토·공휴일 전날 불가)",
-      "deadline": "2026-12-15",
-      "platform": "디너의여왕",
-      "url": "https://dinnerqueen.net/taste/1689116",
-      "note": "블로그형 · 5만원 식사권(사시미 1인 주문 필수) · 모집 8명/신청 3 (0.4) · 예약필수 · 공고에 체험시간 명시"
-    },
-    {
-      "id": "r-g4",
-      "title": "[고양][블로그] 시카고야미피자 32차",
-      "category": "고양시 방문",
-      "visitHours": "평일 14:00~21:30 / 주말 14:00~18:00",
-      "deadline": "2026-12-15",
-      "platform": "디너의여왕",
-      "url": "https://dinnerqueen.net/taste/1689761",
-      "note": "블로그형 · 시카고얌 피자 1판(스파이시 +1,000원) · 모집 4명/신청 0 (0) · 수요일·2·4주 화요일 휴무"
-    },
-    {
-      "id": "r-g5",
-      "title": "[고양 일산동구][블로그] 반석생갈비 백석점 23차",
-      "category": "고양시 방문",
-      "visitHours": "12:00~23:00 연중무휴",
-      "deadline": "2026-12-15",
-      "platform": "디너의여왕",
-      "url": "https://dinnerqueen.net/taste/1691413",
-      "note": "블로그형 · 3만원 체험권(2인, 추가금 본인) · 모집 2명/신청 4 (경쟁률 2) · 예약필수"
-    },
-    {
-      "id": "r-g6",
-      "title": "[고양][블로그] 테일즈시티 6차",
-      "category": "고양시 방문",
-      "visitHours": "평일 11:00~22:55 / 금~일 11:00~01:00",
-      "deadline": "2026-12-14",
-      "platform": "디너의여왕",
-      "url": "https://dinnerqueen.net/taste/1687513",
-      "note": "블로그형 · 3만원 이용권 · 애견동반 필수 · 모집 7명/신청 1 (0.1) · 매달 4번째 일요일 휴무"
-    },
-    {
-      "id": "r-g7",
-      "title": "[고양 덕양구][블로그] 약선오리 화정본점 15차",
-      "category": "고양시 방문",
-      "visitHours": "11:00~21:00 (라스트오더 20:30)",
-      "deadline": "2026-12-15",
-      "platform": "디너의여왕",
-      "url": "https://dinnerqueen.net/taste/1689602",
-      "note": "블로그형 · 한방오리불고기(소) 2인 · 모집 10명/신청 5 (0.5) · 20시 방문은 라스트오더 임박"
-    },
-    {
-      "id": "r-g8",
-      "title": "[고양 덕양구][블로그] H&P SKY LOUNGE",
-      "category": "고양시 방문",
-      "visitHours": "매장 11:00~23:00 (화 휴무) · 공고 체험시간은 로그인 필요",
-      "deadline": "2026-12-18",
-      "platform": "리뷰노트",
-      "url": "https://www.reviewnote.co.kr/campaigns/1584797",
-      "note": "블로그형 · 2인 세트 45,000원 상당 · 모집 110명/신청 44 (0.4) · 리뷰노트는 상세가 로그인 후 열려 체험시간 미확인"
-    },
-    {
-      "id": "r-b42",
-      "title": "[블로그·배송] 내열유리 티머그 SET",
-      "category": "리빙",
-      "visitHours": "배송",
-      "deadline": "2026-12-13",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/263016",
-      "note": "무료 제공(16,960원 상당 · 머그 2+필터 2+뚜껑 2) · 모집 10명/신청 29 (2.9)"
-    },
-    {
-      "id": "r-b43",
-      "title": "[블로그·배송] 스프레이 스노우 체인 2개",
-      "category": "리빙",
-      "visitHours": "배송",
-      "deadline": "2026-12-13",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/263027",
-      "note": "무료 제공(19,900원 상당 2개 · 무통장 방식, 실입금 없음) · 모집 10명/신청 3 · 차량 보유 필수(타이어 시연 사진)"
-    },
-    {
-      "id": "r-b44",
-      "title": "[블로그·배송] 초등 문해력 사자성어 강의",
-      "category": "육아",
-      "visitHours": "배송",
-      "deadline": "2026-12-14",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/263019",
-      "note": "무료 제공(14,900원 상당 1+2단계 강의) · 모집 10명/신청 1 · 초1~중학 자녀 필요"
-    },
-    {
-      "id": "r-b45",
-      "title": "[블로그·배송] 스마트태그 위치추적기",
-      "category": "가전",
-      "visitHours": "배송",
-      "deadline": "2026-12-16",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/262982",
-      "note": "무료 제공(12,700원 상당 · 무통장 방식, 실입금 없음) · 모집 10명/신청 10"
-    },
-    {
-      "id": "r-b46",
-      "title": "[블로그·배송] 온라인 초중고 수학코칭 1주",
-      "category": "육아",
-      "visitHours": "배송",
-      "deadline": "2026-12-17",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/262991",
-      "note": "무료 제공(24,750원 상당 · 무통장 방식, 실입금 없음) · 모집 5명/신청 0 · 초·중·고 자녀 필요"
-    },
-    {
-      "id": "r-b47",
-      "title": "[블로그·배송] 시나몬이오 계피오일 30ml",
-      "category": "리빙",
-      "visitHours": "배송",
-      "deadline": "2026-12-17",
-      "platform": "포포몬",
-      "url": "https://popomon.com/next/campaign/361480",
-      "note": "무료 제공(13,000원 상당) · 모집 20명/신청 29 (1.5)"
-    },
-    {
-      "id": "r-b48",
-      "title": "[블로그·배송] 정말싫다 코잠솔솔 코스프레이",
-      "category": "리빙",
-      "visitHours": "배송",
-      "deadline": "2026-12-17",
-      "platform": "포포몬",
-      "url": "https://popomon.com/next/campaign/361481",
-      "note": "무료 제공(9,900원 상당 30ml) · 모집 20명/신청 30 (1.5)"
-    },
-    {
-      "id": "r-b49",
-      "title": "[블로그·배송] 옷장&서랍장 탈취제",
-      "category": "리빙",
-      "visitHours": "배송",
-      "deadline": "2026-12-17",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/261936",
-      "note": "무료 제공(14,500원 상당 · 옷장용 8입+서랍장용 20입) · 모집 10명/신청 32 (3.2)"
-    },
-    {
-      "id": "r-b50",
-      "title": "[블로그·배송] 윙키중국어 25분 화상수업 8회",
-      "category": "리빙",
-      "visitHours": "배송",
-      "deadline": "2026-12-18",
-      "platform": "포포몬",
-      "url": "https://popomon.com/next/campaign/361594",
-      "note": "무료 제공(10만원 상당 · 화상수업 8회+AI코칭 1개월) · 모집 10명/신청 5 · 4주간 후기 4편"
-    },
-    {
-      "id": "r-b51",
-      "title": "[블로그·배송] AI 연애사주 채팅 이용권",
-      "category": "리빙",
-      "visitHours": "배송",
-      "deadline": "2026-12-18",
-      "platform": "포포몬",
-      "url": "https://popomon.com/next/campaign/361486",
-      "note": "무료 제공(24,900원 상당 이용권) · 모집 10명/신청 3"
-    },
-    {
-      "id": "r-b25",
-      "title": "[블로그·배송] 유아 기질 테스트",
-      "category": "육아",
-      "visitHours": "배송(이메일 결과)",
-      "deadline": "2026-12-13",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/262757",
-      "note": "무료 제공(30,000원 상당) · 모집 10명/신청 4 · 검사 신청·결과 수령 과정과 리포트 화면 촬영 필요"
-    },
-    {
-      "id": "r-b26",
-      "title": "[블로그·배송] 침대용 전기장판 싱글 100x200cm",
-      "category": "가전",
-      "visitHours": "배송",
-      "deadline": "2026-12-13",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/262789",
-      "note": "무료 제공(175,000원 상당) · 모집 10명/신청 31 (3.1배)"
-    },
-    {
-      "id": "r-b27",
-      "title": "[블로그·배송] RFID 도어락 키링",
-      "category": "리빙",
-      "visitHours": "배송",
-      "deadline": "2026-12-13",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/262792",
-      "note": "무료 제공(10,000원 상당, 색상 랜덤) · 모집 10명/신청 14 (1.4배)"
-    },
-    {
-      "id": "r-b28",
-      "title": "[블로그·배송] 생화 꽃다발",
-      "category": "리빙",
-      "visitHours": "배송",
-      "deadline": "2026-12-13",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/262833",
-      "note": "무료 제공(18,900원 상당) · 모집 10명/신청 15 (1.5배)"
-    },
-    {
-      "id": "r-b29",
-      "title": "[블로그·배송] 별 비즈키링",
-      "category": "리빙",
-      "visitHours": "배송",
-      "deadline": "2026-12-13",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/262740",
-      "note": "무료 제공(6,900원 상당) · 모집 10명/신청 14 (1.4배) · 어린이집·단체 선물 상황 언급 권장"
-    },
-    {
-      "id": "r-b30",
-      "title": "[블로그·배송] 디자인 수영모",
-      "category": "리빙",
-      "visitHours": "배송",
-      "deadline": "2026-12-13",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/262812",
-      "note": "무료 제공(14,400원 상당) · 모집 10명/신청 8 · 경쟁률 0.8"
-    },
-    {
-      "id": "r-b31",
-      "title": "[블로그·배송] 로봇청소기 문턱 발판",
-      "category": "리빙",
-      "visitHours": "배송",
-      "deadline": "2026-12-14",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/262689",
-      "note": "무료 제공(7,900원 상당, 그레이) · 모집 10명/신청 7 · 설치 후 로봇청소기 통과 장면 촬영"
-    },
-    {
-      "id": "r-b32",
-      "title": "[블로그·배송] 모모브릭 스텝1 인펀트 로션 (0~12개월)",
-      "category": "육아",
-      "visitHours": "배송",
-      "deadline": "2026-12-15",
-      "platform": "리뷰플레이스",
-      "url": "https://www.reviewplace.co.kr/pr/?id=326308",
-      "note": "무료 배송(로션 1개) · 모집 10명/신청 40 (4배) · 0~12개월 자녀를 둔 블로거만·아이 노출 필수"
-    },
-    {
-      "id": "r-b33",
-      "title": "[블로그·배송] 모모브릭 스텝3 프리스쿨 로션 (3~5세)",
-      "category": "육아",
-      "visitHours": "배송",
-      "deadline": "2026-12-15",
-      "platform": "리뷰플레이스",
-      "url": "https://www.reviewplace.co.kr/pr/?id=326314",
-      "note": "무료 배송(로션 1개) · 모집 10명/신청 33 (3.3배) · 3~5세 자녀를 둔 블로거만·아이 노출 필수"
-    },
-    {
-      "id": "r-b34",
-      "title": "[블로그·배송] 집게형 홈캠거치대",
-      "category": "육아",
-      "visitHours": "배송",
-      "deadline": "2026-12-15",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/262691",
-      "note": "무료 제공(16,800원 상당) · 모집 5명/신청 12 (2.4배)"
-    },
-    {
-      "id": "r-b35",
-      "title": "[블로그·배송] 제트스킨 나노슬림 케이스 갤럭시",
-      "category": "가전",
-      "visitHours": "배송",
-      "deadline": "2026-12-15",
-      "platform": "리뷰플레이스",
-      "url": "https://www.reviewplace.co.kr/pr/?id=326371",
-      "note": "무료 배송(케이스 1개, 색상 택1) · 모집 10명/신청 15 (1.5배) · 갤럭시 S23~S26 시리즈만"
-    },
-    {
-      "id": "r-b36",
-      "title": "[블로그·배송] 갤럭시S26 맥세이프 투명 케이스",
-      "category": "리빙",
-      "visitHours": "배송",
-      "deadline": "2026-12-15",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/262582",
-      "note": "무료 제공(11,000원 상당, 무통장 방식=실입금 없음) · 모집 5명/신청 6 · 갤럭시 S26 시리즈만"
-    },
-    {
-      "id": "r-b37",
-      "title": "[블로그·배송] 천연가죽 자석 책갈피",
-      "category": "리빙",
-      "visitHours": "배송",
-      "deadline": "2026-12-16",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/262928",
-      "note": "무료 제공(27,000원 상당, 무통장 방식=실입금 없음) · 모집 5명/신청 8 · 책을 많이 읽는 분 우대"
-    },
-    {
-      "id": "r-b38",
-      "title": "[블로그·배송] 벤딕트 스노우 스프레이 체인 2개",
-      "category": "가전",
-      "visitHours": "배송",
-      "deadline": "2026-12-16",
-      "platform": "링블",
-      "url": "https://www.ringble.co.kr/detail.php?number=287749",
-      "note": "무료 제공(스프레이 체인 2개) · 모집 3명/신청 14 (4.7배) · 차량 보유자만·타이어 장면 촬영"
-    },
-    {
-      "id": "r-b39",
-      "title": "[블로그·배송] 여아 머리핀 선물 SET",
-      "category": "육아",
-      "visitHours": "배송",
-      "deadline": "2026-12-20",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/262775",
-      "note": "무료 제공(13,800원 상당, 무통장 방식=실입금 없음) · 모집 1명/신청 2 · 아이 있는 분만·착용 컷 필수"
-    },
-    {
-      "id": "r-b40",
-      "title": "[블로그·배송] 아기 바디스펀지 SET (토끼·곰돌이·오리)",
-      "category": "육아",
-      "visitHours": "배송",
-      "deadline": "2026-12-20",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/262704",
-      "note": "무료 제공(15,960원 상당 + 전용건조망 3개) · 모집 15명/신청 30 (2배)"
-    },
-    {
-      "id": "r-b41",
-      "title": "[블로그·배송] 라벤더코튼플라워향 건조기 시트 1박스",
-      "category": "리빙",
-      "visitHours": "배송",
-      "deadline": "2026-12-20",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/262769",
-      "note": "무료 제공(16,500원 상당, 40매, 무통장 방식=실입금 없음) · 모집 5명/신청 10 (2배) · 주문 시 쿠폰 적용"
-    },
-    {
-      "id": "r-b15",
-      "title": "[블로그·배송] 노도르 고체가글 2개",
-      "category": "리빙",
-      "visitHours": "배송",
-      "deadline": "2026-12-13",
-      "platform": "리뷰플레이스",
-      "url": "https://www.reviewplace.co.kr/pr/?id=323105",
-      "note": "무료 배송(복숭아·딸기·라임·레몬·스트롱민트 중 2개 랜덤) · 모집 10명/신청 0 · 사진·영상 원본 업체 전달 가능해야 함"
-    },
-    {
-      "id": "r-b16",
-      "title": "[블로그] 타로신당 타로상담",
-      "category": "리빙",
-      "visitHours": "비대면 상담(카톡·전화)",
-      "deadline": "2026-12-15",
-      "platform": "포포몬",
-      "url": "https://popomon.com/next/campaign/360819",
-      "note": "무료 상담(16,500원 상당) · 모집 10명/신청 1 · 블로그+카카오리뷰 모두 제출"
-    },
-    {
-      "id": "r-b17",
-      "title": "[블로그] 벤딕트 더 비전 와이퍼",
-      "category": "리빙",
-      "visitHours": "배송",
-      "deadline": "2026-12-16",
-      "platform": "링블",
-      "url": "https://www.ringble.co.kr/detail.php?number=287674",
-      "note": "무료 제공(운전석+조수석 실리콘 발수 와이퍼 1세트) · 모집 3명/신청 12 (4배) · 차량 보유자만"
-    },
-    {
-      "id": "r-b18",
-      "title": "[블로그] 성에방지커버 (벤딕트)",
-      "category": "가전",
-      "visitHours": "배송",
-      "deadline": "2026-12-16",
-      "platform": "링블",
-      "url": "https://www.ringble.co.kr/detail.php?number=287671",
-      "note": "무료 제공(블랙박스형 옵션, M/L 선택) · 모집 3명/신청 13 (4.3배) · 차량 보유자만·장착 사진 필수"
-    },
-    {
-      "id": "r-b19",
-      "title": "[블로그] 벤딕트 대시보드커버",
-      "category": "가전",
-      "visitHours": "배송",
-      "deadline": "2026-12-16",
-      "platform": "링블",
-      "url": "https://www.ringble.co.kr/detail.php?number=287678",
-      "note": "무료 제공 · 모집 3명/신청 8 (2.7배) · 차량 장착 사진 필수"
-    },
-    {
-      "id": "r-b20",
-      "title": "[블로그·배송] 휘게 방한마스크 넥워머",
-      "category": "리빙",
-      "visitHours": "배송",
-      "deadline": "2026-12-17",
-      "platform": "포포몬",
-      "url": "https://popomon.com/next/campaign/360950",
-      "note": "무료 제공(16,900원 상당, 방한바라클라바) · 모집 5명/신청 21 (4.2배)"
-    },
-    {
-      "id": "r-b21",
-      "title": "[블로그·배송] EMS 발마사지기 2주 대여",
-      "category": "가전",
-      "visitHours": "배송(2주 대여 후 반납)",
-      "deadline": "2026-12-20",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/262621",
-      "note": "무료 대여(219,000원 상당, 리바이티브 에센셜) · 모집 10명/신청 0 · 훼손·분실 시 제품가 배상"
-    },
-    {
-      "id": "r-b22",
-      "title": "[블로그·배송] 단열 필름 시트 90cm×2m",
-      "category": "리빙",
-      "visitHours": "배송",
-      "deadline": "2026-12-20",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/262639",
-      "note": "무료 제공(30,000원 상당, 9090 열차단) · 모집 10명/신청 15 (1.5배)"
-    },
-    {
-      "id": "r-b23",
-      "title": "[블로그·배송] 함몰유두 교정기 SET",
-      "category": "리빙",
-      "visitHours": "배송",
-      "deadline": "2026-12-20",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/262615",
-      "note": "무료 제공(122,000원 상당, 꼭지 세트+유두크림+보조패드) · 모집 3명/신청 0 · 의료기기"
-    },
-    {
-      "id": "r-b24",
-      "title": "[블로그·배송] 곤충모양 키링",
-      "category": "육아",
-      "visitHours": "배송",
-      "deadline": "2026-12-23",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/262614",
-      "note": "무료 제공(10,900원 상당, 디자인 랜덤) · 모집 3명/신청 1 · 아이와 사용한 사진·영상 필수"
-    },
-    {
-      "id": "r-b14",
-      "title": "[블로그·배송] 일렉트로룩스 무선청소기 배터리 교체 (메가배터리)",
-      "category": "가전",
-      "visitHours": "배송(청소기 수거·교체)",
-      "deadline": "2026-12-20",
-      "platform": "서울오빠",
-      "url": "https://www.seoulouba.co.kr/campaign/?c=439840",
-      "note": "무료 제공(배터리 교체 + 본체 클리닝) · 모집 2명/신청 1 · 대상 모델 PURE Q9 / WELL Q6·Q7·Q8 / 얼티밋홈900(EFP91)만 가능"
-    },
-    {
-      "id": "r-b9",
-      "title": "[블로그·배송] 액막이명태 양말목공예 키트",
-      "category": "리빙",
-      "visitHours": "배송",
-      "deadline": "2026-12-20",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/262588",
-      "note": "무료 제공(11,500원 상당 · 구매평 무통장, 실입금 없음) · 모집 10명/신청 5 · 마감 여유"
-    },
-    {
-      "id": "r-b10",
-      "title": "[블로그·배송] 최루 스프레이 (호신용)",
-      "category": "리빙",
-      "visitHours": "배송",
-      "deadline": "2026-12-13",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/262538",
-      "note": "무료 제공(37,500원 상당) · 모집 10명/신청 2 · 구성 중 최고가"
-    },
-    {
-      "id": "r-b11",
-      "title": "[블로그·배송] 낱말 한글카드 SET (210장+바구니)",
-      "category": "육아",
-      "visitHours": "배송",
-      "deadline": "2026-12-13",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/262529",
-      "note": "무료 제공(28,900원 상당) · 모집 10명/신청 9"
-    },
-    {
-      "id": "r-b12",
-      "title": "[블로그·배송] 커플 부적 키링 (2개 1쌍)",
-      "category": "리빙",
-      "visitHours": "배송",
-      "deadline": "2026-12-13",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/262422",
-      "note": "무료 제공(18,000원 상당) · 모집 10명/신청 5"
-    },
-    {
-      "id": "r-b13",
-      "title": "[블로그·배송] 테라리움 이끼흙 1kg",
-      "category": "리빙",
-      "visitHours": "배송",
-      "deadline": "2026-12-13",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/262497",
-      "note": "무료 제공(10,000원 상당) · 모집 10명/신청 5"
-    },
-    {
-      "id": "r-b1",
-      "title": "[블로그] 메이저필터 코웨이 가습필터",
-      "category": "가전",
-      "visitHours": "배송",
-      "deadline": "2026-12-14",
-      "platform": "리뷰플레이스",
-      "url": "https://www.reviewplace.co.kr/pr/?id=325951",
-      "note": "무료 제공(필터 1개) · 모집 10명/신청 0 · 경쟁 최저"
-    },
-    {
-      "id": "r-b2",
-      "title": "[블로그] 모모브릭 스텝2 토들러 탑투토 로션 (12~36개월)",
-      "category": "육아",
-      "visitHours": "배송",
-      "deadline": "2026-12-16",
-      "platform": "리뷰플레이스",
-      "url": "https://www.reviewplace.co.kr/pr/?id=325961",
-      "note": "무료 제공(로션 1개) · 모집 20명/신청 10 (0.5) · 12~36개월 아이 해당"
-    },
-    {
-      "id": "r-b3",
-      "title": "[블로그] 베이비스토리 업다운 수유쿠션",
-      "category": "육아",
-      "visitHours": "배송",
-      "deadline": "2026-12-16",
-      "platform": "리뷰플레이스",
-      "url": "https://www.reviewplace.co.kr/pr/?id=325935",
-      "note": "구매형(구매 후 리뷰) · 모집 5명/신청 2 (0.4)"
-    },
-    {
-      "id": "r-b5",
-      "title": "[블로그] 유아/초등학생 트러블 수딩세럼",
-      "category": "육아",
-      "visitHours": "배송",
-      "deadline": "2026-12-17",
-      "platform": "클라우드리뷰",
-      "url": "https://www.cloudreview.co.kr/campaign/detail/262101",
-      "note": "무료 제공(23,800원 상당) · 모집 10명/신청 7 (0.7) · 유아·초등 자녀 둔 분만 · 모집 12.08~12.17"
-    },
-    {
-      "id": "r-b6",
-      "title": "[블로그] 핑거피싱 피싱껌 아기 치발기",
-      "category": "육아",
-      "visitHours": "배송",
-      "deadline": "2026-12-15",
-      "platform": "리뷰플레이스",
-      "url": "https://www.reviewplace.co.kr/pr/?id=325941",
-      "note": "무료 제공(피싱껌 젖소 1개) · 모집 10명/신청 11 (1.1)"
-    },
-    {
-      "id": "r-b7",
-      "title": "[블로그] 아파트 월패드 보호필름",
-      "category": "리빙",
-      "visitHours": "배송",
-      "deadline": "2026-12-15",
-      "platform": "링블",
-      "url": "https://www.ringble.co.kr/detail.php?number=287598",
-      "note": "페이백형(구매 후 페이백, 환급 시 3.3% 공제) · 모집 11명/신청 2 (0.2)"
-    },
-    {
-      "id": "r-b8",
-      "title": "[블로그] 타이머 워셔블 전기요",
-      "category": "리빙",
-      "visitHours": "배송",
-      "deadline": "2026-12-14",
-      "platform": "레뷰",
-      "url": "https://www.revu.net/campaign/1450134",
-      "note": "포인트 지급형 · 모집 100명/신청 26 (0.3) · 레뷰 상세는 로그인 후 확인 필요"
-    }
-  ],
-  "keywords": [
-    {
-      "id": "k-y1",
-      "keyword": "유치원 우선모집",
-      "topic": "육아",
-      "searchVolume": 26220,
-      "docCount": 49147,
-      "competition": 1.87,
-      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
-      "checkedAt": "2026-12-09"
-    },
-    {
-      "id": "k-l1",
-      "keyword": "과탄산소다",
-      "topic": "리빙",
-      "searchVolume": 26980,
-      "docCount": 219387,
-      "competition": 8.13,
-      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
-      "checkedAt": "2026-12-09"
-    },
-    {
-      "id": "k-f1",
-      "keyword": "쿠우쿠우가격",
-      "topic": "맛집",
-      "searchVolume": 74200,
-      "docCount": 154662,
-      "competition": 2.08,
-      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
-      "checkedAt": "2026-12-09"
-    },
-    {
-      "id": "k-y2",
-      "keyword": "육아휴직 급여 신청",
-      "topic": "육아",
-      "searchVolume": 32500,
-      "docCount": 147955,
-      "competition": 4.55,
-      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
-      "checkedAt": "2026-12-09"
-    },
-    {
-      "id": "k-l2",
-      "keyword": "식기건조대 추천",
-      "topic": "리빙",
-      "searchVolume": 39700,
-      "docCount": 608059,
-      "competition": 15.32,
-      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
-      "checkedAt": "2026-12-09"
-    },
-    {
-      "id": "k-f2",
-      "keyword": "고양스타필드맛집",
-      "topic": "맛집",
-      "searchVolume": 17470,
-      "docCount": 136600,
-      "competition": 7.82,
-      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
-      "checkedAt": "2026-12-09"
-    },
-    {
-      "id": "k-y3",
-      "keyword": "베이비페어",
-      "topic": "육아",
-      "searchVolume": 68800,
-      "docCount": 454673,
-      "competition": 6.61,
-      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
-      "checkedAt": "2026-12-09"
-    },
-    {
-      "id": "k-l3",
-      "keyword": "정수기 렌탈",
-      "topic": "리빙",
-      "searchVolume": 39600,
-      "docCount": 657749,
-      "competition": 16.61,
-      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
-      "checkedAt": "2026-12-09"
-    },
-    {
-      "id": "k-f3",
-      "keyword": "원흥역맛집",
-      "topic": "맛집",
-      "searchVolume": 4280,
-      "docCount": 53054,
-      "competition": 12.4,
-      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
-      "checkedAt": "2026-12-09"
-    },
-    {
-      "id": "k-y4",
-      "keyword": "아이돌봄서비스",
-      "topic": "육아",
-      "searchVolume": 93100,
-      "docCount": 741702,
-      "competition": 7.97,
-      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
-      "checkedAt": "2026-12-09"
-    },
-    {
-      "id": "k-l4",
-      "keyword": "겨울 이불 추천",
-      "topic": "리빙",
-      "searchVolume": 8300,
-      "docCount": 850509,
-      "competition": 102.47,
-      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
-      "checkedAt": "2026-12-09"
-    },
-    {
-      "id": "k-f4",
-      "keyword": "킨텍스맛집",
-      "topic": "맛집",
-      "searchVolume": 11840,
-      "docCount": 177814,
-      "competition": 15.02,
-      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
-      "checkedAt": "2026-12-09"
-    },
-    {
-      "id": "k-y5",
-      "keyword": "배우자 출산휴가",
-      "topic": "육아",
-      "searchVolume": 8300,
-      "docCount": 77410,
-      "competition": 9.33,
-      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
-      "checkedAt": "2026-12-09"
-    },
-    {
-      "id": "k-l5",
-      "keyword": "가습기 청소",
-      "topic": "리빙",
-      "searchVolume": 3050,
-      "docCount": 411276,
-      "competition": 134.84,
-      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
-      "checkedAt": "2026-12-09"
-    },
-    {
-      "id": "k-f5",
-      "keyword": "일산 킨텍스 맛집",
-      "topic": "맛집",
-      "searchVolume": 7410,
-      "docCount": 140394,
-      "competition": 18.95,
-      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
-      "checkedAt": "2026-12-09"
-    },
-    {
-      "id": "k-y6",
-      "keyword": "첫만남이용권",
-      "topic": "육아",
-      "searchVolume": 27510,
-      "docCount": 325165,
-      "competition": 11.82,
-      "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
-      "checkedAt": "2026-12-09"
-    }
-  ],
-  "focusMinutes": 25
+  {
+   "id": "r-g30",
+   "title": "[경기 고양] 강순자옛맛김치찌개 향동점",
+   "category": "고양시 방문",
+   "visitHours": "매장 10:30~22:30 — 저녁 8시 이후 방문 가능",
+   "deadline": "2026-12-17",
+   "platform": "강남맛집",
+   "url": "https://xn--939au0g4vj8sq.net/cp/?id=2385963",
+   "note": "블로그 방문형 · 김치찌개 2인 체험권(2인 기준, 2천원 추가 시 김치부대찌개) · 모집 5명/신청 0 · 향동 거주자 우선 선정 · 2~3일 전 예약 필수 · 덕양구 향동동 489-2"
+  },
+  {
+   "id": "r-g31",
+   "title": "[경기 고양] 더풋샵마사지 탄현제니스점",
+   "category": "고양시 방문",
+   "visitHours": "평일 체험시간 제한 없음(주말 10:00~14:00만) · 매장 10:00~24:00",
+   "deadline": "2026-12-17",
+   "platform": "강남맛집",
+   "url": "https://xn--939au0g4vj8sq.net/cp/?id=2386669",
+   "note": "블로그 방문형 · 스포츠마사지 60분 또는 발마사지 60분(1인 기준) · 모집 10명/신청 5 · 2~3일 전 예약 필수 · 일산서구 탄현동 1640"
+  },
+  {
+   "id": "r-g32",
+   "title": "[경기 고양] 더풋샵마사지 삼송점",
+   "category": "고양시 방문",
+   "visitHours": "평일 체험시간 제한 없음(주말 10:00~14:00만) · 매장 10:00~24:00",
+   "deadline": "2026-12-17",
+   "platform": "강남맛집",
+   "url": "https://xn--939au0g4vj8sq.net/cp/?id=2386682",
+   "note": "블로그 방문형 · 스포츠마사지 60분 또는 발마사지 60분(1인 기준) · 모집 10명/신청 5 · 2~3일 전 예약 필수 · 덕양구 원흥동 628"
+  },
+  {
+   "id": "r-g18",
+   "title": "[경기 고양] 심돈순대국",
+   "category": "고양시 방문",
+   "visitHours": "매장 08:00~21:00 (월 휴무) — 20시 이후 1시간 이내 방문",
+   "deadline": "2026-12-16",
+   "platform": "강남맛집",
+   "url": "https://xn--939au0g4vj8sq.net/cp/?id=2384713",
+   "note": "블로그 방문형 · 3만 원 체험권(신규 순수정식·수홍정식·홍어정식 중 1개 필수 주문) · 모집 10명/신청 5 · 2~3일 전 예약 필수(당일 불가) · 덕양구 원당동 432"
+  },
+  {
+   "id": "r-g19",
+   "title": "[경기 고양] 원당쇠고기국밥",
+   "category": "고양시 방문",
+   "visitHours": "매장 06:00~21:00 (월 휴무) — 20시 이후 1시간 이내 방문",
+   "deadline": "2026-12-16",
+   "platform": "강남맛집",
+   "url": "https://xn--939au0g4vj8sq.net/cp/?id=2384961",
+   "note": "블로그 방문형 · 3만원 체험권(2인 기준) · 모집 10명/신청 18 (1.8) · 2~3일 전 예약 필수 · 덕양구 성사동 274-2"
+  },
+  {
+   "id": "r-g20",
+   "title": "[경기 고양] 카페 이디엘",
+   "category": "고양시 방문",
+   "visitHours": "매일 10:00~22:00 (매달 첫째 목 휴무)",
+   "deadline": "2026-12-17",
+   "platform": "디너의여왕",
+   "url": "https://dinnerqueen.net/taste/1696232",
+   "note": "블로그형 · 3만원 식사권(수제 티라미수·바스크 치즈케이크 필수 주문, 2인 1팀) · 모집 3명/신청 5 · 예약 필수 · 일산서구 대화동 2300-4"
+  },
+  {
+   "id": "r-g21",
+   "title": "[경기 고양] 전통중화요리화궁",
+   "category": "고양시 방문",
+   "visitHours": "매일(화 제외) 10:30~21:00 · 라스트오더 20:30",
+   "deadline": "2026-12-17",
+   "platform": "디너의여왕",
+   "url": "https://dinnerqueen.net/taste/1695674",
+   "note": "블로그형 · 특선 코스요리+미니탕수육+짜장/짬뽕(2인 1팀) · 모집 5명/신청 12 (2.4) · 예약 필수 · 일산동구 정발산동 1155-4"
+  },
+  {
+   "id": "r-g22",
+   "title": "[경기 고양] 피트니스벨 화정점",
+   "category": "고양시 방문",
+   "visitHours": "평일 시간 제한 없음 (주말 불가 · 방문 1일 전 예약)",
+   "deadline": "2026-12-17",
+   "platform": "놀러와",
+   "url": "https://www.cometoplay.kr/item.php?it_id=1796950673",
+   "note": "블로그 방문형 · 무제한 헬스 이용권 2개월+체형분석 · 모집 10명/신청 0 · 여성전용 헬스장 · 덕양구 화신로272번길 48"
+  },
+  {
+   "id": "r-g23",
+   "title": "[경기 고양] 왓더버거 화정점",
+   "category": "고양시 방문",
+   "visitHours": "10:30~21:00 · 라스트오더 20:30 (연중무휴)",
+   "deadline": "2026-12-17",
+   "platform": "디너의여왕",
+   "url": "https://dinnerqueen.net/taste/1696162",
+   "note": "블로그형 · 2만원 자유체험권(2인 1팀) · 모집 5명/신청 8 (1.6) · 예약 필수 · 덕양구 화정동 1148-1"
+  },
+  {
+   "id": "r-g24",
+   "title": "[경기 고양] 경희스포츠메디랩 일산점",
+   "category": "고양시 방문",
+   "visitHours": "화·목 14:00~21:00 (월·수·금은 19시 슬롯까지 · 토 13:00~16:00 · 일 불가)",
+   "deadline": "2026-12-17",
+   "platform": "디너의여왕",
+   "url": "https://dinnerqueen.net/taste/1695670",
+   "note": "블로그형 · 재활·체형교정 1회 무료 체험 · 모집 2명/신청 1 · 예약 필수 · 일산동구 백석동 1308"
+  },
+  {
+   "id": "r-g25",
+   "title": "[경기 고양] 행복골프훈련소",
+   "category": "고양시 방문",
+   "visitHours": "평일 15:00~23:00 · 주말 09:00~17:00 (30분 단위)",
+   "deadline": "2026-12-17",
+   "platform": "강남맛집",
+   "url": "https://xn--939au0g4vj8sq.net/cp/?id=2386261",
+   "note": "블로그 방문형 · 레슨 1회+연습 1회(1인) · 모집 3명/신청 0 · 2~3일 전 예약 필수 · 일산서구 덕이동 309-88 2층"
+  },
+  {
+   "id": "r-g26",
+   "title": "[경기 고양] 카페 떼오",
+   "category": "고양시 방문",
+   "visitHours": "수·목 저녁시간대 (월요일은 19시 이전 방문)",
+   "deadline": "2026-12-18",
+   "platform": "포포몬",
+   "url": "https://popomon.com/next/campaign/361466",
+   "note": "블로그 방문형 · 4만원 상당 불멍+마시멜로우+오로라가루+고구마(2인) · 모집 2명/신청 1 · 예약 필수·1인 1음료 별도 · 일산동구 설문동 722-36"
+  },
+  {
+   "id": "r-g27",
+   "title": "[경기 고양] + 스윙온골프 5차",
+   "category": "고양시 방문",
+   "visitHours": "07:00~23:00 (월~토 15시 이후 방문 · 연중무휴)",
+   "deadline": "2026-12-23",
+   "platform": "어디야",
+   "url": "http://odiya.kr/detail.php?number=142501",
+   "note": "블로그 방문형 · 골프레슨 1시간 or 스윙분석 or 스크린골프 1시간(2인 가능) · 모집 10명/신청 0 · 일산서구 중앙로 1456"
+  },
+  {
+   "id": "r-g28",
+   "title": "[경기 고양] 탄현족발보쌈 8차",
+   "category": "고양시 방문",
+   "visitHours": "16:00~02:00 (월 휴무 · 예약 시 조율)",
+   "deadline": "2026-12-23",
+   "platform": "어디야",
+   "url": "http://odiya.kr/detail.php?number=142378",
+   "note": "블로그 방문형 · (포장) 족발 中 제공 · 모집 4명/신청 0 · 일산지역 활동자만 · 일산서구 탄현동 1573-7"
+  },
+  {
+   "id": "r-g15",
+   "title": "[경기 고양] 향동드루와점핑&온열다이어트",
+   "category": "고양시 방문",
+   "visitHours": "매장 09:30~21:00 (주말·공휴일 체험불가 · 토 셀프운영)",
+   "deadline": "2026-12-15",
+   "platform": "강남맛집",
+   "url": "https://xn--939au0g4vj8sq.net/cp/?id=2382869",
+   "note": "블로그 방문형 · 반신욕 20분+점핑 체험권 2인(3만원 상당) · 모집 10명/신청 0 · 2~3일 전 예약 필수 · 덕양구 향동동 524"
+  },
+  {
+   "id": "r-g16",
+   "title": "[고양 덕양구][블로그] 리플렛 솥밥 & 도시락",
+   "category": "고양시 방문",
+   "visitHours": "매장 11:00~24:00 (화~토 영업 · 월·일 휴무) — 공고에 체험시간 미기재, 매장 영업시간 기준",
+   "deadline": "2026-12-16",
+   "platform": "강남맛집",
+   "url": "https://xn--939au0g4vj8sq.net/cp/?id=2384307",
+   "note": "블로그 방문형 · 솥밥 2인분 or 한상 도시락 2인분(2인 기준) · 모집 3명/신청 5 (1.7) · 방문 2~3일 전 예약 필수 · 덕양구 도내동 1042-2"
+  },
+  {
+   "id": "r-g17",
+   "title": "[경기 고양] 수상한오징어 5차",
+   "category": "고양시 방문",
+   "visitHours": "월·화·수 15:00~23:00 (목·금·토·일 체험불가)",
+   "deadline": "2026-12-16",
+   "platform": "디너의여왕",
+   "url": "https://dinnerqueen.net/taste/1693948",
+   "note": "블로그형 · 5만원 식사권(2인 기준 1팀, 추가금액 본인부담) · 모집 5명/신청 20 (4배) · 예약 필수·당일예약 불가 · 일산동구 장항동 856-2"
+  },
+  {
+   "id": "r-g9",
+   "title": "[고양 일산동구][블로그] 스트릿763",
+   "category": "고양시 방문",
+   "visitHours": "17:00~04:00 (화 휴무 · 금·토 체험불가)",
+   "deadline": "2026-12-15",
+   "platform": "강남맛집",
+   "url": "https://xn--939au0g4vj8sq.net/cp/?id=2383991",
+   "note": "블로그형 · 5만원 금액권(안주1+주류1) · 모집 10명/신청 3 (0.3) · 라페스타 2층 칵테일바 · 예약 2~3일 전"
+  },
+  {
+   "id": "r-g10",
+   "title": "[고양 덕양구][블로그] 오가 무쇠철판삼겹 원흥점",
+   "category": "고양시 방문",
+   "visitHours": "매일 14:00~23:00 (예약 없이 영업시간 내 방문)",
+   "deadline": "2026-12-15",
+   "platform": "서울오빠",
+   "url": "https://www.seoulouba.co.kr/campaign/?c=439963",
+   "note": "블로그형 · 최대 3만원 상당 자유이용권 · 모집 10명/신청 0 (0) · 원흥역 근처"
+  },
+  {
+   "id": "r-g11",
+   "title": "[고양 덕양구][블로그] 에이펙스 화정점 (헬스·PT)",
+   "category": "고양시 방문",
+   "visitHours": "헬스장 운영시간 내 (예약 2~3일 전)",
+   "deadline": "2026-12-15",
+   "platform": "강남맛집",
+   "url": "https://xn--939au0g4vj8sq.net/cp/?id=2383298",
+   "note": "블로그형 · 1개월 무료체험권 + PT 2회 · 모집 5명/신청 0 (0) · 화정역 브릿지타워 10층"
+  },
+  {
+   "id": "r-g12",
+   "title": "[고양 일산동구][블로그] 볼링스테이션5",
+   "category": "고양시 방문",
+   "visitHours": "주중 방문(주말·공휴일 불가) · 20시 이후 이용 가능",
+   "deadline": "2026-12-15",
+   "platform": "강남맛집",
+   "url": "https://xn--939au0g4vj8sq.net/cp/?id=2383263",
+   "note": "블로그형 · 1인 볼링 2게임 + 신발 대여(2인) · 모집 5명/신청 2 (0.4) · 라페스타"
+  },
+  {
+   "id": "r-g13",
+   "title": "[고양 덕양구][블로그] 견애가",
+   "category": "고양시 방문",
+   "visitHours": "화~금 12:00~23:00 (주말 체험불가)",
+   "deadline": "2026-12-15",
+   "platform": "강남맛집",
+   "url": "https://xn--939au0g4vj8sq.net/cp/?id=2383220",
+   "note": "블로그형 · 돼지 모둠 한판 · 모집 15명/신청 2 (0.1) · 애견동반 필수"
+  },
+  {
+   "id": "r-g1",
+   "title": "[고양 덕양구][블로그] 우이락 일산장항점 9차",
+   "category": "고양시 방문",
+   "visitHours": "일~목 17:00~24:00 (금·토 체험불가)",
+   "deadline": "2026-12-15",
+   "platform": "디너의여왕",
+   "url": "https://dinnerqueen.net/taste/1689982",
+   "note": "블로그형 · 3만원 식사권 · 모집 1명/신청 0 (경쟁률 0) · 예약필수 · 공고에 체험시간 명시"
+  },
+  {
+   "id": "r-g2",
+   "title": "[고양 일산동구][블로그] 밤을담다 삼송원흥점 89차",
+   "category": "고양시 방문",
+   "visitHours": "16:00~00:30 (금·토·공휴일 전날 불가)",
+   "deadline": "2026-12-15",
+   "platform": "디너의여왕",
+   "url": "https://dinnerqueen.net/taste/1690110",
+   "note": "블로그형 · 5만원 식사권 · 모집 5명/신청 2 (0.4) · 예약필수 · 공고에 체험시간 명시"
+  },
+  {
+   "id": "r-g3",
+   "title": "[고양 일산동구][블로그] 밤을담다 일산식사점 25차",
+   "category": "고양시 방문",
+   "visitHours": "일~목 17:00~00:00 (금·토·공휴일 전날 불가)",
+   "deadline": "2026-12-15",
+   "platform": "디너의여왕",
+   "url": "https://dinnerqueen.net/taste/1689116",
+   "note": "블로그형 · 5만원 식사권(사시미 1인 주문 필수) · 모집 8명/신청 3 (0.4) · 예약필수 · 공고에 체험시간 명시"
+  },
+  {
+   "id": "r-g4",
+   "title": "[고양][블로그] 시카고야미피자 32차",
+   "category": "고양시 방문",
+   "visitHours": "평일 14:00~21:30 / 주말 14:00~18:00",
+   "deadline": "2026-12-15",
+   "platform": "디너의여왕",
+   "url": "https://dinnerqueen.net/taste/1689761",
+   "note": "블로그형 · 시카고얌 피자 1판(스파이시 +1,000원) · 모집 4명/신청 0 (0) · 수요일·2·4주 화요일 휴무"
+  },
+  {
+   "id": "r-g5",
+   "title": "[고양 일산동구][블로그] 반석생갈비 백석점 23차",
+   "category": "고양시 방문",
+   "visitHours": "12:00~23:00 연중무휴",
+   "deadline": "2026-12-15",
+   "platform": "디너의여왕",
+   "url": "https://dinnerqueen.net/taste/1691413",
+   "note": "블로그형 · 3만원 체험권(2인, 추가금 본인) · 모집 2명/신청 4 (경쟁률 2) · 예약필수"
+  },
+  {
+   "id": "r-g6",
+   "title": "[고양][블로그] 테일즈시티 6차",
+   "category": "고양시 방문",
+   "visitHours": "평일 11:00~22:55 / 금~일 11:00~01:00",
+   "deadline": "2026-12-14",
+   "platform": "디너의여왕",
+   "url": "https://dinnerqueen.net/taste/1687513",
+   "note": "블로그형 · 3만원 이용권 · 애견동반 필수 · 모집 7명/신청 1 (0.1) · 매달 4번째 일요일 휴무"
+  },
+  {
+   "id": "r-g7",
+   "title": "[고양 덕양구][블로그] 약선오리 화정본점 15차",
+   "category": "고양시 방문",
+   "visitHours": "11:00~21:00 (라스트오더 20:30)",
+   "deadline": "2026-12-15",
+   "platform": "디너의여왕",
+   "url": "https://dinnerqueen.net/taste/1689602",
+   "note": "블로그형 · 한방오리불고기(소) 2인 · 모집 10명/신청 5 (0.5) · 20시 방문은 라스트오더 임박"
+  },
+  {
+   "id": "r-g8",
+   "title": "[고양 덕양구][블로그] H&P SKY LOUNGE",
+   "category": "고양시 방문",
+   "visitHours": "매장 11:00~23:00 (화 휴무) · 공고 체험시간은 로그인 필요",
+   "deadline": "2026-12-18",
+   "platform": "리뷰노트",
+   "url": "https://www.reviewnote.co.kr/campaigns/1584797",
+   "note": "블로그형 · 2인 세트 45,000원 상당 · 모집 110명/신청 44 (0.4) · 리뷰노트는 상세가 로그인 후 열려 체험시간 미확인"
+  },
+  {
+   "id": "r-b52",
+   "title": "[블로그·배송] 티딩러스크 2종(10개입)",
+   "category": "육아",
+   "visitHours": "배송",
+   "deadline": "2026-12-14",
+   "platform": "리뷰플레이스",
+   "url": "https://www.reviewplace.co.kr/pr/?id=326600",
+   "note": "무료 배송(홀더 미포함) · 아이 키우는 분만 · 자사몰 가입 후 추천인 프로모션 소개 미션 · 모집 30명/신청 9"
+  },
+  {
+   "id": "r-b53",
+   "title": "[블로그·배송] 유기농 도라지 작두콩차 1BOX",
+   "category": "육아",
+   "visitHours": "배송",
+   "deadline": "2026-12-14",
+   "platform": "리뷰플레이스",
+   "url": "https://www.reviewplace.co.kr/pr/?id=326599",
+   "note": "무료 배송 · 물을 시작한 10개월 무렵 아기 둔 분만 · 자사몰 가입 후 추천인 미션 · 모집 30명/신청 14"
+  },
+  {
+   "id": "r-b54",
+   "title": "[블로그·배송] 양말 구디백 3개 [랜덤]",
+   "category": "육아",
+   "visitHours": "배송",
+   "deadline": "2026-12-14",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/263100",
+   "note": "무료 제공(9,900원 상당 3개) · 어린이집·유치원 생일 답례품 리뷰 · 아이 성별은 선정 후 취합 · 모집 10명/신청 16"
+  },
+  {
+   "id": "r-b55",
+   "title": "[블로그·배송] 리본핀 세트 [랜덤]",
+   "category": "육아",
+   "visitHours": "배송",
+   "deadline": "2026-12-14",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/263109",
+   "note": "무료 제공(5,000원 상당) · 제품과 어울리는 착장으로 외부 촬영 컷 필수 · 모집 15명/신청 8"
+  },
+  {
+   "id": "r-b56",
+   "title": "[블로그·배송] 여행용 화장품 파우치",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-14",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/263110",
+   "note": "무료 제공(8,900원 상당 · 색상 랜덤) · 모집 10명/신청 18"
+  },
+  {
+   "id": "r-b57",
+   "title": "[블로그·배송] 아크릴 2단 선반",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-14",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/263081",
+   "note": "무료 제공(39,500원 상당) · 모집 10명/신청 44 (4.4배)"
+  },
+  {
+   "id": "r-b58",
+   "title": "[블로그·배송] 고체탈취제 250g",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-14",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/263099",
+   "note": "무료 제공(19,500원 상당 · 향 랜덤) · 모집 10명/신청 35 (3.5배)"
+  },
+  {
+   "id": "r-b59",
+   "title": "[블로그·배송] 크리스마스 쿠키 클리커",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-14",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/263097",
+   "note": "무료 제공(12,000원 상당 · 디자인 랜덤) · 모집 10명/신청 19"
+  },
+  {
+   "id": "r-b60",
+   "title": "[블로그·배송] 고농축 세탁세제 500ml",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-14",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/263093",
+   "note": "무료 제공(15,900원 상당) · 모집 10명/신청 28"
+  },
+  {
+   "id": "r-b61",
+   "title": "[블로그·배송] 로보락 F25 ACE PRO",
+   "category": "가전",
+   "visitHours": "배송",
+   "deadline": "2026-12-17",
+   "platform": "리뷰플레이스",
+   "url": "https://www.reviewplace.co.kr/pr/?id=326286",
+   "note": "무료 배송 · 리뷰 작성 후 제품 회수(대여형) + 리뷰플레이스 70,000P 지급 · 모집 25명/신청 15"
+  },
+  {
+   "id": "r-b42",
+   "title": "[블로그·배송] 내열유리 티머그 SET",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-13",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/263016",
+   "note": "무료 제공(16,960원 상당 · 머그 2+필터 2+뚜껑 2) · 모집 10명/신청 29 (2.9)"
+  },
+  {
+   "id": "r-b43",
+   "title": "[블로그·배송] 스프레이 스노우 체인 2개",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-13",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/263027",
+   "note": "무료 제공(19,900원 상당 2개 · 무통장 방식, 실입금 없음) · 모집 10명/신청 3 · 차량 보유 필수(타이어 시연 사진)"
+  },
+  {
+   "id": "r-b44",
+   "title": "[블로그·배송] 초등 문해력 사자성어 강의",
+   "category": "육아",
+   "visitHours": "배송",
+   "deadline": "2026-12-14",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/263019",
+   "note": "무료 제공(14,900원 상당 1+2단계 강의) · 모집 10명/신청 1 · 초1~중학 자녀 필요"
+  },
+  {
+   "id": "r-b45",
+   "title": "[블로그·배송] 스마트태그 위치추적기",
+   "category": "가전",
+   "visitHours": "배송",
+   "deadline": "2026-12-16",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262982",
+   "note": "무료 제공(12,700원 상당 · 무통장 방식, 실입금 없음) · 모집 10명/신청 10"
+  },
+  {
+   "id": "r-b46",
+   "title": "[블로그·배송] 온라인 초중고 수학코칭 1주",
+   "category": "육아",
+   "visitHours": "배송",
+   "deadline": "2026-12-17",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262991",
+   "note": "무료 제공(24,750원 상당 · 무통장 방식, 실입금 없음) · 모집 5명/신청 0 · 초·중·고 자녀 필요"
+  },
+  {
+   "id": "r-b47",
+   "title": "[블로그·배송] 시나몬이오 계피오일 30ml",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-17",
+   "platform": "포포몬",
+   "url": "https://popomon.com/next/campaign/361480",
+   "note": "무료 제공(13,000원 상당) · 모집 20명/신청 29 (1.5)"
+  },
+  {
+   "id": "r-b48",
+   "title": "[블로그·배송] 정말싫다 코잠솔솔 코스프레이",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-17",
+   "platform": "포포몬",
+   "url": "https://popomon.com/next/campaign/361481",
+   "note": "무료 제공(9,900원 상당 30ml) · 모집 20명/신청 30 (1.5)"
+  },
+  {
+   "id": "r-b49",
+   "title": "[블로그·배송] 옷장&서랍장 탈취제",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-17",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/261936",
+   "note": "무료 제공(14,500원 상당 · 옷장용 8입+서랍장용 20입) · 모집 10명/신청 32 (3.2)"
+  },
+  {
+   "id": "r-b50",
+   "title": "[블로그·배송] 윙키중국어 25분 화상수업 8회",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-18",
+   "platform": "포포몬",
+   "url": "https://popomon.com/next/campaign/361594",
+   "note": "무료 제공(10만원 상당 · 화상수업 8회+AI코칭 1개월) · 모집 10명/신청 5 · 4주간 후기 4편"
+  },
+  {
+   "id": "r-b51",
+   "title": "[블로그·배송] AI 연애사주 채팅 이용권",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-18",
+   "platform": "포포몬",
+   "url": "https://popomon.com/next/campaign/361486",
+   "note": "무료 제공(24,900원 상당 이용권) · 모집 10명/신청 3"
+  },
+  {
+   "id": "r-b25",
+   "title": "[블로그·배송] 유아 기질 테스트",
+   "category": "육아",
+   "visitHours": "배송(이메일 결과)",
+   "deadline": "2026-12-13",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262757",
+   "note": "무료 제공(30,000원 상당) · 모집 10명/신청 4 · 검사 신청·결과 수령 과정과 리포트 화면 촬영 필요"
+  },
+  {
+   "id": "r-b26",
+   "title": "[블로그·배송] 침대용 전기장판 싱글 100x200cm",
+   "category": "가전",
+   "visitHours": "배송",
+   "deadline": "2026-12-13",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262789",
+   "note": "무료 제공(175,000원 상당) · 모집 10명/신청 31 (3.1배)"
+  },
+  {
+   "id": "r-b27",
+   "title": "[블로그·배송] RFID 도어락 키링",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-13",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262792",
+   "note": "무료 제공(10,000원 상당, 색상 랜덤) · 모집 10명/신청 14 (1.4배)"
+  },
+  {
+   "id": "r-b28",
+   "title": "[블로그·배송] 생화 꽃다발",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-13",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262833",
+   "note": "무료 제공(18,900원 상당) · 모집 10명/신청 15 (1.5배)"
+  },
+  {
+   "id": "r-b29",
+   "title": "[블로그·배송] 별 비즈키링",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-13",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262740",
+   "note": "무료 제공(6,900원 상당) · 모집 10명/신청 14 (1.4배) · 어린이집·단체 선물 상황 언급 권장"
+  },
+  {
+   "id": "r-b30",
+   "title": "[블로그·배송] 디자인 수영모",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-13",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262812",
+   "note": "무료 제공(14,400원 상당) · 모집 10명/신청 8 · 경쟁률 0.8"
+  },
+  {
+   "id": "r-b31",
+   "title": "[블로그·배송] 로봇청소기 문턱 발판",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-14",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262689",
+   "note": "무료 제공(7,900원 상당, 그레이) · 모집 10명/신청 7 · 설치 후 로봇청소기 통과 장면 촬영"
+  },
+  {
+   "id": "r-b32",
+   "title": "[블로그·배송] 모모브릭 스텝1 인펀트 로션 (0~12개월)",
+   "category": "육아",
+   "visitHours": "배송",
+   "deadline": "2026-12-15",
+   "platform": "리뷰플레이스",
+   "url": "https://www.reviewplace.co.kr/pr/?id=326308",
+   "note": "무료 배송(로션 1개) · 모집 10명/신청 40 (4배) · 0~12개월 자녀를 둔 블로거만·아이 노출 필수"
+  },
+  {
+   "id": "r-b33",
+   "title": "[블로그·배송] 모모브릭 스텝3 프리스쿨 로션 (3~5세)",
+   "category": "육아",
+   "visitHours": "배송",
+   "deadline": "2026-12-15",
+   "platform": "리뷰플레이스",
+   "url": "https://www.reviewplace.co.kr/pr/?id=326314",
+   "note": "무료 배송(로션 1개) · 모집 10명/신청 33 (3.3배) · 3~5세 자녀를 둔 블로거만·아이 노출 필수"
+  },
+  {
+   "id": "r-b34",
+   "title": "[블로그·배송] 집게형 홈캠거치대",
+   "category": "육아",
+   "visitHours": "배송",
+   "deadline": "2026-12-15",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262691",
+   "note": "무료 제공(16,800원 상당) · 모집 5명/신청 12 (2.4배)"
+  },
+  {
+   "id": "r-b35",
+   "title": "[블로그·배송] 제트스킨 나노슬림 케이스 갤럭시",
+   "category": "가전",
+   "visitHours": "배송",
+   "deadline": "2026-12-15",
+   "platform": "리뷰플레이스",
+   "url": "https://www.reviewplace.co.kr/pr/?id=326371",
+   "note": "무료 배송(케이스 1개, 색상 택1) · 모집 10명/신청 15 (1.5배) · 갤럭시 S23~S26 시리즈만"
+  },
+  {
+   "id": "r-b36",
+   "title": "[블로그·배송] 갤럭시S26 맥세이프 투명 케이스",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-15",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262582",
+   "note": "무료 제공(11,000원 상당, 무통장 방식=실입금 없음) · 모집 5명/신청 6 · 갤럭시 S26 시리즈만"
+  },
+  {
+   "id": "r-b37",
+   "title": "[블로그·배송] 천연가죽 자석 책갈피",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-16",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262928",
+   "note": "무료 제공(27,000원 상당, 무통장 방식=실입금 없음) · 모집 5명/신청 8 · 책을 많이 읽는 분 우대"
+  },
+  {
+   "id": "r-b38",
+   "title": "[블로그·배송] 벤딕트 스노우 스프레이 체인 2개",
+   "category": "가전",
+   "visitHours": "배송",
+   "deadline": "2026-12-16",
+   "platform": "링블",
+   "url": "https://www.ringble.co.kr/detail.php?number=287749",
+   "note": "무료 제공(스프레이 체인 2개) · 모집 3명/신청 14 (4.7배) · 차량 보유자만·타이어 장면 촬영"
+  },
+  {
+   "id": "r-b39",
+   "title": "[블로그·배송] 여아 머리핀 선물 SET",
+   "category": "육아",
+   "visitHours": "배송",
+   "deadline": "2026-12-20",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262775",
+   "note": "무료 제공(13,800원 상당, 무통장 방식=실입금 없음) · 모집 1명/신청 2 · 아이 있는 분만·착용 컷 필수"
+  },
+  {
+   "id": "r-b40",
+   "title": "[블로그·배송] 아기 바디스펀지 SET (토끼·곰돌이·오리)",
+   "category": "육아",
+   "visitHours": "배송",
+   "deadline": "2026-12-20",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262704",
+   "note": "무료 제공(15,960원 상당 + 전용건조망 3개) · 모집 15명/신청 30 (2배)"
+  },
+  {
+   "id": "r-b41",
+   "title": "[블로그·배송] 라벤더코튼플라워향 건조기 시트 1박스",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-20",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262769",
+   "note": "무료 제공(16,500원 상당, 40매, 무통장 방식=실입금 없음) · 모집 5명/신청 10 (2배) · 주문 시 쿠폰 적용"
+  },
+  {
+   "id": "r-b15",
+   "title": "[블로그·배송] 노도르 고체가글 2개",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-13",
+   "platform": "리뷰플레이스",
+   "url": "https://www.reviewplace.co.kr/pr/?id=323105",
+   "note": "무료 배송(복숭아·딸기·라임·레몬·스트롱민트 중 2개 랜덤) · 모집 10명/신청 0 · 사진·영상 원본 업체 전달 가능해야 함"
+  },
+  {
+   "id": "r-b16",
+   "title": "[블로그] 타로신당 타로상담",
+   "category": "리빙",
+   "visitHours": "비대면 상담(카톡·전화)",
+   "deadline": "2026-12-15",
+   "platform": "포포몬",
+   "url": "https://popomon.com/next/campaign/360819",
+   "note": "무료 상담(16,500원 상당) · 모집 10명/신청 1 · 블로그+카카오리뷰 모두 제출"
+  },
+  {
+   "id": "r-b17",
+   "title": "[블로그] 벤딕트 더 비전 와이퍼",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-16",
+   "platform": "링블",
+   "url": "https://www.ringble.co.kr/detail.php?number=287674",
+   "note": "무료 제공(운전석+조수석 실리콘 발수 와이퍼 1세트) · 모집 3명/신청 12 (4배) · 차량 보유자만"
+  },
+  {
+   "id": "r-b18",
+   "title": "[블로그] 성에방지커버 (벤딕트)",
+   "category": "가전",
+   "visitHours": "배송",
+   "deadline": "2026-12-16",
+   "platform": "링블",
+   "url": "https://www.ringble.co.kr/detail.php?number=287671",
+   "note": "무료 제공(블랙박스형 옵션, M/L 선택) · 모집 3명/신청 13 (4.3배) · 차량 보유자만·장착 사진 필수"
+  },
+  {
+   "id": "r-b19",
+   "title": "[블로그] 벤딕트 대시보드커버",
+   "category": "가전",
+   "visitHours": "배송",
+   "deadline": "2026-12-16",
+   "platform": "링블",
+   "url": "https://www.ringble.co.kr/detail.php?number=287678",
+   "note": "무료 제공 · 모집 3명/신청 8 (2.7배) · 차량 장착 사진 필수"
+  },
+  {
+   "id": "r-b20",
+   "title": "[블로그·배송] 휘게 방한마스크 넥워머",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-17",
+   "platform": "포포몬",
+   "url": "https://popomon.com/next/campaign/360950",
+   "note": "무료 제공(16,900원 상당, 방한바라클라바) · 모집 5명/신청 21 (4.2배)"
+  },
+  {
+   "id": "r-b21",
+   "title": "[블로그·배송] EMS 발마사지기 2주 대여",
+   "category": "가전",
+   "visitHours": "배송(2주 대여 후 반납)",
+   "deadline": "2026-12-20",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262621",
+   "note": "무료 대여(219,000원 상당, 리바이티브 에센셜) · 모집 10명/신청 0 · 훼손·분실 시 제품가 배상"
+  },
+  {
+   "id": "r-b22",
+   "title": "[블로그·배송] 단열 필름 시트 90cm×2m",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-20",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262639",
+   "note": "무료 제공(30,000원 상당, 9090 열차단) · 모집 10명/신청 15 (1.5배)"
+  },
+  {
+   "id": "r-b23",
+   "title": "[블로그·배송] 함몰유두 교정기 SET",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-20",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262615",
+   "note": "무료 제공(122,000원 상당, 꼭지 세트+유두크림+보조패드) · 모집 3명/신청 0 · 의료기기"
+  },
+  {
+   "id": "r-b24",
+   "title": "[블로그·배송] 곤충모양 키링",
+   "category": "육아",
+   "visitHours": "배송",
+   "deadline": "2026-12-23",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262614",
+   "note": "무료 제공(10,900원 상당, 디자인 랜덤) · 모집 3명/신청 1 · 아이와 사용한 사진·영상 필수"
+  },
+  {
+   "id": "r-b14",
+   "title": "[블로그·배송] 일렉트로룩스 무선청소기 배터리 교체 (메가배터리)",
+   "category": "가전",
+   "visitHours": "배송(청소기 수거·교체)",
+   "deadline": "2026-12-20",
+   "platform": "서울오빠",
+   "url": "https://www.seoulouba.co.kr/campaign/?c=439840",
+   "note": "무료 제공(배터리 교체 + 본체 클리닝) · 모집 2명/신청 1 · 대상 모델 PURE Q9 / WELL Q6·Q7·Q8 / 얼티밋홈900(EFP91)만 가능"
+  },
+  {
+   "id": "r-b9",
+   "title": "[블로그·배송] 액막이명태 양말목공예 키트",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-20",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262588",
+   "note": "무료 제공(11,500원 상당 · 구매평 무통장, 실입금 없음) · 모집 10명/신청 5 · 마감 여유"
+  },
+  {
+   "id": "r-b10",
+   "title": "[블로그·배송] 최루 스프레이 (호신용)",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-13",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262538",
+   "note": "무료 제공(37,500원 상당) · 모집 10명/신청 2 · 구성 중 최고가"
+  },
+  {
+   "id": "r-b11",
+   "title": "[블로그·배송] 낱말 한글카드 SET (210장+바구니)",
+   "category": "육아",
+   "visitHours": "배송",
+   "deadline": "2026-12-13",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262529",
+   "note": "무료 제공(28,900원 상당) · 모집 10명/신청 9"
+  },
+  {
+   "id": "r-b12",
+   "title": "[블로그·배송] 커플 부적 키링 (2개 1쌍)",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-13",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262422",
+   "note": "무료 제공(18,000원 상당) · 모집 10명/신청 5"
+  },
+  {
+   "id": "r-b13",
+   "title": "[블로그·배송] 테라리움 이끼흙 1kg",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-13",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262497",
+   "note": "무료 제공(10,000원 상당) · 모집 10명/신청 5"
+  },
+  {
+   "id": "r-b1",
+   "title": "[블로그] 메이저필터 코웨이 가습필터",
+   "category": "가전",
+   "visitHours": "배송",
+   "deadline": "2026-12-14",
+   "platform": "리뷰플레이스",
+   "url": "https://www.reviewplace.co.kr/pr/?id=325951",
+   "note": "무료 제공(필터 1개) · 모집 10명/신청 0 · 경쟁 최저"
+  },
+  {
+   "id": "r-b2",
+   "title": "[블로그] 모모브릭 스텝2 토들러 탑투토 로션 (12~36개월)",
+   "category": "육아",
+   "visitHours": "배송",
+   "deadline": "2026-12-16",
+   "platform": "리뷰플레이스",
+   "url": "https://www.reviewplace.co.kr/pr/?id=325961",
+   "note": "무료 제공(로션 1개) · 모집 20명/신청 10 (0.5) · 12~36개월 아이 해당"
+  },
+  {
+   "id": "r-b3",
+   "title": "[블로그] 베이비스토리 업다운 수유쿠션",
+   "category": "육아",
+   "visitHours": "배송",
+   "deadline": "2026-12-16",
+   "platform": "리뷰플레이스",
+   "url": "https://www.reviewplace.co.kr/pr/?id=325935",
+   "note": "구매형(구매 후 리뷰) · 모집 5명/신청 2 (0.4)"
+  },
+  {
+   "id": "r-b5",
+   "title": "[블로그] 유아/초등학생 트러블 수딩세럼",
+   "category": "육아",
+   "visitHours": "배송",
+   "deadline": "2026-12-17",
+   "platform": "클라우드리뷰",
+   "url": "https://www.cloudreview.co.kr/campaign/detail/262101",
+   "note": "무료 제공(23,800원 상당) · 모집 10명/신청 7 (0.7) · 유아·초등 자녀 둔 분만 · 모집 12.08~12.17"
+  },
+  {
+   "id": "r-b6",
+   "title": "[블로그] 핑거피싱 피싱껌 아기 치발기",
+   "category": "육아",
+   "visitHours": "배송",
+   "deadline": "2026-12-15",
+   "platform": "리뷰플레이스",
+   "url": "https://www.reviewplace.co.kr/pr/?id=325941",
+   "note": "무료 제공(피싱껌 젖소 1개) · 모집 10명/신청 11 (1.1)"
+  },
+  {
+   "id": "r-b7",
+   "title": "[블로그] 아파트 월패드 보호필름",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-15",
+   "platform": "링블",
+   "url": "https://www.ringble.co.kr/detail.php?number=287598",
+   "note": "페이백형(구매 후 페이백, 환급 시 3.3% 공제) · 모집 11명/신청 2 (0.2)"
+  },
+  {
+   "id": "r-b8",
+   "title": "[블로그] 타이머 워셔블 전기요",
+   "category": "리빙",
+   "visitHours": "배송",
+   "deadline": "2026-12-14",
+   "platform": "레뷰",
+   "url": "https://www.revu.net/campaign/1450134",
+   "note": "포인트 지급형 · 모집 100명/신청 26 (0.3) · 레뷰 상세는 로그인 후 확인 필요"
+  }
+ ],
+ "keywords": [
+  {
+   "id": "k-y1",
+   "keyword": "유치원 우선모집",
+   "topic": "육아",
+   "searchVolume": 26220,
+   "docCount": 49147,
+   "competition": 1.87,
+   "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+   "checkedAt": "2026-12-09"
+  },
+  {
+   "id": "k-l1",
+   "keyword": "과탄산소다",
+   "topic": "리빙",
+   "searchVolume": 26980,
+   "docCount": 219387,
+   "competition": 8.13,
+   "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+   "checkedAt": "2026-12-09"
+  },
+  {
+   "id": "k-f1",
+   "keyword": "쿠우쿠우가격",
+   "topic": "맛집",
+   "searchVolume": 74200,
+   "docCount": 154662,
+   "competition": 2.08,
+   "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+   "checkedAt": "2026-12-09"
+  },
+  {
+   "id": "k-y2",
+   "keyword": "육아휴직 급여 신청",
+   "topic": "육아",
+   "searchVolume": 32500,
+   "docCount": 147955,
+   "competition": 4.55,
+   "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+   "checkedAt": "2026-12-09"
+  },
+  {
+   "id": "k-l2",
+   "keyword": "식기건조대 추천",
+   "topic": "리빙",
+   "searchVolume": 39700,
+   "docCount": 608059,
+   "competition": 15.32,
+   "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+   "checkedAt": "2026-12-09"
+  },
+  {
+   "id": "k-f2",
+   "keyword": "고양스타필드맛집",
+   "topic": "맛집",
+   "searchVolume": 17470,
+   "docCount": 136600,
+   "competition": 7.82,
+   "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+   "checkedAt": "2026-12-09"
+  },
+  {
+   "id": "k-y3",
+   "keyword": "베이비페어",
+   "topic": "육아",
+   "searchVolume": 68800,
+   "docCount": 454673,
+   "competition": 6.61,
+   "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+   "checkedAt": "2026-12-09"
+  },
+  {
+   "id": "k-l3",
+   "keyword": "정수기 렌탈",
+   "topic": "리빙",
+   "searchVolume": 39600,
+   "docCount": 657749,
+   "competition": 16.61,
+   "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+   "checkedAt": "2026-12-09"
+  },
+  {
+   "id": "k-f3",
+   "keyword": "원흥역맛집",
+   "topic": "맛집",
+   "searchVolume": 4280,
+   "docCount": 53054,
+   "competition": 12.4,
+   "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+   "checkedAt": "2026-12-09"
+  },
+  {
+   "id": "k-y4",
+   "keyword": "아이돌봄서비스",
+   "topic": "육아",
+   "searchVolume": 93100,
+   "docCount": 741702,
+   "competition": 7.97,
+   "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+   "checkedAt": "2026-12-09"
+  },
+  {
+   "id": "k-l4",
+   "keyword": "겨울 이불 추천",
+   "topic": "리빙",
+   "searchVolume": 8300,
+   "docCount": 850509,
+   "competition": 102.47,
+   "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+   "checkedAt": "2026-12-09"
+  },
+  {
+   "id": "k-f4",
+   "keyword": "킨텍스맛집",
+   "topic": "맛집",
+   "searchVolume": 11840,
+   "docCount": 177814,
+   "competition": 15.02,
+   "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+   "checkedAt": "2026-12-09"
+  },
+  {
+   "id": "k-y5",
+   "keyword": "배우자 출산휴가",
+   "topic": "육아",
+   "searchVolume": 8300,
+   "docCount": 77410,
+   "competition": 9.33,
+   "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+   "checkedAt": "2026-12-09"
+  },
+  {
+   "id": "k-l5",
+   "keyword": "가습기 청소",
+   "topic": "리빙",
+   "searchVolume": 3050,
+   "docCount": 411276,
+   "competition": 134.84,
+   "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+   "checkedAt": "2026-12-09"
+  },
+  {
+   "id": "k-f5",
+   "keyword": "일산 킨텍스 맛집",
+   "topic": "맛집",
+   "searchVolume": 7410,
+   "docCount": 140394,
+   "competition": 18.95,
+   "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+   "checkedAt": "2026-12-09"
+  },
+  {
+   "id": "k-y6",
+   "keyword": "첫만남이용권",
+   "topic": "육아",
+   "searchVolume": 27510,
+   "docCount": 325165,
+   "competition": 11.82,
+   "source": "SOMOON (2026-12-09 기준 · 문서수÷검색량)",
+   "checkedAt": "2026-12-09"
+  }
+ ],
+ "focusMinutes": 25
 }

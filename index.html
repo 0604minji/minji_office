@@ -1028,6 +1028,44 @@ a{color:inherit}
 .status-btn.st-완료{background:var(--mint);border-color:var(--mint-line);color:var(--mint-deep)}
 .status-btn .st-dot{width:5px;height:5px;border-radius:50%;background:currentColor;opacity:.7}
 .camp-foot .spacer{flex:1}
+/* 완료 체크 버튼 */
+.done-toggle{
+  display:inline-flex;align-items:center;gap:5px;
+  padding:6px 11px 6px 7px;
+  border-radius:999px;
+  border:1.5px solid var(--line-2);
+  background:#fff;
+  color:var(--muted);
+  font-size:10px;font-weight:900;letter-spacing:-.2px;
+  cursor:pointer;
+  transition:transform .14s ease, background .14s ease, border-color .14s ease, color .14s ease;
+}
+.done-toggle:active{transform:scale(.95)}
+.done-toggle .dt-box{
+  width:14px;height:14px;flex:none;
+  border-radius:50%;
+  border:1.6px solid #DFCDB9;
+  background:#fff;
+  display:grid;place-items:center;
+  transition:background .14s ease, border-color .14s ease;
+}
+.done-toggle .dt-box svg{width:9px;height:9px;fill:none;stroke:#fff;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round;opacity:0;transition:opacity .14s ease}
+.done-toggle.is-on{background:var(--mint);border-color:var(--mint-line);color:var(--mint-deep)}
+.done-toggle.is-on .dt-box{background:var(--mint-deep);border-color:var(--mint-deep)}
+.done-toggle.is-on .dt-box svg{opacity:1}
+/* 지원금액·포인트지원 */
+.camp-money{display:flex;align-items:center;gap:5px;margin-top:7px;flex-wrap:wrap}
+.money-chip{
+  display:inline-flex;align-items:center;gap:3px;
+  padding:2px 8px;
+  border-radius:999px;
+  font-size:9px;font-weight:800;letter-spacing:-.2px;
+  white-space:nowrap;
+}
+.money-chip b{font-weight:900;letter-spacing:-.2px}
+.money-chip.support{background:var(--peach);color:var(--peach-deep)}
+.money-chip.point{background:var(--lav);color:var(--lav-deep)}
+.camp.is-done .money-chip{opacity:.72}
 .icon-link{
   display:inline-flex;align-items:center;gap:4px;
   padding:6px 10px;
@@ -2156,6 +2194,16 @@ a{color:inherit}
               <input type="date" name="visitDate">
             </label>
           </div>
+          <div class="field-row">
+            <label class="field">
+              <span>지원금액 (원)</span>
+              <input type="text" name="support" inputmode="numeric" placeholder="30000" maxlength="12">
+            </label>
+            <label class="field">
+              <span>포인트지원 (원)</span>
+              <input type="text" name="points" inputmode="numeric" placeholder="없으면 비워두기" maxlength="12">
+            </label>
+          </div>
           <label class="field">
             <span>상태</span>
             <select name="status">
@@ -2614,6 +2662,15 @@ a{color:inherit}
     if (!isFinite(v)) return String(n == null ? '-' : n);
     return v.toLocaleString('ko-KR');
   }
+  /* 금액 입력: 숫자만 남겨 원 단위 정수로 (빈 값·0·음수 -> 0) */
+  function toAmount(value) {
+    if (value == null) return 0;
+    if (typeof value === 'number') return isFinite(value) && value > 0 ? Math.round(value) : 0;
+    const digits = String(value).replace(/[^0-9]/g, '').slice(0, 9);
+    const n = Number(digits);
+    return isFinite(n) && n > 0 ? n : 0;
+  }
+  function amountText(n) { return num(n) + '원'; }
 
   /* ── local stores ────────────────────────── */
   function loadStore() {
@@ -2658,13 +2715,14 @@ a{color:inherit}
       if (parsed && typeof parsed === 'object') {
         return {
           status: parsed.status || {},
+          prevStatus: (parsed.prevStatus && typeof parsed.prevStatus === 'object') ? parsed.prevStatus : {},
           added: Array.isArray(parsed.added) ? parsed.added : [],
           edits: (parsed.edits && typeof parsed.edits === 'object') ? parsed.edits : {},
           deleted: Array.isArray(parsed.deleted) ? parsed.deleted.map(String) : []
         };
       }
     } catch (e) {}
-    return { status: {}, added: [], edits: {}, deleted: [] };
+    return { status: {}, prevStatus: {}, added: [], edits: {}, deleted: [] };
   }
   function saveCampStore() {
     try { localStorage.setItem(CAMP_KEY, JSON.stringify(state.campStore)); } catch (e) {}
@@ -2717,6 +2775,8 @@ a{color:inherit}
       visitDate: c.visitDate || '',
       deadline: c.deadline || '',
       status: STATUSES.indexOf(c.status) >= 0 ? c.status : '방문예정',
+      support: toAmount(c.support),
+      points: toAmount(c.points),
       note: c.note || '',
       url: c.url || '',
       local: false
@@ -2845,6 +2905,8 @@ a{color:inherit}
     merged.note = merged.note || '';
     merged.url = merged.url || '';
     merged.platform = merged.platform || '';
+    merged.support = toAmount(merged.support);
+    merged.points = toAmount(merged.points);
     return merged;
   }
   function allCampaigns() {
@@ -3143,21 +3205,28 @@ a{color:inherit}
   function campaignCardHtml(c) {
     if (state.editingCamp === c.id) return campaignEditHtml(c);
     const info = ddayInfo(c);
-    const cls = 'camp' + (info.cls === 'hot' ? ' urgent' : '') + (c.status === '완료' ? ' is-done' : '');
+    const done = c.status === '완료';
+    const cls = 'camp' + (info.cls === 'hot' ? ' urgent' : '') + (done ? ' is-done' : '');
     const tags = [];
     if (c.platform) tags.push('<span class="tag plat">' + esc(c.platform) + '</span>');
     tags.push('<span class="tag cat">' + esc(c.category) + '</span>');
     if (c.deadline) tags.push('<span class="tag">' + esc(shortDate(c.deadline)) + ' 마감</span>');
     if (c.visitDate) tags.push('<span class="tag visit">방문 ' + esc(shortDate(c.visitDate)) + '</span>');
     else if (c.category === '방문') tags.push('<span class="tag visit none">방문일 미정</span>');
+    const money = [];
+    if (c.support > 0) money.push('<span class="money-chip support">지원 <b>' + amountText(c.support) + '</b></span>');
+    if (c.points > 0) money.push('<span class="money-chip point">포인트 <b>' + amountText(c.points) + '</b></span>');
     return '<article class="' + cls + '">' +
       '<div class="camp-top">' + stampHtml(c) +
       '<div class="camp-body"><span class="camp-title">' + esc(c.title) + '</span>' +
       '<div class="camp-tags">' + tags.join('') + '</div></div></div>' +
       (c.note ? '<p class="camp-note">' + esc(c.note) + '</p>' : '') +
+      (money.length ? '<div class="camp-money">' + money.join('') + '</div>' : '') +
       '<div class="camp-foot">' +
-      '<button type="button" class="status-btn st-' + esc(c.status) + '" data-action="cycle-camp" data-id="' + esc(c.id) + '" aria-label="상태 바꾸기">' +
-      '<i class="st-dot"></i>' + esc(c.status) + '</button>' +
+      '<button type="button" class="done-toggle' + (done ? ' is-on' : '') + '" data-action="toggle-camp-done" data-id="' + esc(c.id) + '" aria-pressed="' + (done ? 'true' : 'false') + '" aria-label="' + (done ? '완료 취소' : '체험단 완료 체크') + '">' +
+      '<span class="dt-box">' + CHECK_SVG + '</span>' + (done ? '완료됨' : '완료 체크') + '</button>' +
+      (done ? '' : '<button type="button" class="status-btn st-' + esc(c.status) + '" data-action="cycle-camp" data-id="' + esc(c.id) + '" aria-label="상태 바꾸기">' +
+        '<i class="st-dot"></i>' + esc(c.status) + '</button>') +
       '<span class="spacer"></span>' +
       (c.url ? '<a class="icon-link" href="' + esc(c.url) + '" target="_blank" rel="noopener">링크 ' + OUT_SVG + '</a>' : '') +
       '<button type="button" class="icon-link edit" data-action="edit-camp" data-id="' + esc(c.id) + '" aria-label="' + esc(c.title) + ' 수정">' + EDIT_SVG + '수정</button>' +
@@ -3188,6 +3257,12 @@ a{color:inherit}
       '<label class="field"><span>방문 예정일 (선택)</span>' +
       '<span class="date-field"><input type="date" name="visitDate" value="' + esc(c.visitDate) + '">' +
       '<button type="button" class="date-clear" data-action="clear-visit">비우기</button></span></label>' +
+      '</div>' +
+      '<div class="field-row">' +
+      '<label class="field"><span>지원금액 (원)</span>' +
+      '<input type="text" name="support" inputmode="numeric" maxlength="12" value="' + (c.support > 0 ? esc(c.support) : '') + '" placeholder="30000"></label>' +
+      '<label class="field"><span>포인트지원 (원)</span>' +
+      '<input type="text" name="points" inputmode="numeric" maxlength="12" value="' + (c.points > 0 ? esc(c.points) : '') + '" placeholder="없으면 비워두기"></label>' +
       '</div>' +
       '<label class="field"><span>상태</span>' +
       '<select name="status">' + optionsHtml(STATUSES, c.status) + '</select></label>' +
@@ -3830,11 +3905,42 @@ a{color:inherit}
   }
 
   /* ── campaigns ───────────────────────────── */
+  function keepPrevStatus(id, from) {
+    if (!state.campStore.prevStatus) state.campStore.prevStatus = {};
+    const back = (STATUSES.indexOf(from) >= 0 && from !== '완료') ? from : '방문예정';
+    state.campStore.prevStatus[id] = back;
+  }
+  function toggleCampaignDone(id) {
+    const c = findCampaign(id);
+    if (!c) return;
+    if (c.status === '완료') {
+      const prev = (state.campStore.prevStatus || {})[id];
+      const back = (STATUSES.indexOf(prev) >= 0 && prev !== '완료') ? prev : '방문예정';
+      state.campStore.status[id] = back;
+      if (state.campStore.prevStatus) delete state.campStore.prevStatus[id];
+      if (state.campStore.edits && state.campStore.edits[id]) state.campStore.edits[id].status = back;
+      saveCampStore();
+      vibrate(8);
+      renderAll();
+      toast('완료를 취소하고 ' + back + '(으)로 돌려놨어요.');
+      return;
+    }
+    keepPrevStatus(id, c.status);
+    state.campStore.status[id] = '완료';
+    if (state.campStore.edits && state.campStore.edits[id]) state.campStore.edits[id].status = '완료';
+    saveCampStore();
+    vibrate(12);
+    renderAll();
+    toast('체험단 완료! 정말 수고했어요 🎉');
+  }
   function cycleCampaign(id) {
     const c = findCampaign(id);
     if (!c) return;
     const next = STATUSES[(STATUSES.indexOf(c.status) + 1) % STATUSES.length];
+    if (next === '완료') keepPrevStatus(id, c.status);
+    else if (state.campStore.prevStatus) delete state.campStore.prevStatus[id];
     state.campStore.status[id] = next;
+    if (state.campStore.edits && state.campStore.edits[id]) state.campStore.edits[id].status = next;
     saveCampStore();
     vibrate(8);
     renderAll();
@@ -3851,6 +3957,7 @@ a{color:inherit}
       state.campStore.deleted = deleted;
     }
     delete state.campStore.status[id];
+    if (state.campStore.prevStatus) delete state.campStore.prevStatus[id];
     if (state.campStore.edits) delete state.campStore.edits[id];
     state.editingCamp = null;
     state.confirmDelete = null;
@@ -3893,6 +4000,8 @@ a{color:inherit}
       visitDate: String(fd.get('visitDate') || '').trim(),
       deadline: deadline,
       status: STATUSES.indexOf(String(fd.get('status'))) >= 0 ? String(fd.get('status')) : '방문예정',
+      support: toAmount(fd.get('support')),
+      points: toAmount(fd.get('points')),
       note: String(fd.get('note') || '').trim(),
       url: String(fd.get('url') || '').trim()
     };
@@ -3904,6 +4013,8 @@ a{color:inherit}
       state.campStore.edits[id] = Object.assign({}, state.campStore.edits[id], patch);
     }
     state.campStore.status[id] = patch.status;
+    if (patch.status === '완료') keepPrevStatus(id, camp.status === '완료' ? ((state.campStore.prevStatus || {})[id] || '방문예정') : camp.status);
+    else if (state.campStore.prevStatus) delete state.campStore.prevStatus[id];
     state.editingCamp = null;
     state.confirmDelete = null;
     vibrate(8);
@@ -3924,6 +4035,8 @@ a{color:inherit}
       visitDate: String(fd.get('visitDate') || '').trim(),
       deadline,
       status: STATUSES.indexOf(String(fd.get('status'))) >= 0 ? String(fd.get('status')) : '방문예정',
+      support: toAmount(fd.get('support')),
+      points: toAmount(fd.get('points')),
       note: String(fd.get('note') || '').trim(),
       url: String(fd.get('url') || '').trim()
     };
@@ -3995,6 +4108,7 @@ a{color:inherit}
       campaigns: allCampaigns().map(c => ({
         id: c.id, title: c.title, platform: c.platform, category: c.category,
         visitDate: c.visitDate, deadline: c.deadline, status: c.status,
+        support: c.support, points: c.points,
         note: c.note, url: c.url
       })),
       recommendedCampaigns: d.recommendedCampaigns,
@@ -4109,6 +4223,7 @@ a{color:inherit}
       case 'preset': setPreset(el.getAttribute('data-min')); break;
       case 'next-line': nextLine(); break;
       case 'cycle-camp': cycleCampaign(id); break;
+      case 'toggle-camp-done': toggleCampaignDone(id); break;
       case 'edit-camp': startEditCampaign(id); break;
       case 'cancel-edit-camp': cancelEditCampaign(); break;
       case 'ask-del-camp':
@@ -4214,6 +4329,16 @@ a{color:inherit}
     if (form.classList.contains('camp-edit-form')) { e.preventDefault(); saveCampaignEdit(form); return; }
     if (form.classList.contains('task-edit-form')) { e.preventDefault(); saveTaskEdit(form); return; }
     if (form.classList.contains('sched-edit-form')) { e.preventDefault(); saveSchedEdit(form); return; }
+  });
+
+  /* 금액 입력칸은 포커스를 벗어나면 30,000 처럼 쉼표로 정리 */
+  document.addEventListener('focusout', function (e) {
+    const el = e.target;
+    if (!el || el.tagName !== 'INPUT') return;
+    const name = el.getAttribute('name');
+    if (name !== 'support' && name !== 'points') return;
+    const n = toAmount(el.value);
+    el.value = n > 0 ? num(n) : '';
   });
 
   window.addEventListener('scroll', () => {
